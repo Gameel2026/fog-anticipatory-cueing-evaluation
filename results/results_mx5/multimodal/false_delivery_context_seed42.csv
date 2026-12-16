@@ -1,0 +1,16 @@
+cohort,cue,cue_on_%,timely_lead1_%,coverage_%,false_deliveries_per_h,false_deliveries_per_nonfog_h
+Multimodal FoG,continuous cueing (always on),100.0,1.9801980198019802,100.0,4.202963628199371,6.69049320943531
+Multimodal FoG,ideal detector (cue on FoG windows),37.18006286484059,0.0,100.0,0.0,0.0
+Multimodal FoG,ideal anticipator (cue from 4 s before onset to episode end),47.13964975303098,75.9075907590759,100.0,0.0,0.0
+Multimodal FoG,A anticipation controller at equal realised cue-on,52.860433187417044,12.426863982646566,94.11660101197704,73.17896431767322,116.49003111898374
+Multimodal FoG,HGB anticipation controller at equal realised cue-on,52.860433187417044,16.33462520571318,94.15095225085831,70.935911644256,112.91942475465197
+Multimodal FoG,D* detection model at equal realised cue-on,52.860433187417044,15.371629517140589,87.36546478260418,75.79389130644748,120.65260610397321
+Multimodal FoG,"A anticipation controller on the frontier, false-delivery budget x1",52.87831162999551,8.58085808580858,81.51815181518151,35.88684328693309,57.126518942101505
+Multimodal FoG,"A anticipation controller on the frontier, false-delivery budget x1.5",53.80781320161653,12.211221122112212,90.42904290429043,55.285136955545575,88.00571837026447
+Multimodal FoG,"A anticipation controller on the frontier, false-delivery budget x2",53.95599461158509,11.881188118811881,93.3993399339934,63.36775931746745,100.87205146533238
+Multimodal FoG,"HGB anticipation controller on the frontier, false-delivery budget x1",65.89582397844634,10.561056105610561,95.37953795379538,38.47328244274809,61.24374553252324
+Multimodal FoG,"HGB anticipation controller on the frontier, false-delivery budget x1.5",64.82712168837,13.2013201320132,96.69966996699671,56.25505163897621,89.54967834167263
+Multimodal FoG,"HGB anticipation controller on the frontier, false-delivery budget x2",64.44993264481366,12.541254125412538,97.6897689768977,57.871576111360575,92.12294496068621
+Multimodal FoG,"D* detection model on the frontier, false-delivery budget x1",56.66816344858554,8.58085808580858,83.4983498349835,49.78895374943872,79.2566118656183
+Multimodal FoG,"D* detection model on the frontier, false-delivery budget x1.5",56.78491243825775,12.211221122112212,86.46864686468645,61.10462505612932,97.26947819871336
+Multimodal FoG,"D* detection model on the frontier, false-delivery budget x2",56.49303996407723,15.181518151815181,90.09900990099008,69.18724741805119,110.13581129378127

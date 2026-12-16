@@ -1,0 +1,21 @@
+cohort,zone,controller,false_deliveries_per_h
+defog (home),"pre 4 s, post 3 s",A anticipation controller,150.83884552376767
+defog (home),"pre 2 s, post 3 s",A anticipation controller,153.83336153169418
+defog (home),"pre 6 s, post 3 s",A anticipation controller,148.09654002436093
+defog (home),"pre 4 s, post 1.5 s",A anticipation controller,152.18581415169055
+defog (home),"pre 4 s, post 4.5 s",A anticipation controller,149.8421118854102
+defog (home),"pre 4 s, post 3 s",HGB anticipation controller,75.26305366215493
+defog (home),"pre 2 s, post 3 s",HGB anticipation controller,77.66203585835076
+defog (home),"pre 6 s, post 3 s",HGB anticipation controller,73.19272746888775
+defog (home),"pre 4 s, post 1.5 s",HGB anticipation controller,76.97537216864222
+defog (home),"pre 4 s, post 4.5 s",HGB anticipation controller,74.33454875464153
+defog (home),"pre 4 s, post 3 s",HGB detection model,56.51730687290345
+defog (home),"pre 2 s, post 3 s",HGB detection model,58.39188883349328
+defog (home),"pre 6 s, post 3 s",HGB detection model,55.01789132251314
+defog (home),"pre 4 s, post 1.5 s",HGB detection model,57.405604564433474
+defog (home),"pre 4 s, post 4.5 s",HGB detection model,55.683267194078546
+defog (home),"pre 4 s, post 3 s",D* detection model,101.36938117845035
+defog (home),"pre 2 s, post 3 s",D* detection model,103.36481902079397
+defog (home),"pre 6 s, post 3 s",D* detection model,99.19281021820636
+defog (home),"pre 4 s, post 1.5 s",D* detection model,102.24000956254795
+defog (home),"pre 4 s, post 4.5 s",D* detection model,100.41435616357433

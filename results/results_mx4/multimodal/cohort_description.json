@@ -1,0 +1,15 @@
+{
+  "cohort": "Multimodal FoG",
+  "patients": 12,
+  "hours": 3.0930555555555554,
+  "fog_windows_%": 37.18006286484059,
+  "fs": 500,
+  "elements": {
+    "0": "task_1",
+    "1": "task_2",
+    "2": "task_3",
+    "3": "task_4",
+    "4": "task_5",
+    "5": "task_6"
+  }
+}

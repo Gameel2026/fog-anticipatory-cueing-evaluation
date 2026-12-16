@@ -1,0 +1,21 @@
+cohort,zone,controller,false_deliveries_per_h
+DAPHNET,"pre 4 s, post 3 s",A anticipation controller,95.28537712133327
+DAPHNET,"pre 2 s, post 3 s",A anticipation controller,97.91090306803734
+DAPHNET,"pre 6 s, post 3 s",A anticipation controller,93.14875872398652
+DAPHNET,"pre 4 s, post 1.5 s",A anticipation controller,96.85859515591127
+DAPHNET,"pre 4 s, post 4.5 s",A anticipation controller,93.82914214048351
+DAPHNET,"pre 4 s, post 3 s",HGB anticipation controller,71.59295278998792
+DAPHNET,"pre 2 s, post 3 s",HGB anticipation controller,72.73994346585755
+DAPHNET,"pre 6 s, post 3 s",HGB anticipation controller,69.63810797667088
+DAPHNET,"pre 4 s, post 1.5 s",HGB anticipation controller,72.51385244024274
+DAPHNET,"pre 4 s, post 4.5 s",HGB anticipation controller,70.35704409256385
+DAPHNET,"pre 4 s, post 3 s",HGB detection model,42.26339678317516
+DAPHNET,"pre 2 s, post 3 s",HGB detection model,43.07125092062257
+DAPHNET,"pre 6 s, post 3 s",HGB detection model,41.08546336739457
+DAPHNET,"pre 4 s, post 1.5 s",HGB detection model,43.07125092062257
+DAPHNET,"pre 4 s, post 4.5 s",HGB detection model,41.8425458192562
+DAPHNET,"pre 4 s, post 3 s",D* detection model,76.47850795578081
+DAPHNET,"pre 2 s, post 3 s",D* detection model,77.03353741469614
+DAPHNET,"pre 6 s, post 3 s",D* detection model,74.91366082505623
+DAPHNET,"pre 4 s, post 1.5 s",D* detection model,77.59004791593053
+DAPHNET,"pre 4 s, post 4.5 s",D* detection model,75.51955142814178

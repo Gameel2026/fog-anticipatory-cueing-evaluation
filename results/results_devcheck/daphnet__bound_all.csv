@@ -1,0 +1,6 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+daphnet,"bound, 1-4 s pairs",D [A],0.2542372881355932,0.012521193582877177,0.49595338268830924,0.627-0.752,8.0,236.0
+daphnet,"bound, 1-4 s pairs",D [A + DET],0.3050847457627119,0.18818372840261777,0.421985763122806,0.653-0.776,8.0,236.0
+daphnet,"bound, 1-4 s pairs",dD DET,0.050847457627118675,-0.15944250881710448,0.26113742407134183,,8.0,236.0
+daphnet,pair AUC (GroupKFold-5 RF),A,0.7814564780235566,,,,,
+daphnet,pair AUC (GroupKFold-5 RF),A + DET,0.7910083309393853,,,,,

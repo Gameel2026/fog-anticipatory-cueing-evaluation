@@ -1,0 +1,16 @@
+cohort,zone,controller,equal_realised_cue_on_%,false_deliveries_per_h,false_deliveries_per_nonfog_h
+Twente (semi-free living),"pre 4 s, post 3 s",A anticipation controller,9.336749772965868,95.29881821651587,101.454218101468
+Twente (semi-free living),"pre 4 s, post 3 s",HGB anticipation controller,9.336749772965868,74.60357364564602,79.42225699586456
+Twente (semi-free living),"pre 4 s, post 3 s",D* detection model,9.336749772965868,67.58446626436115,71.94978184385806
+Twente (semi-free living),"pre 2 s, post 3 s",A anticipation controller,9.336749772965868,96.88607755249606,103.14399933768713
+Twente (semi-free living),"pre 2 s, post 3 s",HGB anticipation controller,9.336749772965868,75.99909115109804,80.90791169769808
+Twente (semi-free living),"pre 2 s, post 3 s",D* detection model,9.336749772965868,68.61412027864291,73.04594174267925
+Twente (semi-free living),"pre 6 s, post 3 s",A anticipation controller,9.336749772965868,93.94957280072899,100.01782422746795
+Twente (semi-free living),"pre 6 s, post 3 s",HGB anticipation controller,9.336749772965868,73.54540629366907,78.29574206814097
+Twente (semi-free living),"pre 6 s, post 3 s",D* detection model,9.336749772965868,66.71862156635444,71.02801178964822
+Twente (semi-free living),"pre 4 s, post 1.5 s",A anticipation controller,9.336749772965868,96.55250964126651,102.78888610280266
+Twente (semi-free living),"pre 4 s, post 1.5 s",HGB anticipation controller,9.336749772965868,75.68571769690291,80.57429729025716
+Twente (semi-free living),"pre 4 s, post 1.5 s",D* detection model,9.336749772965868,68.37681197125505,72.79330556916113
+Twente (semi-free living),"pre 4 s, post 4.5 s",A anticipation controller,9.336749772965868,94.23536371644038,100.32207452601969
+Twente (semi-free living),"pre 4 s, post 4.5 s",HGB anticipation controller,9.336749772965868,73.80847194742219,78.57579926832825
+Twente (semi-free living),"pre 4 s, post 4.5 s",D* detection model,9.336749772965868,67.04285884241742,71.37319171882197

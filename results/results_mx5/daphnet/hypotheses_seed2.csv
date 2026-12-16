@@ -1,0 +1,5 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,seed
+DAPHNET,A1 vs chance,A vs R-STRAT,8.474576271186441,5.310169491525423,8.05084745762712,3.1644067796610185,0.04095904095904096,,,2
+DAPHNET,A2 vs detection controller,"A anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",-3.389830508474576,,,,0.421875,-14.583333333333336,4.938271604938271,2
+DAPHNET,H2 HGB vs detection controller,"HGB anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",8.050847457627118,,,,0.21875,-4.25531914893617,21.621621621621625,2
+DAPHNET,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), two-sided",11.440677966101697,,,,0.09375,-2.469135802469136,27.083333333333336,2

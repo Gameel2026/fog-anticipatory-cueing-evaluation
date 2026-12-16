@@ -1,0 +1,4 @@
+cohort,comparison,x,o,timely_lead1_difference_pp,ci_low,ci_high,p_two_sided,p_one_sided_greater,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,fd_p_two_sided
+defog (home),A anticipation controller - D* detection model,A anticipation controller,D* detection model,1.9097432816407278,0.05393685219393187,4.045523641327597,0.0456,0.0228,48.46727702076458,35.59966357474987,61.28734382261383,1e-05
+defog (home),HGB anticipation controller - A anticipation controller,HGB anticipation controller,A anticipation controller,-4.093574271284136,-6.913594643383894,-1.1338207242321043,0.01015,0.994985,-74.20965905943947,-91.36819034983758,-58.991515459919086,1e-05
+defog (home),HGB anticipation controller - D* detection model,HGB anticipation controller,D* detection model,-2.1838309896434076,-4.609180797161341,0.6034163710269023,0.11715,0.94162,-25.742382038674915,-36.91560546956011,-16.445272741599567,1e-05

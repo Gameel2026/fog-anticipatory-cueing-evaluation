@@ -1,0 +1,6 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,ci_level,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,seed
+Multimodal FoG,A1 vs chance,A vs R-ALIGN (one-sided),10.231023102310232,12.734323432343233,15.511551155115512,-2.503300330033001,0.955044955044955,,,,,,,3
+Multimodal FoG,A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",0.13836366012504506,,,,0.96875,-6.106870229007633,6.7821637903985135,0.95,-1.1485453223545348,-29.683406025725017,26.19307624775321,3
+Multimodal FoG,H1 HGB vs chance,HGB vs R-ALIGN (one-sided),13.2013201320132,12.321122112211222,15.181518151815181,0.8801980198019788,0.3176823176823177,,,,,,,3
+Multimodal FoG,H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",6.228912177557036,,,,0.21875,-2.611602226153066,14.808980833141055,0.95,2.6037536984283878,-17.16623991424352,24.73159807027538,3
+Multimodal FoG,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",6.090548517431992,,,,0.125,-1.8115778693760007,12.641140338196774,0.95,3.75229902078292,-23.692817995272826,36.97740623242337,3

@@ -1,0 +1,6 @@
+cohort,hypothesis,comparison,p_raw,observed,ci_low,ci_high,seed
+Twente (semi-free living),A1 vs chance,no eligible chance reference,,,,,1
+Twente (semi-free living),A2 vs detection controller,"A anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",0.0002899169921875,6.420545746388442,4.19047619047619,8.648648648648647,1
+Twente (semi-free living),A3 vs B-MOVE,"A anticipation controller - B-MOVE, timely lead >= 1 s (pp), two-sided",1.52587890625e-05,9.630818619582664,7.339449541284405,12.149532710280374,1
+Twente (semi-free living),H2 HGB vs detection controller,"HGB anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",0.0001392364501953125,9.149277688603531,5.921052631578947,12.08955223880597,1
+Twente (semi-free living),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), two-sided",0.05303955078125,2.728731942215088,0.0,5.214723926380368,1

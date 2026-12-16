@@ -1,0 +1,16 @@
+cohort,zone,comparison,false_deliveries_per_h_difference,ci_low,ci_high,p_two_sided
+tdcsfog (laboratory),"pre 4 s, post 3 s",A anticipation controller - D* detection model,87.4359127066681,65.5233485270161,115.9241516710339,1e-05
+tdcsfog (laboratory),"pre 4 s, post 3 s",HGB anticipation controller - A anticipation controller,-72.3445294024844,-97.33646573647242,-53.18970532503437,1e-05
+tdcsfog (laboratory),"pre 4 s, post 3 s",HGB anticipation controller - D* detection model,15.09138330418373,7.752177692565966,24.38194701585471,5e-05
+tdcsfog (laboratory),"pre 2 s, post 3 s",A anticipation controller - D* detection model,89.48572286457791,67.57317533476991,118.03180759852103,1e-05
+tdcsfog (laboratory),"pre 2 s, post 3 s",HGB anticipation controller - A anticipation controller,-73.46974665805332,-98.86776800356314,-54.04010067084218,1e-05
+tdcsfog (laboratory),"pre 2 s, post 3 s",HGB anticipation controller - D* detection model,16.015976206524602,8.396437414116617,25.616562840215575,4e-05
+tdcsfog (laboratory),"pre 6 s, post 3 s",A anticipation controller - D* detection model,84.89652363829087,63.30154019363381,113.00060039199079,1e-05
+tdcsfog (laboratory),"pre 6 s, post 3 s",HGB anticipation controller - A anticipation controller,-70.97450932937757,-95.53598423293172,-52.24357180488484,1e-05
+tdcsfog (laboratory),"pre 6 s, post 3 s",HGB anticipation controller - D* detection model,13.922014308913305,6.697937861103776,23.041700388674897,0.00012
+tdcsfog (laboratory),"pre 4 s, post 1.5 s",A anticipation controller - D* detection model,88.6062213880531,66.66487255314458,117.14018506754961,1e-05
+tdcsfog (laboratory),"pre 4 s, post 1.5 s",HGB anticipation controller - A anticipation controller,-72.94396066111698,-97.68185276014567,-54.017098628380666,1e-05
+tdcsfog (laboratory),"pre 4 s, post 1.5 s",HGB anticipation controller - D* detection model,15.662260726936138,8.28363068239147,25.118239139507565,1e-05
+tdcsfog (laboratory),"pre 4 s, post 4.5 s",A anticipation controller - D* detection model,86.56383407685982,64.70927486822139,114.99535393198232,1e-05
+tdcsfog (laboratory),"pre 4 s, post 4.5 s",HGB anticipation controller - A anticipation controller,-72.29621651653002,-96.95308375774403,-53.344177308212544,1e-05
+tdcsfog (laboratory),"pre 4 s, post 4.5 s",HGB anticipation controller - D* detection model,14.267617560329818,7.084654545702213,23.39558095024168,0.0001

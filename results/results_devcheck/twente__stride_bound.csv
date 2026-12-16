@@ -1,0 +1,43 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+twente,"stride block, 1-4 s pairs",D [A],0.12212212212212215,0.030920903927910096,0.2133233403163342,0.561-0.675,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET],0.13913913913913914,0.053511514142664154,0.22476676413561414,0.570-0.687,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET + S],0.14914914914914917,0.0343059095157741,0.26399238878252423,0.575-0.693,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET + LH],0.1551551551551552,0.07659693513668667,0.23371337517362376,0.578-0.697,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET + LH + S],0.16716716716716715,0.06145028689934487,0.2728840474349894,0.584-0.704,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [S],0.09009009009009011,-0.011306250114867869,0.19148643029504808,0.545-0.650,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [LH],0.14214214214214219,0.04974153122803984,0.23454275305624453,0.571-0.689,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 0)],0.10710710710710714,0.03521854802526242,0.17899566618895185,0.554-0.664,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 1)],0.1301301301301302,0.054833175742813364,0.205427084517447,0.565-0.680,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 2)],0.06106106106106104,-0.057303229258637726,0.1794253513807598,0.531-0.624,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 3)],0.13313313313313313,-0.006373047518239222,0.27263931378450545,0.567-0.682,21.0,999.0
+twente,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 4)],0.12112112112112113,-0.009261730993472064,0.25150397323571433,0.561-0.674,21.0,999.0
+twente,"stride block, 1-4 s pairs",dD DET = D[A + DET] - D[A],0.017017017017016994,-0.11924178094836793,0.15327581498240192,,21.0,999.0
+twente,"stride block, 1-4 s pairs",dD S = D[A + DET + S] - D[A + DET],0.010010010010010034,-0.1493737776537656,0.16939379767378568,,21.0,999.0
+twente,"stride block, 1-4 s pairs","dD S null (shuffled, mean of 5)",-0.02862862862862861,-0.12648970462814269,0.06923244737088548,,21.0,999.0
+twente,"stride block, 1-4 s pairs",net dD S = dD S - null,0.038638638638638645,-0.0639456264266102,0.1412229037038875,,21.0,999.0
+twente,"stride block, 1-4 s pairs",dD LH = D[A + DET + LH] - D[A + DET],0.01601601601601607,-0.09228819983568333,0.12432023186771547,,21.0,999.0
+twente,"stride block, 1-4 s pairs",dD S beyond LH = D[A + DET + LH + S] - D[A + DET + LH],0.012012012012011936,-0.12009238788970072,0.1441164119137246,,21.0,999.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A],0.11611374407582942,0.025700197068531078,0.20652729108312776,0.558-0.670,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET],0.1350710900473934,-0.00022280680354133664,0.2703649868983281,0.568-0.684,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S],0.15402843601895735,0.034062392452379714,0.273994479585535,0.577-0.696,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET + LH],0.1623222748815166,0.04728544437239551,0.2773591053906377,0.581-0.701,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET + LH + S],0.16350710900473933,0.03590306753519856,0.2911111504742801,0.582-0.702,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [S],0.11374407582938385,0.016328314878090347,0.21115983678067735,0.557-0.669,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [LH],0.1516587677725118,0.057027870160238095,0.24628966538478553,0.576-0.695,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 0)],0.09004739336492894,-0.006429063829721179,0.18652385055957904,0.545-0.650,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 1)],0.11611374407582942,0.033488542950573866,0.19873894520108498,0.558-0.670,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 2)],0.09241706161137442,-0.03624514793010472,0.22107927115285356,0.546-0.652,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 3)],0.12796208530805686,0.010365661437860219,0.2455585091782535,0.564-0.679,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 4)],0.12322274881516584,0.040471259161852166,0.2059742384684795,0.562-0.676,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",dD DET = D[A + DET] - D[A],0.018957345971563982,-0.1487396289456415,0.18665432088876946,,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",dD S = D[A + DET + S] - D[A + DET],0.018957345971563955,-0.13136137998230607,0.16927607192543398,,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history","dD S null (shuffled, mean of 5)",-0.025118483412322312,-0.13350623712881587,0.08326927030417125,,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",net dD S = dD S - null,0.04407582938388627,-0.06977988884925337,0.1579315476170259,,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",dD LH = D[A + DET + LH] - D[A + DET],0.0272511848341232,-0.1182657366658666,0.172768106334113,,21.0,844.0
+twente,"stride block, 1-4 s pairs with 30 s history",dD S beyond LH = D[A + DET + LH + S] - D[A + DET + LH],0.0011848341232227333,-0.11305438809558782,0.11542405634203329,,21.0,844.0
+twente,pair AUC (GroupKFold-5 RF),A + DET,0.6816546276005735,,,,,
+twente,pair AUC (GroupKFold-5 RF),A + DET + S,0.6871816761706652,,,,,
+twente,pair AUC (GroupKFold-5 RF),A + DET + LH,0.6847628409189971,,,,,
+twente,pair AUC (GroupKFold-5 RF),A + DET + LH + S,0.6862748634520405,,,,,
+twente,cost,"ms per window (naive, 40 s slice)",14.792577163115874,,,,,
+twente,cost,median events in 30 s,25.0,,,,,

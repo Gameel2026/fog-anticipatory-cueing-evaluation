@@ -1,0 +1,16 @@
+cohort,zone,comparison,false_deliveries_per_h_difference,ci_low,ci_high,p_two_sided
+Multimodal FoG,"pre 4 s, post 3 s",A anticipation controller - D* detection model,-2.614926988774258,-28.080453204068988,31.653505151443873,0.82666015625
+Multimodal FoG,"pre 4 s, post 3 s",HGB anticipation controller - A anticipation controller,-2.2430526734172105,-33.156578286967786,25.80316588512777,0.8603515625
+Multimodal FoG,"pre 4 s, post 3 s",HGB anticipation controller - D* detection model,-4.857979662191469,-23.099037534310384,18.17393985532615,0.60107421875
+Multimodal FoG,"pre 2 s, post 3 s",A anticipation controller - D* detection model,-6.329028717823932,-32.414982962740034,28.45366051278955,0.64599609375
+Multimodal FoG,"pre 2 s, post 3 s",HGB anticipation controller - A anticipation controller,-1.8934346188963553,-32.972237479519144,26.33799162674622,0.88671875
+Multimodal FoG,"pre 2 s, post 3 s",HGB anticipation controller - D* detection model,-8.222463336720287,-27.79337840903209,16.54198698149578,0.41455078125
+Multimodal FoG,"pre 6 s, post 3 s",A anticipation controller - D* detection model,1.9113415339019877,-22.006887656412697,34.8562855830851,0.875
+Multimodal FoG,"pre 6 s, post 3 s",HGB anticipation controller - A anticipation controller,-2.2430526734172127,-32.1860298648189,23.882923330630955,0.84765625
+Multimodal FoG,"pre 6 s, post 3 s",HGB anticipation controller - D* detection model,-0.33171113951522335,-16.35783352245282,19.7108272369197,0.96875
+Multimodal FoG,"pre 4 s, post 1.5 s",A anticipation controller - D* detection model,-0.5733788150587231,-25.675675675675667,32.36741207946185,0.9560546875
+Multimodal FoG,"pre 4 s, post 1.5 s",HGB anticipation controller - A anticipation controller,-2.380891736433465,-33.622468875442166,26.183267453571705,0.8583984375
+Multimodal FoG,"pre 4 s, post 1.5 s",HGB anticipation controller - D* detection model,-2.9542705514921885,-20.49281087978165,19.16685307342755,0.7265625
+Multimodal FoG,"pre 4 s, post 4.5 s",A anticipation controller - D* detection model,-2.927892524205889,-27.698395251703673,29.815443645546978,0.77685546875
+Multimodal FoG,"pre 4 s, post 4.5 s",HGB anticipation controller - A anticipation controller,-3.1014414538755646,-31.406272216671386,23.63476184754883,0.7939453125
+Multimodal FoG,"pre 4 s, post 4.5 s",HGB anticipation controller - D* detection model,-6.029333978081454,-23.414064652447024,16.058579093727054,0.50048828125

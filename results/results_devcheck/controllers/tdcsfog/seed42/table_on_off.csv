@@ -1,0 +1,9 @@
+cohort,state,patients_with_both,controller,episodes,timely_lead1_%,false_deliveries_per_h,cue_on_%
+tdcsfog (laboratory),OFF,36,A anticipation controller,383,27.958071259145548,147.08388923899093,45.08095269288838
+tdcsfog (laboratory),ON,36,A anticipation controller,294,21.79571868113179,164.49502819559362,42.26381519165153
+tdcsfog (laboratory),OFF,36,HGB anticipation controller,383,25.77989333222153,79.41771749198855,46.86117122557184
+tdcsfog (laboratory),ON,36,HGB anticipation controller,294,23.12925170068027,94.71781338921252,44.14645720034222
+tdcsfog (laboratory),OFF,36,HGB detection model,383,15.683863045247032,58.64809078540064,44.41821878540463
+tdcsfog (laboratory),ON,36,HGB detection model,294,11.212721859983652,68.29042514442543,40.206614754140446
+tdcsfog (laboratory),OFF,36,D* detection model,383,15.106159107702418,67.10446922160456,44.80504579756473
+tdcsfog (laboratory),ON,36,D* detection model,294,16.2289723690478,76.53419608887303,39.79685430723764

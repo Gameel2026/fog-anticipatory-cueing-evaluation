@@ -1,0 +1,5 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,seed
+tdcsfog (laboratory),A1 vs chance,A vs R-ALIGN,10.721868365180468,8.042144373673036,9.453290870488317,2.679723991507432,0.003996003996003996,,,42
+tdcsfog (laboratory),A2 vs detection controller,"A anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",1.2738853503184715,,,,0.39611,-1.5209125475285172,4.0189125295508275,42
+tdcsfog (laboratory),H2 HGB vs detection controller,"HGB anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",8.067940552016987,,,,0.00016,4.444444444444445,11.588785046728972,42
+tdcsfog (laboratory),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), two-sided",6.794055201698515,,,,0.00119,3.004291845493562,10.543130990415335,42

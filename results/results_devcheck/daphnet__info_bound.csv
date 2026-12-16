@@ -1,0 +1,22 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+daphnet,ankle (A) vs other locations,D [A],0.2542372881355932,0.012521193582877177,0.49595338268830924,0.627-0.752,8,236
+daphnet,ankle (A) vs other locations,D [thigh+trunk],0.2966101694915254,0.08396465358052727,0.5092556854025235,0.648-0.772,8,236
+daphnet,ankle (A) vs other locations,D [A + thigh+trunk],0.24152542372881355,0.0779621381682847,0.4050887092893424,0.621-0.746,8,236
+daphnet,ankle (A) vs other locations,D [A + time since segment start],0.2627118644067797,0.04095570951397598,0.4844680192995834,0.631-0.756,8,236
+daphnet,ankle (A) vs other locations,D [A + thigh+trunk (shuffled 0)],0.2245762711864407,0.1364992897906827,0.31265325258219867,0.612-0.737,8,236
+daphnet,ankle (A) vs other locations,D [A + thigh+trunk (shuffled 1)],0.2330508474576271,0.08349105641833213,0.3826106384969221,0.617-0.741,8,236
+daphnet,ankle (A) vs other locations,D [A + thigh+trunk (shuffled 2)],0.22033898305084745,0.017008115749545194,0.4236698503521497,0.610-0.735,8,236
+daphnet,ankle (A) vs other locations,D [A + thigh+trunk (shuffled 3)],0.27542372881355925,0.1345611689245196,0.4162862887025989,0.638-0.762,8,236
+daphnet,ankle (A) vs other locations,D [A + thigh+trunk (shuffled 4)],0.23728813559322035,0.08992864796335462,0.3846476232230861,0.619-0.744,8,236
+daphnet,ankle (A) vs other locations,D [thigh],0.3135593220338983,0.16105899783621846,0.46605964623157814,0.657-0.780,8,236
+daphnet,ankle (A) vs other locations,D [trunk],0.26271186440677974,0.13222154144529763,0.39320218736826185,0.631-0.756,8,236
+daphnet,ankle (A) vs other locations,D [A + thigh],0.3347457627118644,0.23076424255734915,0.43872728286637963,0.667-0.789,8,236
+daphnet,ankle (A) vs other locations,D [A + trunk],0.326271186440678,0.19091663455066746,0.46162573833068854,0.663-0.786,8,236
+daphnet,ankle (A) vs other locations,D [all three (A + thigh + trunk)],0.3559322033898305,0.19804585235562083,0.5138185544240401,0.678-0.798,8,236
+daphnet,ankle (A) vs other locations,dD = D[A + thigh+trunk] - D[A],-0.012711864406779655,-0.24282834824313024,0.21740461942957093,,8,236
+daphnet,ankle (A) vs other locations,"dD null (shuffled, mean of 5)",-0.016101694915254233,-0.21784710668146012,0.18564371685095166,,8,236
+daphnet,ankle (A) vs other locations,net dD = dD - dD null,0.0033898305084745783,-0.15988595327880437,0.16666561429575352,,8,236
+daphnet,ankle (A) vs other locations,dD time since segment start = D[A + tss] - D[A],0.008474576271186474,-0.09037356697519201,0.10732271951756496,,8,236
+daphnet,ankle (A) vs other locations,dD all three - ankle,0.1016949152542373,-0.07763059626278179,0.2810204267712564,,8,236
+daphnet,ankle (A) vs other locations,dD thigh - ankle,0.05932203389830509,-0.1963833488375939,0.3150274166342041,,8,236
+daphnet,ankle (A) vs other locations,dD trunk - ankle,0.008474576271186529,-0.24673066216738704,0.2636798147097601,,8,236

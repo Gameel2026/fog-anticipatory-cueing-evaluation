@@ -1,0 +1,66 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+multimodal,A vs A + EEG regional band power,D [A],0.16600790513834,-0.04053053044017657,0.37254634071685655,0.583-0.704,11,253
+multimodal,A vs A + EEG regional band power,D [EEG regional band power],0.0197628458498024,-0.08057580454723326,0.12010149624683805,0.510-0.570,11,253
+multimodal,A vs A + EEG regional band power,D [A + EEG regional band power],0.13043478260869565,-0.058409712220012566,0.31927927743740386,0.565-0.681,11,253
+multimodal,A vs A + EEG regional band power,D [A + time since segment start],0.1462450592885375,-0.05291344609820098,0.345403564675276,0.573-0.691,11,253
+multimodal,A vs A + EEG regional band power,D [A + EEG regional band power (shuffled 0)],0.1541501976284585,0.029833607452752264,0.27846678780416473,0.577-0.696,11,253
+multimodal,A vs A + EEG regional band power,D [A + EEG regional band power (shuffled 1)],0.10671936758893279,-0.02353714486083401,0.23697588003869957,0.553-0.663,11,253
+multimodal,A vs A + EEG regional band power,D [A + EEG regional band power (shuffled 2)],0.09090909090909091,-0.11223219221598923,0.29405037403417106,0.545-0.651,11,253
+multimodal,A vs A + EEG regional band power,D [A + EEG regional band power (shuffled 3)],0.10671936758893283,-0.028179340798834995,0.24161807597670065,0.553-0.663,11,253
+multimodal,A vs A + EEG regional band power,D [A + EEG regional band power (shuffled 4)],0.17786561264822134,-0.03354087537357758,0.38927210067002027,0.589-0.711,11,253
+multimodal,A vs A + EEG regional band power,dD = D[A + EEG regional band power] - D[A],-0.03557312252964434,-0.2799344704013578,0.20878822534206914,,11,253
+multimodal,A vs A + EEG regional band power,"dD null (shuffled, mean of 5)",-0.03873517786561273,-0.2269466324395119,0.14947627670828645,,11,253
+multimodal,A vs A + EEG regional band power,net dD = dD - dD null,0.003162055335968389,-0.13116373651679478,0.13748784718873155,,11,253
+multimodal,A vs A + EEG regional band power,dD time since segment start = D[A + tss] - D[A],-0.01976284584980248,-0.12346864124169885,0.08394294954209389,,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [A],0.16600790513834,-0.04053053044017657,0.37254634071685655,0.583-0.704,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [EMG envelope + co-contraction],0.07905138339920949,-0.08862699427808142,0.2467297610765004,0.540-0.641,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [A + EMG envelope + co-contraction],0.13438735177865613,-0.06050205902716957,0.3292767625844818,0.567-0.683,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [A + time since segment start],0.1462450592885375,-0.05291344609820098,0.345403564675276,0.573-0.691,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [A + EMG envelope + co-contraction (shuffled 0)],0.150197628458498,-0.027954798725484342,0.3283500556424803,0.575-0.694,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [A + EMG envelope + co-contraction (shuffled 1)],0.09881422924901188,-0.11655452223249864,0.3141829807305224,0.549-0.657,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [A + EMG envelope + co-contraction (shuffled 2)],0.12252964426877468,0.0231662780949331,0.22189301044261625,0.561-0.675,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [A + EMG envelope + co-contraction (shuffled 3)],0.13438735177865613,-0.013652321570878506,0.28242702512819073,0.567-0.683,11,253
+multimodal,A vs A + EMG envelope + co-contraction,D [A + EMG envelope + co-contraction (shuffled 4)],0.11857707509881422,-0.059471653269417155,0.2966258034670456,0.559-0.672,11,253
+multimodal,A vs A + EMG envelope + co-contraction,dD = D[A + EMG envelope + co-contraction] - D[A],-0.03162055335968386,-0.2916567108513254,0.2284156041319577,,11,253
+multimodal,A vs A + EMG envelope + co-contraction,"dD null (shuffled, mean of 5)",-0.041106719367589015,-0.19623557004244985,0.1140221313072718,,11,253
+multimodal,A vs A + EMG envelope + co-contraction,net dD = dD - dD null,0.009486166007905153,-0.15162913556381163,0.17060146757962197,,11,253
+multimodal,A vs A + EMG envelope + co-contraction,dD time since segment start = D[A + tss] - D[A],-0.01976284584980248,-0.12346864124169885,0.08394294954209389,,11,253
+multimodal,A vs A + SC level + slope,D [A],0.15873015873015875,-0.039998262752997615,0.3574585802133151,0.579-0.699,10,252
+multimodal,A vs A + SC level + slope,D [SC level + slope],0.06349206349206349,-0.13874944965330474,0.2657335766374317,0.532-0.626,10,252
+multimodal,A vs A + SC level + slope,D [A + SC level + slope],0.15476190476190474,-0.03796334263118403,0.3474871521549935,0.577-0.697,10,252
+multimodal,A vs A + SC level + slope,D [A + time since segment start],0.1468253968253968,-0.028670672434501554,0.32232146608529516,0.573-0.692,10,252
+multimodal,A vs A + SC level + slope,D [A + SC level + slope (shuffled 0)],0.09523809523809527,-0.09240460111067687,0.2828807915868674,0.548-0.654,10,252
+multimodal,A vs A + SC level + slope,D [A + SC level + slope (shuffled 1)],0.11507936507936506,-0.08724429431681421,0.31740302447554436,0.558-0.670,10,252
+multimodal,A vs A + SC level + slope,D [A + SC level + slope (shuffled 2)],0.13888888888888887,-0.0670518451288675,0.3448296229066452,0.569-0.686,10,252
+multimodal,A vs A + SC level + slope,D [A + SC level + slope (shuffled 3)],0.08333333333333334,-0.11661515979745185,0.28328182646411854,0.542-0.644,10,252
+multimodal,A vs A + SC level + slope,D [A + SC level + slope (shuffled 4)],0.12698412698412703,-0.053029507996928765,0.3069977619651828,0.563-0.678,10,252
+multimodal,A vs A + SC level + slope,dD = D[A + SC level + slope] - D[A],-0.00396825396825401,-0.16022492975158364,0.15228842181507563,,10,252
+multimodal,A vs A + SC level + slope,"dD null (shuffled, mean of 5)",-0.04682539682539684,-0.1743812930606159,0.0807304994098222,,10,252
+multimodal,A vs A + SC level + slope,net dD = dD - dD null,0.04285714285714283,-0.08869566069054448,0.17440994640483015,,10,252
+multimodal,A vs A + SC level + slope,dD time since segment start = D[A + tss] - D[A],-0.011904761904761946,-0.12335878127360796,0.09954925746408406,,10,252
+multimodal,A vs A + ECG heart rate,D [A],0.16600790513834,-0.04053053044017657,0.37254634071685655,0.583-0.704,11,253
+multimodal,A vs A + ECG heart rate,D [ECG heart rate],0.0,-0.12729526278949255,0.12729526278949255,0.500-0.500,11,253
+multimodal,A vs A + ECG heart rate,D [A + ECG heart rate],0.1818181818181818,-0.0311308479794441,0.3947672116158077,0.591-0.713,11,253
+multimodal,A vs A + ECG heart rate,D [A + time since segment start],0.1462450592885375,-0.05291344609820098,0.345403564675276,0.573-0.691,11,253
+multimodal,A vs A + ECG heart rate,D [A + ECG heart rate (shuffled 0)],0.13438735177865613,-0.031897327133158876,0.3006720306904711,0.567-0.683,11,253
+multimodal,A vs A + ECG heart rate,D [A + ECG heart rate (shuffled 1)],0.15810276679841898,-0.04516527311675678,0.3613708067135947,0.579-0.699,11,253
+multimodal,A vs A + ECG heart rate,D [A + ECG heart rate (shuffled 2)],0.15019762845849804,0.008347265569383061,0.29204799134761306,0.575-0.694,11,253
+multimodal,A vs A + ECG heart rate,D [A + ECG heart rate (shuffled 3)],0.14624505928853757,-0.01673825074718155,0.3092283693242567,0.573-0.691,11,253
+multimodal,A vs A + ECG heart rate,D [A + ECG heart rate (shuffled 4)],0.11857707509881425,-0.08264155864251625,0.31979570884014474,0.559-0.672,11,253
+multimodal,A vs A + ECG heart rate,dD = D[A + ECG heart rate] - D[A],0.015810276679841806,-0.1215462736427256,0.15316682700240922,,11,253
+multimodal,A vs A + ECG heart rate,"dD null (shuffled, mean of 5)",-0.024505928853754994,-0.16189053407478754,0.11287867636727755,,11,253
+multimodal,A vs A + ECG heart rate,net dD = dD - dD null,0.0403162055335968,-0.1362699472443698,0.2169023583115634,,11,253
+multimodal,A vs A + ECG heart rate,dD time since segment start = D[A + tss] - D[A],-0.01976284584980248,-0.12346864124169885,0.08394294954209389,,11,253
+multimodal,A vs A + all physiology (specific),D [A],0.15873015873015875,-0.039998262752997615,0.3574585802133151,0.579-0.699,10,252
+multimodal,A vs A + all physiology (specific),D [all physiology (specific)],0.05952380952380954,-0.050797854913217734,0.16984547396083682,0.530-0.622,10,252
+multimodal,A vs A + all physiology (specific),D [A + all physiology (specific)],0.15079365079365079,-0.0761164538227142,0.3777037554100158,0.575-0.694,10,252
+multimodal,A vs A + all physiology (specific),D [A + time since segment start],0.1468253968253968,-0.028670672434501554,0.32232146608529516,0.573-0.692,10,252
+multimodal,A vs A + all physiology (specific),D [A + all physiology (specific) (shuffled 0)],0.12698412698412703,-0.10001946182826929,0.35398771579652333,0.563-0.678,10,252
+multimodal,A vs A + all physiology (specific),D [A + all physiology (specific) (shuffled 1)],0.1825396825396825,-0.03275292257238546,0.3978322876517505,0.591-0.714,10,252
+multimodal,A vs A + all physiology (specific),D [A + all physiology (specific) (shuffled 2)],0.1825396825396825,0.05606211871415201,0.309017246365213,0.591-0.714,10,252
+multimodal,A vs A + all physiology (specific),D [A + all physiology (specific) (shuffled 3)],0.11507936507936506,0.03471014737893843,0.19544858277979169,0.558-0.670,10,252
+multimodal,A vs A + all physiology (specific),D [A + all physiology (specific) (shuffled 4)],0.1388888888888889,-0.04219251799387497,0.31997029577165276,0.569-0.686,10,252
+multimodal,A vs A + all physiology (specific),dD = D[A + all physiology (specific)] - D[A],-0.007936507936507964,-0.18315243087030783,0.1672794149972919,,10,252
+multimodal,A vs A + all physiology (specific),"dD null (shuffled, mean of 5)",-0.009523809523809545,-0.17402554479437032,0.15497792574675123,,10,252
+multimodal,A vs A + all physiology (specific),net dD = dD - dD null,0.0015873015873015817,-0.17617010782663048,0.17934471100123364,,10,252
+multimodal,A vs A + all physiology (specific),dD time since segment start = D[A + tss] - D[A],-0.011904761904761946,-0.12335878127360796,0.09954925746408406,,10,252

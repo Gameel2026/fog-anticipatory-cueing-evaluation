@@ -1,0 +1,4 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,cost_timely_lead1_pp (hysteresis - single),cost_ci_low,cost_ci_high,seed
+defog (home),K1 detection,controller vs R-J4,66.45021645021644,66.44837662337662,67.42424242424242,0.0018398268398271966,0.5294705294705294,,,,,,1
+defog (home),K2 anticipation,controller vs R-STRAT,6.4935064935064934,8.511363636363637,9.848484848484848,-2.0178571428571432,0.998001998001998,,,,,,1
+defog (home),K3 hysteresis,"single threshold - hysteresis, false deliveries/h",156.27779494551854,,,,9.99990000099999e-06,138.96881100728035,174.0209634375066,-4.545454545454546,-6.760315532030835,-2.3432459239680963,1

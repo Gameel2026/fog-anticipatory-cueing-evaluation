@@ -1,0 +1,4 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,ci_level,seed
+FoG-STAR,A1 vs chance,A vs R-CS,16.831683168316832,19.106930693069305,25.742574257425744,-2.275247524752473,0.7492507492507493,,,,42
+FoG-STAR,A2 vs detection model,"A - D* detection model, equal burden, timely lead >= 1 s (pp)",3.9603960396039604,,,,0.21845781542184578,-6.041566890107177,11.79817810742695,0.98,42
+FoG-STAR,A3 vs movement model,"A - B-MOVE*, equal burden, timely lead >= 1 s (pp)",-0.9900990099009901,,,,0.6232237677623224,-12.909409599524686,16.839631137906835,0.99,42

@@ -1,0 +1,16 @@
+cohort,cue,cue_on_%,timely_lead1_%,coverage_%,false_deliveries_per_h,false_deliveries_per_nonfog_h
+Twente (semi-free living),continuous cueing (always on),100.0,16.613162118780096,100.0,7.104251406920376,7.563118674229785
+Twente (semi-free living),ideal detector (cue on FoG windows),6.067170000557196,0.0,100.0,0.0,0.0
+Twente (semi-free living),ideal anticipator (cue from 4 s before onset to episode end),8.024089448561506,87.47993579454254,100.0,0.0,0.0
+Twente (semi-free living),A anticipation controller at equal realised cue-on,9.336749772965868,11.148498289372164,77.84249940492755,95.29881821651587,101.454218101468
+Twente (semi-free living),HGB anticipation controller at equal realised cue-on,9.336749772965868,12.76811439331415,81.98263800412302,74.60357364564602,79.42225699586456
+Twente (semi-free living),D* detection model at equal realised cue-on,9.336749772965868,9.710922684841863,81.28346757168093,67.58446626436115,71.94978184385806
+Twente (semi-free living),"A anticipation controller on the frontier, false-delivery budget x1",10.973978937984064,8.426966292134832,61.23595505617978,28.885050426255088,30.75075075075075
+Twente (semi-free living),"A anticipation controller on the frontier, false-delivery budget x1.5",11.089132816998198,9.149277688603533,67.89727126805778,42.69237198417564,45.44989433878322
+Twente (semi-free living),"A anticipation controller on the frontier, false-delivery budget x2",11.179445032595975,10.433386837881221,72.63242375601926,61.196857413495295,65.14959403848293
+Twente (semi-free living),"HGB anticipation controller on the frontier, false-delivery budget x1",11.62450548838246,10.8346709470305,73.51524879614767,33.83295258260433,36.01824046268491
+Twente (semi-free living),"HGB anticipation controller on the frontier, false-delivery budget x1.5",11.236325476867073,13.162118780096307,78.00963081861957,46.453446258427604,49.45389834278723
+Twente (semi-free living),"HGB anticipation controller on the frontier, false-delivery budget x2",11.092615293178062,13.483146067415731,80.73836276083469,57.10146542597649,60.78967856745634
+Twente (semi-free living),"D* detection model on the frontier, false-delivery budget x1",8.64466670381308,6.66131621187801,67.73675762439808,27.898813172117904,29.700811923034145
+Twente (semi-free living),"D* detection model on the frontier, false-delivery budget x1.5",8.65488196727401,6.821829855537722,71.91011235955057,39.54978547946733,42.10432654877099
+Twente (semi-free living),"D* detection model on the frontier, false-delivery budget x2",8.716637878196911,8.186195826645267,78.49117174959872,55.54688805928568,59.134690245801366

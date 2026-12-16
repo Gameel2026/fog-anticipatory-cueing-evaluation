@@ -1,0 +1,4 @@
+cohort,comparison,x,o,timely_lead1_difference_pp,ci_low,ci_high,p_two_sided,p_one_sided_greater,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,fd_p_two_sided
+Multimodal FoG,A anticipation controller - D* detection model,A anticipation controller,D* detection model,-5.298428492992341,-12.423201669331272,2.0435868288644303,0.140625,0.9375,3.7590678595241176,-24.3374797187669,29.086979994296357,0.748046875
+Multimodal FoG,HGB anticipation controller - A anticipation controller,HGB anticipation controller,A anticipation controller,5.077347225968051,-3.0769230769230775,10.561906495925237,0.1328125,0.06640625,-11.582379383972857,-38.02756668135461,14.449311377232592,0.34765625
+Multimodal FoG,HGB anticipation controller - D* detection model,HGB anticipation controller,D* detection model,-0.22108126702428907,-12.121212121212121,10.6650618804582,0.96484375,0.51953125,-7.82331152444874,-26.598360230490073,9.594628313658273,0.3408203125

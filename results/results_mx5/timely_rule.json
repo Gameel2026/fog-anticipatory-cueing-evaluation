@@ -1,0 +1,14 @@
+{
+ "gtime_positive_control_all.csv": "merged",
+ "hypotheses_all_cohorts_seed42.csv": "merged",
+ "hypotheses_dual_all_cohorts_seed42.csv": "merged",
+ "hypotheses_first_operating_rule_all_cohorts_seed42.csv": "merged",
+ "hypotheses_hgb_all_cohorts_seed42.csv": "merged",
+ "pooled_equal_cueon_all_seeds.csv": "merged",
+ "pooled_equal_cueon_seed1.csv": "merged",
+ "pooled_equal_cueon_seed2.csv": "merged",
+ "pooled_equal_cueon_seed3.csv": "merged",
+ "pooled_equal_cueon_seed4.csv": "merged",
+ "pooled_equal_cueon_seed42.csv": "merged",
+ "pooled_tolerance_zone_seed42.csv": "merged"
+}

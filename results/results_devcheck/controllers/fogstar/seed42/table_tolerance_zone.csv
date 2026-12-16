@@ -1,0 +1,21 @@
+cohort,zone,controller,false_deliveries_per_h
+FoG-STAR,"pre 4 s, post 3 s",A anticipation controller,191.57492044235974
+FoG-STAR,"pre 2 s, post 3 s",A anticipation controller,198.62800753893364
+FoG-STAR,"pre 6 s, post 3 s",A anticipation controller,186.40529549945018
+FoG-STAR,"pre 4 s, post 1.5 s",A anticipation controller,195.18159091032732
+FoG-STAR,"pre 4 s, post 4.5 s",A anticipation controller,188.634484822176
+FoG-STAR,"pre 4 s, post 3 s",HGB anticipation controller,131.8585485775943
+FoG-STAR,"pre 2 s, post 3 s",HGB anticipation controller,134.0037511070198
+FoG-STAR,"pre 6 s, post 3 s",HGB anticipation controller,128.54136215957675
+FoG-STAR,"pre 4 s, post 1.5 s",HGB anticipation controller,133.337516259236
+FoG-STAR,"pre 4 s, post 4.5 s",HGB anticipation controller,130.15284000639076
+FoG-STAR,"pre 4 s, post 3 s",HGB detection model,92.71447889408832
+FoG-STAR,"pre 2 s, post 3 s",HGB detection model,95.36144577653468
+FoG-STAR,"pre 6 s, post 3 s",HGB detection model,91.38200919852062
+FoG-STAR,"pre 4 s, post 1.5 s",HGB detection model,93.39868625056114
+FoG-STAR,"pre 4 s, post 4.5 s",HGB detection model,90.73374685942576
+FoG-STAR,"pre 4 s, post 3 s",D* detection model,159.41355480035406
+FoG-STAR,"pre 2 s, post 3 s",D* detection model,161.79527384888968
+FoG-STAR,"pre 6 s, post 3 s",D* detection model,158.08108510478638
+FoG-STAR,"pre 4 s, post 1.5 s",D* detection model,161.51205350628996
+FoG-STAR,"pre 4 s, post 4.5 s",D* detection model,156.08238056143483

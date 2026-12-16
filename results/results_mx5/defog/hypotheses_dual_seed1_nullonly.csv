@@ -1,0 +1,6 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,ci_level,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,seed
+defog (home),A1 vs chance,A vs R-STRAT (one-sided),7.359307359307359,8.473268398268399,9.848484848484848,-1.1139610389610395,0.9330669330669331,,,,,,,1
+defog (home),A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",-0.4329004329004329,,,,0.83416,-3.7527593818984544,2.4253731343283587,0.95,-3.966195972000161,-8.844943820224719,0.6368769441700698,1
+defog (home),H1 HGB vs chance,HGB vs R-STRAT (one-sided),9.74025974025974,10.499891774891774,12.018398268398263,-0.759632034632034,0.8141858141858141,,,,,,,1
+defog (home),H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",1.948051948051948,,,,0.15043,-0.5714285714285714,4.774535809018568,0.95,3.8210912413172284,-1.200711532760154,8.525274167629894,1
+defog (home),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at the operating points, two-sided",2.380952380952381,,,,0.21965,-1.2280701754385965,6.5677966101694905,0.95,7.78728721331739,2.2563901674664577,13.361443197454964,1

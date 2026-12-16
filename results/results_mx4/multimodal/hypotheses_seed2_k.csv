@@ -1,0 +1,4 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,cost_timely_lead1_pp (hysteresis - single),cost_ci_low,cost_ci_high,seed
+Multimodal FoG,K1 detection,controller vs R-CS,81.1881188118812,72.41980198019802,75.24752475247523,8.768316831683165,0.000999000999000999,,,,,,2
+Multimodal FoG,K2 anticipation,controller vs R-ALIGN,8.910891089108912,10.737887788778878,13.201320132013201,-1.8269966996699658,0.9087091290870913,,,,,,2
+Multimodal FoG,K3 hysteresis,"single threshold - hysteresis, false deliveries/h",21.01481814099686,,,,0.005659943400565994,10.094517415785267,37.367334456558225,-1.9801980198019802,-3.5398230088495577,1.3605442176870748,2

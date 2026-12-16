@@ -1,0 +1,9 @@
+cohort,hypothesis,comparison,p_raw,observed,ci_low,ci_high,seed,reference_mean,reference_95th,difference,p_holm,result
+Twente (semi-free living),A1 vs chance,no eligible chance reference,,,,,42,,,,,not tested
+Twente (semi-free living),A2 vs detection controller,"A anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",0.0001430511474609375,6.66131621187801,4.12573673870334,9.047619047619053,42,,,,0.0010013580322265625,supported
+Twente (semi-free living),A3 vs B-MOVE,"A anticipation controller - B-MOVE, timely lead >= 1 s (pp), two-sided",1.9073486328125e-06,9.791332263242374,7.584830339321357,12.114014251781473,42,,,,1.52587890625e-05,supported
+FoG-STAR,A1 vs chance,A vs R-CS,0.4255744255744256,2.9702970297029703,,,42,2.323762376237624,4.950495049504951,0.6465346534653467,1.0,not supported
+FoG-STAR,A2 vs detection controller,"A anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",0.625,-4.950495049504951,-15.789473684210524,5.2631578947368425,42,,,,1.0,not supported
+FoG-STAR,A3 vs B-MOVE,"A anticipation controller - B-MOVE, timely lead >= 1 s (pp), two-sided",1.0,-0.99009900990099,-7.142857142857142,7.4074074074074066,42,,,,1.0,not supported
+tdcsfog (laboratory),A1 vs chance,A vs R-ALIGN,0.003996003996003996,10.721868365180468,,,42,8.042144373673036,9.453290870488315,2.679723991507432,0.023976023976023976,supported
+tdcsfog (laboratory),A2 vs detection controller,"A anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",0.39611,1.2738853503184715,-1.5209125475285172,4.018912529550828,42,,,,1.0,not supported

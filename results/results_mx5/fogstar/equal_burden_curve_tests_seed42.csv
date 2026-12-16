@@ -1,0 +1,3 @@
+comparison,observed,p_sign_flip
+"A - D* detection model, equal burden, mean timely lead >= 1 s over cue-on (0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5) (pp)",3.1117397454031117,0.13722862771372285
+"A - B-MOVE*, equal burden, mean timely lead >= 1 s over cue-on (0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5) (pp)",1.1315417256011313,0.4081559184408156

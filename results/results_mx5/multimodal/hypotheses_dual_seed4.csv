@@ -1,0 +1,6 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,ci_level,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,seed
+Multimodal FoG,A1 vs chance,A vs R-ALIGN (one-sided),9.900990099009901,10.41881188118812,13.2013201320132,-0.5178217821782187,0.6493506493506493,,,,,,,4
+Multimodal FoG,A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",0.99009900990099,,,,0.6875,-3.333333333333333,4.109589041095891,0.95,-6.789402784014367,-21.196157421753952,7.078039927404719,4
+Multimodal FoG,H1 HGB vs chance,HGB vs R-ALIGN (one-sided),12.871287128712874,11.266006600660065,13.861386138613858,1.6052805280528073,0.1848151848151848,,,,,,,4
+Multimodal FoG,H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",3.96039603960396,,,,0.40625,-5.6,10.948905109489052,0.95,-13.578805568028734,-26.378227494766225,4.288777698355968,4
+Multimodal FoG,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at the operating points, two-sided",2.9702970297029703,,,,0.5,-4.958677685950414,9.900990099009901,0.95,-6.789402784014367,-17.907902217168843,8.254176220111368,4

@@ -1,0 +1,16 @@
+cohort,zone,comparison,false_deliveries_per_h_difference,ci_low,ci_high,p_two_sided
+defog (home),"pre 4 s, post 3 s",A anticipation controller - D* detection model,49.46946434531731,35.94939191152549,62.56279366923978,1e-05
+defog (home),"pre 4 s, post 3 s",HGB anticipation controller - A anticipation controller,-75.57579186161274,-90.20346829784391,-61.9761758836535,1e-05
+defog (home),"pre 4 s, post 3 s",HGB anticipation controller - D* detection model,-26.10632751629542,-35.57141632422796,-18.238153566937566,1e-05
+defog (home),"pre 2 s, post 3 s",A anticipation controller - D* detection model,50.46854251090023,37.0067446386082,63.61421673674028,1e-05
+defog (home),"pre 2 s, post 3 s",HGB anticipation controller - A anticipation controller,-76.17132567334343,-90.9299970860336,-62.615915586709264,1e-05
+defog (home),"pre 2 s, post 3 s",HGB anticipation controller - D* detection model,-25.702783162443225,-35.37927059809093,-17.689573968029467,1e-05
+defog (home),"pre 6 s, post 3 s",A anticipation controller - D* detection model,48.90372980615454,35.605686710712455,61.82579004695937,1e-05
+defog (home),"pre 6 s, post 3 s",HGB anticipation controller - A anticipation controller,-74.90381255547317,-89.55481360011353,-61.383109204629406,1e-05
+defog (home),"pre 6 s, post 3 s",HGB anticipation controller - D* detection model,-26.000082749318626,-35.57197149949533,-18.08359579015051,1e-05
+defog (home),"pre 4 s, post 1.5 s",A anticipation controller - D* detection model,49.94580458914259,36.3810807751961,63.10139792221046,1e-05
+defog (home),"pre 4 s, post 1.5 s",HGB anticipation controller - A anticipation controller,-75.21044198304831,-89.99225930269321,-61.47561155133932,1e-05
+defog (home),"pre 4 s, post 1.5 s",HGB anticipation controller - D* detection model,-25.264637393905733,-34.952972047744296,-17.225016069151703,1e-05
+defog (home),"pre 4 s, post 4.5 s",A anticipation controller - D* detection model,49.42775572183584,35.913966777709746,62.48229332758083,1e-05
+defog (home),"pre 4 s, post 4.5 s",HGB anticipation controller - A anticipation controller,-75.50756313076866,-90.00479418675297,-62.070598811178385,1e-05
+defog (home),"pre 4 s, post 4.5 s",HGB anticipation controller - D* detection model,-26.079807408932815,-35.66743717933244,-18.12861028963845,1e-05

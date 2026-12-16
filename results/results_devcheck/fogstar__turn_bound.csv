@@ -1,0 +1,21 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+fogstar,"turn block, 1-4 s pairs",D [A + DET],0.07272727272727271,-0.1300666142539268,0.2755211597084722,0.536-0.635,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [A + DET + T],0.14545454545454545,-0.2165110307911403,0.5074201217002312,0.573-0.691,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [A + DET + G],0.018181818181818177,-0.23004798597801351,0.2664116223416499,0.509-0.567,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [A + DET + G + T],0.14545454545454545,-0.1353122479267343,0.4262213388358252,0.573-0.691,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [T],0.07272727272727274,-0.09324190983882004,0.23869645529336553,0.536-0.635,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [G],0.14545454545454548,-0.18834357653795483,0.47925266744704575,0.573-0.691,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 0)],0.07272727272727271,-0.21479378347556877,0.36024832893011416,0.536-0.635,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 1)],0.07272727272727271,-0.2093139173891349,0.3547684628436803,0.536-0.635,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 2)],0.05454545454545453,-0.1655245884125722,0.27461549750348124,0.527-0.617,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 3)],0.018181818181818177,-0.15668330374813977,0.19304694011177614,0.509-0.567,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 4)],0.05454545454545453,-0.21672962858975206,0.3258205376806611,0.527-0.617,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",dD T = D[A + DET + T] - D[A + DET],0.07272727272727274,-0.42267755815266084,0.5681321036072063,,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",net dD T = D[A + DET + T] - shuffled null,0.09090909090909091,-0.2732136423336149,0.45503182415179666,,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",dD G = D[A + DET + G] - D[A + DET],-0.054545454545454536,-0.38386996705018694,0.27477905795927793,,14.0,55.0
+fogstar,"turn block, 1-4 s pairs",dD T beyond G = D[A + DET + G + T] - D[A + DET + G],0.12727272727272726,-0.17568426984348268,0.4302297243889372,,14.0,55.0
+fogstar,pair AUC (GroupKFold-5 RF),A + DET,0.6373553719008265,,,,,
+fogstar,pair AUC (GroupKFold-5 RF),A + DET + G,0.6426446280991737,,,,,
+fogstar,pair AUC (GroupKFold-5 RF),A + DET + T,0.6476033057851239,,,,,
+fogstar,cost,ms per window (40 s slice),5.14095046303489,,,,,
+fogstar,pairs,pairs / patients,55.0,14.0,,,,

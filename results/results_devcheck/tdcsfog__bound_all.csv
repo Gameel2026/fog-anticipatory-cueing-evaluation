@@ -1,0 +1,6 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+tdcsfog,"bound, 1-4 s pairs",D [A],0.16687422166874222,0.02660948591606671,0.3071389574214177,0.583-0.704,41.0,803.0
+tdcsfog,"bound, 1-4 s pairs",D [A + DET],0.20298879202988793,0.06731981738616527,0.3386577666736106,0.601-0.725,41.0,803.0
+tdcsfog,"bound, 1-4 s pairs",dD DET,0.03611457036114571,-0.149625733529268,0.22185487425155942,,41.0,803.0
+tdcsfog,pair AUC (GroupKFold-5 RF),A,0.6304037319578356,,,,,
+tdcsfog,pair AUC (GroupKFold-5 RF),A + DET,0.6385286185521604,,,,,

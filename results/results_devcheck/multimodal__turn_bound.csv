@@ -1,0 +1,21 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+multimodal,"turn block, 1-4 s pairs",D [A + DET],0.16600790513833993,-0.10963633751771931,0.4416521477943992,0.583-0.704,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [A + DET + T],0.21343873517786555,0.014896801026297535,0.41198066932943356,0.607-0.731,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [A + DET + G],0.16205533596837945,0.01640480376684683,0.3077058681699121,0.581-0.701,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [A + DET + G + T],0.23320158102766794,0.054054294262255914,0.41234886779308,0.617-0.741,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [T],0.17786561264822134,0.03085692685709865,0.324874298439344,0.589-0.711,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [G],0.10671936758893277,-0.05952479048503728,0.27296352566290283,0.553-0.663,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 0)],0.18181818181818185,0.032185852168582996,0.3314505114677807,0.591-0.713,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 1)],0.1146245059288538,-0.08094344135077434,0.31019245320848193,0.557-0.669,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 2)],0.2213438735177866,0.08766392297743136,0.3550238240581418,0.611-0.735,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 3)],0.1383399209486166,-0.08282085600163058,0.3595006978988638,0.569-0.686,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",D [A + DET + T (shuffled 4)],0.10276679841897236,-0.10397517367674124,0.30950877051468595,0.551-0.660,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",dD T = D[A + DET + T] - D[A + DET],0.04743083003952561,-0.21635960530212658,0.3112212653811778,,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",net dD T = D[A + DET + T] - shuffled null,0.06166007905138329,-0.11197871262544393,0.2352988707282105,,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",dD G = D[A + DET + G] - D[A + DET],-0.003952569169960479,-0.2062742442376255,0.19836910589770454,,11.0,253.0
+multimodal,"turn block, 1-4 s pairs",dD T beyond G = D[A + DET + G + T] - D[A + DET + G],0.07114624505928849,-0.039381427044784256,0.18167391716336123,,11.0,253.0
+multimodal,pair AUC (GroupKFold-5 RF),A + DET,0.6970738489899857,,,,,
+multimodal,pair AUC (GroupKFold-5 RF),A + DET + G,0.6991048133856177,,,,,
+multimodal,pair AUC (GroupKFold-5 RF),A + DET + T,0.6886219125435485,,,,,
+multimodal,cost,ms per window (40 s slice),9.401435908592736,,,,,
+multimodal,pairs,pairs / patients,253.0,11.0,,,,

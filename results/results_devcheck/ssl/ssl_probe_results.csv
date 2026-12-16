@@ -1,0 +1,17 @@
+cohort,quantity,estimate,lo,hi
+tdcsfog,"pair AUC, SSL probe",0.5832688439522401,,
+tdcsfog,"pair AUC, random encoder probe",0.5929135604496836,,
+tdcsfog,"pair AUC, RF A + DET",0.6268212757576275,,
+tdcsfog,"pair AUC, MiniRocket + ridge",0.6363279668863182,,
+tdcsfog,"pair AUC, RF A + DET + SSL",0.6331890528823264,,
+tdcsfog,SSL - best existing (MiniRocket + ridge),-0.05305912293407811,-0.08397076581072682,-0.019956331280957924
+tdcsfog,SSL - random encoder,-0.009644716497443473,-0.043624755885924814,0.028520741257760173
+tdcsfog,pairs,803.0,41.0,
+defog,"pair AUC, SSL probe",0.52241884030775,,
+defog,"pair AUC, random encoder probe",0.5211897166447739,,
+defog,"pair AUC, RF A + DET",0.5138374929630325,,
+defog,"pair AUC, MiniRocket + ridge",0.5163632951773316,,
+defog,"pair AUC, RF A + DET + SSL",0.5071439294426722,,
+defog,SSL - best existing (MiniRocket + ridge),0.006055545130418394,-0.034065332302180416,0.04769277689641228
+defog,SSL - random encoder,0.001229123662976117,-0.04115698428717656,0.04764659250712512
+defog,pairs,730.0,42.0,

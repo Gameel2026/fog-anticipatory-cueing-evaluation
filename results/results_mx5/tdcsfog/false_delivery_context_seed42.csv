@@ -1,0 +1,16 @@
+cohort,cue,cue_on_%,timely_lead1_%,coverage_%,false_deliveries_per_h,false_deliveries_per_nonfog_h
+tdcsfog (laboratory),continuous cueing (always on),100.0,1.910828025477707,100.0,27.89733141724119,40.63969896519285
+tdcsfog (laboratory),ideal detector (cue on FoG windows),31.354483109890307,0.0,100.0,0.0,0.0
+tdcsfog (laboratory),ideal anticipator (cue from 4 s before onset to episode end),37.8840521710658,70.80679405520169,100.0,0.0,0.0
+tdcsfog (laboratory),A anticipation controller at equal realised cue-on,40.22684803471958,15.994005343739056,80.22177529940389,161.73310559850694,235.60621716552203
+tdcsfog (laboratory),HGB anticipation controller at equal realised cue-on,40.22684803471958,17.321404145424644,77.87421727302646,89.38857619602254,130.21764602504066
+tdcsfog (laboratory),D* detection model at equal realised cue-on,40.22684803471958,11.737767319267599,77.14536140578579,74.29719289183882,108.23313197681438
+tdcsfog (laboratory),"A anticipation controller on the frontier, false-delivery budget x1",46.162661670274495,7.32484076433121,64.22505307855626,25.01591690466229,36.442171372543825
+tdcsfog (laboratory),"A anticipation controller on the frontier, false-delivery budget x1.5",46.661997707965725,11.040339702760084,69.32059447983015,36.34511487457479,52.946086680004775
+tdcsfog (laboratory),"A anticipation controller on the frontier, false-delivery budget x2",45.47050370181726,13.057324840764329,69.10828025477707,50.03183380932458,72.88434274508765
+tdcsfog (laboratory),"HGB anticipation controller on the frontier, false-delivery budget x1",50.26831353573572,15.392781316348195,76.43312101910828,29.730958834336857,43.31085288778768
+tdcsfog (laboratory),"HGB anticipation controller on the frontier, false-delivery budget x1.5",49.547959907591,18.471337579617835,78.87473460721868,42.3044039801357,61.627336928438
+tdcsfog (laboratory),"HGB anticipation controller on the frontier, false-delivery budget x2",49.436086806250344,18.365180467091296,80.78556263269641,53.24068178924199,77.55886210962859
+tdcsfog (laboratory),"D* detection model on the frontier, false-delivery budget x1",42.46175395194005,9.12951167728238,67.8343949044586,24.622996743856074,35.86978124627351
+tdcsfog (laboratory),"D* detection model on the frontier, false-delivery budget x1.5",42.30986120459134,10.084925690021233,72.39915074309978,37.654848743928845,54.85405376757251
+tdcsfog (laboratory),"D* detection model on the frontier, false-delivery budget x2",42.211631164389786,11.889596602972398,74.52229299363056,48.00174631182581,69.92699375935766

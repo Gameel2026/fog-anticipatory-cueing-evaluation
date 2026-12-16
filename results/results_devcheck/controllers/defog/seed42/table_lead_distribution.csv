@@ -1,0 +1,45 @@
+controller,lead,cohort,episodes_pct
+A anticipation controller,0.5 s,defog (home),5.211233525502865
+A anticipation controller,1.0 s,defog (home),3.305693362885344
+A anticipation controller,1.5 s,defog (home),2.3548689262156235
+A anticipation controller,2.0 s,defog (home),1.4658665230585046
+A anticipation controller,2.5 s,defog (home),2.098788841711484
+A anticipation controller,3.0 s,defog (home),1.1740478597785202
+A anticipation controller,3.5 s,defog (home),1.3576414148333964
+A anticipation controller,4.0 s,defog (home),1.5151515151515151
+A anticipation controller,>= 4.5 s,defog (home),7.601841030494334
+A anticipation controller,carry-over run (not counted),defog (home),0.8986575271962063
+A anticipation controller,not on before onset,defog (home),63.082701053818504
+HGB anticipation controller,0.5 s,defog (home),3.3327783081401456
+HGB anticipation controller,1.0 s,defog (home),1.6233766233766234
+HGB anticipation controller,1.5 s,defog (home),1.3209013455395076
+HGB anticipation controller,2.0 s,defog (home),1.7750767832895038
+HGB anticipation controller,2.5 s,defog (home),1.6668516750643956
+HGB anticipation controller,3.0 s,defog (home),1.081326040262437
+HGB anticipation controller,3.5 s,defog (home),1.7316017316017316
+HGB anticipation controller,4.0 s,defog (home),0.9953009788755376
+HGB anticipation controller,>= 4.5 s,defog (home),11.795611754548151
+HGB anticipation controller,carry-over run (not counted),defog (home),1.36437639722728
+HGB anticipation controller,not on before onset,defog (home),58.55348371773813
+HGB detection model,0.5 s,defog (home),2.4759989890683753
+HGB detection model,1.0 s,defog (home),1.8002913394994984
+HGB detection model,1.5 s,defog (home),1.6365551234857372
+HGB detection model,2.0 s,defog (home),1.3222611915673286
+HGB detection model,2.5 s,defog (home),1.4332834071446345
+HGB detection model,3.0 s,defog (home),0.8262653654735244
+HGB detection model,3.5 s,defog (home),0.8789793659099796
+HGB detection model,4.0 s,defog (home),0.8789793659099796
+HGB detection model,>= 4.5 s,defog (home),12.685897555203693
+HGB detection model,carry-over run (not counted),defog (home),0.7707542576848714
+HGB detection model,not on before onset,defog (home),57.82695611448261
+D* detection model,0.5 s,defog (home),3.1086996200408104
+D* detection model,1.0 s,defog (home),1.5405444473491616
+D* detection model,1.5 s,defog (home),1.948051948051948
+D* detection model,2.0 s,defog (home),1.8674375651693271
+D* detection model,2.5 s,defog (home),1.759212456944219
+D* detection model,3.0 s,defog (home),1.3517049562414323
+D* detection model,3.5 s,defog (home),0.893411591143353
+D* detection model,4.0 s,defog (home),1.0270296315661076
+D* detection model,>= 4.5 s,defog (home),9.222309338187003
+D* detection model,carry-over run (not counted),defog (home),1.3539227493862735
+D* detection model,not on before onset,defog (home),63.21676996233225

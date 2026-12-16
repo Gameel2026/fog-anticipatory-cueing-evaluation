@@ -1,0 +1,5 @@
+hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,cost_timely_lead1_pp (hysteresis - single),cost_ci_low,cost_ci_high,p_holm,result,seed
+H1 detection,controller vs R-ACT,74.71910112359551,41.20818619582665,43.90449438202246,33.51091492776886,0.000999000999000999,,,,,,0.001998001998001998,supported,4
+H2 anticipation,no eligible chance reference,,,,,,,,,,,,not tested,4
+H3 beyond movement,"controller - B-MOVE, timely lead >= 1 s (pp)",3.451043338683788,,,,0.0015599844001559983,1.5612791491343316,5.326223006248853,,,,0.001998001998001998,supported,4
+H4 hysteresis,"single threshold - hysteresis, false deliveries/h",59.87630244609127,,,,9.99990000099999e-06,50.803663302849245,71.94579093833404,-5.136436597110754,-6.743755200752618,-3.8212541411948164,2.999970000299997e-05,supported,4

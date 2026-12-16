@@ -1,0 +1,16 @@
+cohort,zone,comparison,false_deliveries_per_h_difference,ci_low,ci_high,p_two_sided
+FoG-STAR,"pre 4 s, post 3 s",A anticipation controller - D* detection model,32.161365642005656,-11.22681524424612,83.00898381823565,0.14726
+FoG-STAR,"pre 4 s, post 3 s",HGB anticipation controller - A anticipation controller,-59.71637186476543,-104.10866139314467,-21.205226938401413,0.00345
+FoG-STAR,"pre 4 s, post 3 s",HGB anticipation controller - D* detection model,-27.55500622275976,-54.14727639521058,2.446752349809136,0.06735
+FoG-STAR,"pre 2 s, post 3 s",A anticipation controller - D* detection model,36.83273369004395,-8.873609002500455,90.30465934295944,0.11311
+FoG-STAR,"pre 2 s, post 3 s",HGB anticipation controller - A anticipation controller,-64.6242564319138,-111.26021471831028,-23.980461114835684,0.00256
+FoG-STAR,"pre 2 s, post 3 s",HGB anticipation controller - D* detection model,-27.79152274186987,-55.99200010668883,3.7877852290589265,0.07742
+FoG-STAR,"pre 6 s, post 3 s",A anticipation controller - D* detection model,28.324210394663822,-13.857578042248228,77.18620575374561,0.18968
+FoG-STAR,"pre 6 s, post 3 s",HGB anticipation controller - A anticipation controller,-57.86393333987342,-101.24176339211358,-19.8446506776234,0.00389
+FoG-STAR,"pre 6 s, post 3 s",HGB anticipation controller - D* detection model,-29.5397229452096,-55.106261521644456,-1.0437900759244676,0.04387
+FoG-STAR,"pre 4 s, post 1.5 s",A anticipation controller - D* detection model,33.66953740403734,-10.28331391711277,85.31407230596433,0.13366
+FoG-STAR,"pre 4 s, post 1.5 s",HGB anticipation controller - A anticipation controller,-61.84407465109132,-106.11262514510685,-23.45039206524833,0.00251
+FoG-STAR,"pre 4 s, post 1.5 s",HGB anticipation controller - D* detection model,-28.17453724705397,-55.50313105478277,2.669513709890599,0.0689
+FoG-STAR,"pre 4 s, post 4.5 s",A anticipation controller - D* detection model,32.552104260741146,-11.26664773015529,84.38076779407407,0.14637
+FoG-STAR,"pre 4 s, post 4.5 s",HGB anticipation controller - A anticipation controller,-58.481644815785224,-102.1627958074997,-20.991889841600514,0.00297
+FoG-STAR,"pre 4 s, post 4.5 s",HGB anticipation controller - D* detection model,-25.929540555044074,-53.30104660694924,4.982918191576567,0.08994

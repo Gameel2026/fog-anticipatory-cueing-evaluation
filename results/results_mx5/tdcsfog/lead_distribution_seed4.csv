@@ -1,0 +1,45 @@
+controller,lead,episodes
+A anticipation controller,0.5 s,13
+A anticipation controller,1.0 s,14
+A anticipation controller,1.5 s,17
+A anticipation controller,2.0 s,19
+A anticipation controller,2.5 s,14
+A anticipation controller,3.0 s,12
+A anticipation controller,3.5 s,11
+A anticipation controller,4.0 s,11
+A anticipation controller,>= 4.5 s,64
+A anticipation controller,carry-over run (not counted),5
+A anticipation controller,not on before onset,689
+HGB anticipation controller,0.5 s,27
+HGB anticipation controller,1.0 s,28
+HGB anticipation controller,1.5 s,17
+HGB anticipation controller,2.0 s,25
+HGB anticipation controller,2.5 s,29
+HGB anticipation controller,3.0 s,16
+HGB anticipation controller,3.5 s,13
+HGB anticipation controller,4.0 s,23
+HGB anticipation controller,>= 4.5 s,218
+HGB anticipation controller,carry-over run (not counted),8
+HGB anticipation controller,not on before onset,400
+D detection controller,0.5 s,17
+D detection controller,1.0 s,16
+D detection controller,1.5 s,12
+D detection controller,2.0 s,10
+D detection controller,2.5 s,13
+D detection controller,3.0 s,11
+D detection controller,3.5 s,11
+D detection controller,4.0 s,6
+D detection controller,>= 4.5 s,102
+D detection controller,carry-over run (not counted),8
+D detection controller,not on before onset,603
+A or D (combined cue),0.5 s,18
+A or D (combined cue),1.0 s,19
+A or D (combined cue),1.5 s,15
+A or D (combined cue),2.0 s,20
+A or D (combined cue),2.5 s,21
+A or D (combined cue),3.0 s,10
+A or D (combined cue),3.5 s,12
+A or D (combined cue),4.0 s,14
+A or D (combined cue),>= 4.5 s,138
+A or D (combined cue),carry-over run (not counted),4
+A or D (combined cue),not on before onset,525

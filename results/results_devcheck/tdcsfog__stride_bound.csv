@@ -1,0 +1,43 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+tdcsfog,"stride block, 1-4 s pairs",D [A],0.16687422166874222,0.02660948591606671,0.3071389574214177,0.583-0.704,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET],0.20298879202988793,0.06731981738616527,0.3386577666736106,0.601-0.725,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET + S],0.20174346201743462,0.06225074035237074,0.34123618368249853,0.601-0.725,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET + LH],0.1718555417185554,0.035220338888707986,0.30849074454840286,0.586-0.707,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET + LH + S],0.22042341220423411,0.08521891775931972,0.3556279066491485,0.610-0.735,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [S],0.13574097135740976,0.018875615807704416,0.2526063269071151,0.568-0.684,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [LH],0.18929016189290165,0.0953086652741928,0.2832716585116105,0.595-0.718,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 0)],0.14196762141967625,0.01683519838089617,0.26710004445845636,0.571-0.688,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 1)],0.13325031133250312,0.010896992147483492,0.2556036305175228,0.567-0.683,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 2)],0.16811955168119552,0.03116443405875499,0.305074669303636,0.584-0.705,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 3)],0.10336239103362391,-0.008390516156585148,0.21511529822383296,0.552-0.661,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",D [A + DET + S (shuffled 4)],0.14819427148194272,0.031464918499500075,0.2649236244643854,0.574-0.692,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",dD DET = D[A + DET] - D[A],0.03611457036114571,-0.149625733529268,0.22185487425155942,,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",dD S = D[A + DET + S] - D[A + DET],-0.001245330012453305,-0.19336029613026795,0.19086963610536134,,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs","dD S null (shuffled, mean of 5)",-0.06400996264009962,-0.18077636086504265,0.052756435584843414,,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",net dD S = dD S - null,0.06276463262764631,-0.07140286091976755,0.19693212617506017,,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",dD LH = D[A + DET + LH] - D[A + DET],-0.031133250311332517,-0.18875829305605898,0.12649179243339395,,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs",dD S beyond LH = D[A + DET + LH + S] - D[A + DET + LH],0.048567870485678705,-0.0976145517446742,0.19475029271603161,,41.0,803.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A],0.221264367816092,0.02142625998066469,0.42110247565151926,0.611-0.735,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET],0.26436781609195403,0.048897149381047444,0.4798384828028606,0.632-0.757,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S],0.2586206896551725,0.12576707701833695,0.391474302292008,0.629-0.754,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET + LH],0.23275862068965517,0.03627143360624255,0.42924580777306776,0.616-0.741,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET + LH + S],0.29022988505747127,0.1365027812720717,0.4439569888428708,0.645-0.769,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [S],0.19540229885057472,-0.04714992416428315,0.4379545218654326,0.598-0.721,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [LH],0.22701149425287356,0.06262887592168481,0.3913941125840623,0.614-0.738,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 0)],0.16954022988505746,-0.0004391251151012743,0.33951958488521616,0.585-0.706,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 1)],0.25574712643678155,0.04817350790789793,0.46332074496566517,0.628-0.753,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 2)],0.1695402298850575,0.025288159051876452,0.3137923007182385,0.585-0.706,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 3)],0.1810344827586207,-0.026323566188171416,0.38839253170541277,0.591-0.713,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",D [A + DET + S (shuffled 4)],0.23563218390804597,0.053129186697869535,0.4181351811182224,0.618-0.743,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",dD DET = D[A + DET] - D[A],0.043103448275862044,-0.23249578431367157,0.31870268086539566,,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",dD S = D[A + DET + S] - D[A + DET],-0.005747126436781547,-0.27159528719396575,0.26010103432040266,,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history","dD S null (shuffled, mean of 5)",-0.06206896551724142,-0.2183968042868604,0.09425887325237756,,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",net dD S = dD S - null,0.05632183908045987,-0.1246759536323303,0.23731963179325005,,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",dD LH = D[A + DET + LH] - D[A + DET],-0.03160919540229887,-0.260016875378853,0.19679848457425528,,40.0,348.0
+tdcsfog,"stride block, 1-4 s pairs with 30 s history",dD S beyond LH = D[A + DET + LH + S] - D[A + DET + LH],0.057471264367816105,-0.12006205285043003,0.23500458158606224,,40.0,348.0
+tdcsfog,pair AUC (GroupKFold-5 RF),A + DET,0.6385286185521604,,,,,
+tdcsfog,pair AUC (GroupKFold-5 RF),A + DET + S,0.6530073246496249,,,,,
+tdcsfog,pair AUC (GroupKFold-5 RF),A + DET + LH,0.6622720836712886,,,,,
+tdcsfog,pair AUC (GroupKFold-5 RF),A + DET + LH + S,0.6646169640932431,,,,,
+tdcsfog,cost,"ms per window (naive, 40 s slice)",2.798572126984745,,,,,
+tdcsfog,cost,median events in 30 s,41.0,,,,,

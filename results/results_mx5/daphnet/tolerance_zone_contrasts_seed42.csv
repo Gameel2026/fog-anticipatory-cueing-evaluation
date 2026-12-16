@@ -1,0 +1,16 @@
+cohort,zone,comparison,false_deliveries_per_h_difference,ci_low,ci_high,p_two_sided
+DAPHNET,"pre 4 s, post 3 s",A anticipation controller - D* detection model,18.806869165552445,-17.33011525192002,52.297210442247525,0.259765625
+DAPHNET,"pre 4 s, post 3 s",HGB anticipation controller - A anticipation controller,-23.69242433134534,-41.958535121301445,-2.9929994192782177,0.033203125
+DAPHNET,"pre 4 s, post 3 s",HGB anticipation controller - D* detection model,-4.885555165792898,-46.16593166426285,36.34192042743414,0.80859375
+DAPHNET,"pre 2 s, post 3 s",A anticipation controller - D* detection model,20.877365653341187,-15.043813987575495,53.953210123295726,0.201171875
+DAPHNET,"pre 2 s, post 3 s",HGB anticipation controller - A anticipation controller,-25.170959602179778,-45.416865644383755,-3.8601131373039523,0.033203125
+DAPHNET,"pre 2 s, post 3 s",HGB anticipation controller - D* detection model,-4.29359394883859,-44.297462290421954,36.332616568864694,0.828125
+DAPHNET,"pre 6 s, post 3 s",A anticipation controller - D* detection model,18.235097898930274,-17.081976423638647,51.085867709446546,0.267578125
+DAPHNET,"pre 6 s, post 3 s",HGB anticipation controller - A anticipation controller,-23.51065074731562,-41.24600218732246,-4.23423228652768,0.029296875
+DAPHNET,"pre 6 s, post 3 s",HGB anticipation controller - D* detection model,-5.275552848385351,-47.81506145770834,35.72643275624904,0.78515625
+DAPHNET,"pre 4 s, post 1.5 s",A anticipation controller - D* detection model,19.26854723998074,-18.119682811805802,53.196806254404905,0.251953125
+DAPHNET,"pre 4 s, post 1.5 s",HGB anticipation controller - A anticipation controller,-24.344742715668534,-43.28250927310246,-4.675381231982418,0.029296875
+DAPHNET,"pre 4 s, post 1.5 s",HGB anticipation controller - D* detection model,-5.076195475687793,-47.68668159753396,36.52160540341088,0.802734375
+DAPHNET,"pre 4 s, post 4.5 s",A anticipation controller - D* detection model,18.309590712341713,-17.392612586877448,52.52153603142461,0.27734375
+DAPHNET,"pre 4 s, post 4.5 s",HGB anticipation controller - A anticipation controller,-23.47209804791965,-41.4846865653127,-4.1341545621885105,0.03125
+DAPHNET,"pre 4 s, post 4.5 s",HGB anticipation controller - D* detection model,-5.162507335577941,-45.53384243825768,35.604144450208935,0.796875

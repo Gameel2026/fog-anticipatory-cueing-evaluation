@@ -1,0 +1,4 @@
+cohort,comparison,x,o,timely_lead1_difference_pp,ci_low,ci_high,p_two_sided,p_one_sided_greater,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,fd_p_two_sided
+tdcsfog (laboratory),A anticipation controller - D* detection model,A anticipation controller,D* detection model,4.256238024471463,1.155926438455024,7.254806208826681,0.00976,0.00488,87.4359127066681,65.5233485270161,115.9241516710339,1e-05
+tdcsfog (laboratory),HGB anticipation controller - A anticipation controller,HGB anticipation controller,A anticipation controller,1.3273988016855809,-2.426779147089189,4.839693048447644,0.46756,0.23378,-72.3445294024844,-97.33646573647242,-53.18970532503437,1e-05
+tdcsfog (laboratory),HGB anticipation controller - D* detection model,HGB anticipation controller,D* detection model,5.5836368261570435,1.1948389130809298,9.581127088488913,0.01538,0.00769,15.09138330418373,7.752177692565966,24.38194701585471,5e-05

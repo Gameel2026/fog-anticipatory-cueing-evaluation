@@ -1,0 +1,9 @@
+reference,metric,G-ACT,G-ANT,G-TASK,G0,eligible,eligible_nulls,G-TIME
+R-ALIGN,coverage_%,0.005,0.84,0.01,0.045,False,True,0.2825
+R-ALIGN,timely_lead1_%,0.0025,0.995,0.0225,0.0675,True,True,0.055
+R-CS,coverage_%,0.0175,0.7375,0.0075,0.035,False,True,0.115
+R-CS,timely_lead1_%,0.0025,0.9975,0.0125,0.04,True,True,0.045
+R-J4,coverage_%,0.035,0.6,0.005,0.025,True,True,0.0625
+R-J4,timely_lead1_%,0.0,0.9925,0.0275,0.04,False,True,0.075
+R-STRAT,coverage_%,0.0,0.2725,0.0025,0.0,True,True,0.0
+R-STRAT,timely_lead1_%,0.01,0.9725,0.01,0.005,True,True,0.0025

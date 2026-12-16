@@ -1,0 +1,6 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,ci_level,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,seed
+defog (home),A1 vs chance,A vs R-STRAT (one-sided),14.069264069264069,12.802056277056275,14.610389610389609,1.2672077922077918,0.1258741258741259,,,,,,,1
+defog (home),A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",1.909743281640728,,,,0.0456,0.05393685219393187,4.045523641327597,0.95,48.46727702076458,35.59966357474987,61.28734382261383,1
+defog (home),H1 HGB vs chance,HGB vs R-STRAT (one-sided),10.606060606060606,11.556385281385284,13.095238095238097,-0.9503246753246763,0.8491508491508492,,,,,,,1
+defog (home),H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",-2.183830989643408,,,,0.11715,-4.609180797161341,0.6034163710269023,0.95,-25.74238203867491,-36.915605469560106,-16.44527274159957,1
+defog (home),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",-4.093574271284136,,,,0.01015,-6.913594643383894,-1.1338207242321043,0.95,-74.20965905943947,-91.36819034983758,-58.99151545991909,1

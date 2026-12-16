@@ -1,0 +1,45 @@
+controller,lead,cohort,episodes_pct
+A anticipation controller,0.5 s,Twente (semi-free living),8.816868308872047
+A anticipation controller,1.0 s,Twente (semi-free living),5.136436597110754
+A anticipation controller,1.5 s,Twente (semi-free living),3.0078308323751424
+A anticipation controller,2.0 s,Twente (semi-free living),2.0752952751641818
+A anticipation controller,2.5 s,Twente (semi-free living),1.1235955056179776
+A anticipation controller,3.0 s,Twente (semi-free living),0.7606398211391877
+A anticipation controller,3.5 s,Twente (semi-free living),0.691765091721394
+A anticipation controller,4.0 s,Twente (semi-free living),0.9211534647988988
+A anticipation controller,>= 4.5 s,Twente (semi-free living),5.591613370776884
+A anticipation controller,carry-over run (not counted),Twente (semi-free living),1.4524049128605818
+A anticipation controller,not on before onset,Twente (semi-free living),69.53957177943455
+HGB anticipation controller,0.5 s,Twente (semi-free living),9.840752548526872
+HGB anticipation controller,1.0 s,Twente (semi-free living),5.733095190469999
+HGB anticipation controller,1.5 s,Twente (semi-free living),2.631429142931441
+HGB anticipation controller,2.0 s,Twente (semi-free living),2.1077476490349323
+HGB anticipation controller,2.5 s,Twente (semi-free living),1.8353717613573335
+HGB anticipation controller,3.0 s,Twente (semi-free living),1.6472769995144867
+HGB anticipation controller,3.5 s,Twente (semi-free living),1.3295051305572885
+HGB anticipation controller,4.0 s,Twente (semi-free living),0.6663802744597561
+HGB anticipation controller,>= 4.5 s,Twente (semi-free living),7.223113964686998
+HGB anticipation controller,carry-over run (not counted),Twente (semi-free living),1.2735740085483447
+HGB anticipation controller,not on before onset,Twente (semi-free living),63.694797643436814
+HGB detection model,0.5 s,Twente (semi-free living),14.461783794733504
+HGB detection model,1.0 s,Twente (semi-free living),8.070835368307668
+HGB detection model,1.5 s,Twente (semi-free living),2.5541768439522805
+HGB detection model,2.0 s,Twente (semi-free living),1.247491102013535
+HGB detection model,2.5 s,Twente (semi-free living),1.0869774583538239
+HGB detection model,3.0 s,Twente (semi-free living),1.203852327447833
+HGB detection model,3.5 s,Twente (semi-free living),0.6054365273746908
+HGB detection model,4.0 s,Twente (semi-free living),0.5181589782432868
+HGB detection model,>= 4.5 s,Twente (semi-free living),3.8764184512505335
+HGB detection model,carry-over run (not counted),Twente (semi-free living),0.8828250401284109
+HGB detection model,not on before onset,Twente (semi-free living),61.85791053318988
+D* detection model,0.5 s,Twente (semi-free living),10.047726374700076
+D* detection model,1.0 s,Twente (semi-free living),3.5473820761937462
+D* detection model,1.5 s,Twente (semi-free living),2.5522891394459317
+D* detection model,2.0 s,Twente (semi-free living),2.118535685795136
+D* detection model,2.5 s,Twente (semi-free living),1.2358634022373813
+D* detection model,3.0 s,Twente (semi-free living),0.6740656494283924
+D* detection model,3.5 s,Twente (semi-free living),0.5457158371288864
+D* detection model,4.0 s,Twente (semi-free living),0.48154093097913325
+D* detection model,>= 4.5 s,Twente (semi-free living),2.6964153542842264
+D* detection model,carry-over run (not counted),Twente (semi-free living),1.1235955056179776
+D* detection model,not on before onset,Twente (semi-free living),73.14704505778253

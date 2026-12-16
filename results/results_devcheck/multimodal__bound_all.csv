@@ -1,0 +1,6 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+multimodal,"bound, 1-4 s pairs",D [A],0.16600790513834,-0.04053053044017657,0.37254634071685655,0.583-0.704,11.0,253.0
+multimodal,"bound, 1-4 s pairs",D [A + DET],0.16600790513833993,-0.10963633751771931,0.4416521477943992,0.583-0.704,11.0,253.0
+multimodal,"bound, 1-4 s pairs",dD DET,-5.551115123125783e-17,-0.26388508566620833,0.2638850856662082,,11.0,253.0
+multimodal,pair AUC (GroupKFold-5 RF),A,0.6650002343420457,,,,,
+multimodal,pair AUC (GroupKFold-5 RF),A + DET,0.6970738489899857,,,,,

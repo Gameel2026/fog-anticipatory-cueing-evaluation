@@ -1,0 +1,4 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,cost_timely_lead1_pp (hysteresis - single),cost_ci_low,cost_ci_high,seed
+FoG-STAR,K1 detection,controller vs R-CS,68.31683168316832,56.10792079207921,61.38613861386139,12.208910891089104,0.000999000999000999,,,,,,42
+FoG-STAR,K2 anticipation,controller vs R-CS,9.900990099009901,14.900990099009901,20.792079207920793,-5.0,0.9630369630369631,,,,,,42
+FoG-STAR,K3 hysteresis,"single threshold - hysteresis, false deliveries/h",81.94688627741279,,,,9.99990000099999e-06,58.02300539532666,110.36003685041626,-0.9900990099009901,-5.0,2.2988505747126435,42

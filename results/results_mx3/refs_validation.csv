@@ -1,0 +1,7 @@
+reference,metric,G-ACT,G-ANT,G0,eligible
+R-ACT,coverage_%,0.0,1.0,0.0025,True
+R-ACT,timely_lead1_%,0.08,1.0,0.0075,False
+R-CS,coverage_%,0.0,1.0,0.0275,True
+R-CS,timely_lead1_%,1.0,1.0,0.0525,False
+R-J4,coverage_%,0.0,1.0,0.0075,True
+R-J4,timely_lead1_%,0.9725,1.0,0.08,False

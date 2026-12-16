@@ -1,0 +1,4 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,cost_timely_lead1_pp (hysteresis - single),cost_ci_low,cost_ci_high,seed
+DAPHNET,K1 detection,controller vs R-CS,81.77966101694916,39.271610169491524,46.1864406779661,42.508050847457625,0.000999000999000999,,,,,,3
+DAPHNET,K2 anticipation,controller vs R-STRAT,12.288135593220339,6.057499999999998,8.898305084745763,6.230635593220341,0.0012998700129987,,,,,,3
+DAPHNET,K3 hysteresis,"single threshold - hysteresis, false deliveries/h",56.34782608695652,,,,0.001049989500104999,36.358110703726844,92.25382225254549,-4.237288135593221,-9.949783408156517,0.0,3

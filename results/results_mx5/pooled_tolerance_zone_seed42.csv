@@ -1,0 +1,16 @@
+zone,comparison,false_deliveries_per_h_difference,ci_low,ci_high,p_two_sided
+"pre 4 s, post 3 s",HGB anticipation controller - A anticipation controller,-29.673870175204975,-39.75549922397224,-21.500180518908184,1e-05
+"pre 4 s, post 3 s",A anticipation controller - D* detection model,37.02477256338516,26.039445357040925,49.7950539967007,1e-05
+"pre 4 s, post 3 s",HGB anticipation controller - D* detection model,7.350902388180185,1.010367791280024,13.504962645703499,0.02263
+"pre 2 s, post 3 s",HGB anticipation controller - A anticipation controller,-30.093562821458686,-40.366197672413996,-21.77070452536608,1e-05
+"pre 2 s, post 3 s",A anticipation controller - D* detection model,37.78763488226876,26.494875289591743,50.90575983674418,1e-05
+"pre 2 s, post 3 s",HGB anticipation controller - D* detection model,7.6940720608100746,1.1095299959290505,14.078904692880137,0.02188
+"pre 6 s, post 3 s",HGB anticipation controller - A anticipation controller,-29.201957781333356,-39.107454747337755,-21.164008377783336,1e-05
+"pre 6 s, post 3 s",A anticipation controller - D* detection model,36.344856726382275,25.50798469397306,48.94514106034936,1e-05
+"pre 6 s, post 3 s",HGB anticipation controller - D* detection model,7.14289894504892,0.8178755555607168,13.301371523372175,0.02661
+"pre 4 s, post 1.5 s",HGB anticipation controller - A anticipation controller,-29.951387411572753,-40.02640170565812,-21.81750158672225,1e-05
+"pre 4 s, post 1.5 s",A anticipation controller - D* detection model,37.67514556716833,26.651313529354212,50.53012976702384,1e-05
+"pre 4 s, post 1.5 s",HGB anticipation controller - D* detection model,7.723758155595574,1.341397746195309,13.95672417403627,0.01722
+"pre 4 s, post 4.5 s",HGB anticipation controller - A anticipation controller,-29.490712328553634,-39.53215720709406,-21.37313253019468,1e-05
+"pre 4 s, post 4.5 s",A anticipation controller - D* detection model,36.44783155723833,25.445658675671325,49.21957012381648,1e-05
+"pre 4 s, post 4.5 s",HGB anticipation controller - D* detection model,6.957119228684703,0.5116279781868596,13.191062209720789,0.03436

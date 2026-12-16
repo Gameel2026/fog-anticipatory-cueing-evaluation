@@ -1,0 +1,7 @@
+cohort,cue,onsets,n,timely_lead1 credited,credited by a carry-over run
+tdcsfog,D,all onsets,942,94,5
+tdcsfog,D,clustered onsets,535,47,5
+tdcsfog,D,evaluation onsets,803,89,5
+tdcsfog,A (mx5 operating point),all onsets,942,112,8
+tdcsfog,A (mx5 operating point),clustered onsets,535,46,8
+tdcsfog,A (mx5 operating point),evaluation onsets,803,89,8

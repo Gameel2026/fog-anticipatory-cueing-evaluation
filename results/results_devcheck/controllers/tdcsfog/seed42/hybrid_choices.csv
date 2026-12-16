@@ -1,0 +1,4651 @@
+controller,subject,variant,key,fusion,smooth,gap
+Hybrid (H + HGB-D),1,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),1,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),1,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),1,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),1,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),1,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),1,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),1,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),1,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),1,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),1,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,T2-4,mean,2,0.0
+Hybrid (H + HGB-D),1,burden,T2-3,mean,2,0.0
+Hybrid (H + HGB-D),1,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),1,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),2,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),2,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),2,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),2,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),2,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),2,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),2,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),2,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),2,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),2,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),2,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),3,frontier,x1,max,4,0.2
+Hybrid (H + HGB-D),3,frontier,x1.5,mean,1,0.2
+Hybrid (H + HGB-D),3,frontier,x2,mean,4,0.0
+Hybrid (H + HGB-D),3,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),3,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),3,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,0.05,mean,2,0.1
+Hybrid (H + HGB-D),3,burden,0.10,max,4,0.0
+Hybrid (H + HGB-D),3,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),3,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),3,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),3,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),4,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),4,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),4,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),4,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),4,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),4,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),4,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),4,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),4,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),4,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,T2-5,mean,2,0.0
+Hybrid (H + HGB-D),4,burden,T2-4,mean,4,0.0
+Hybrid (H + HGB-D),4,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),4,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),5,frontier,x1,mean,1,0.3
+Hybrid (H + HGB-D),5,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),5,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),5,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),5,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),5,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),5,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),5,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),5,burden,0.20,max,1,0.1
+Hybrid (H + HGB-D),5,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),5,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),5,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),6,frontier,x1,mean,1,0.3
+Hybrid (H + HGB-D),6,frontier,x1.5,mean,1,0.2
+Hybrid (H + HGB-D),6,frontier,x2,mean,4,0.0
+Hybrid (H + HGB-D),6,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),6,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),6,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),6,burden,0.10,max,1,0.1
+Hybrid (H + HGB-D),6,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),6,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),6,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),6,burden,T2-4,max,1,0.0
+Hybrid (H + HGB-D),6,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),6,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),7,frontier,x1,mean,8,0.1
+Hybrid (H + HGB-D),7,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),7,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),7,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),7,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),7,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),7,burden,d_target,mean,2,0.0
+Hybrid (H + HGB-D),7,burden,0.05,max,8,0.0
+Hybrid (H + HGB-D),7,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),7,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),7,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),7,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),7,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),7,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),8,burden,primary,mean,2,0.0
+Hybrid (H + HGB-D),8,frontier,x1,mean,1,0.2
+Hybrid (H + HGB-D),8,frontier,x1.5,mean,2,0.0
+Hybrid (H + HGB-D),8,frontier,x2,mean,2,0.0
+Hybrid (H + HGB-D),8,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),8,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),8,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),8,burden,d_target,max,2,0.0
+Hybrid (H + HGB-D),8,burden,0.05,mean,8,0.0
+Hybrid (H + HGB-D),8,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),8,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),8,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),8,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),8,burden,0.40,mean,2,0.0
+Hybrid (H + HGB-D),8,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),8,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),8,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),8,burden,T2-3,max,1,0.0
+Hybrid (H + HGB-D),8,burden,T2-2,mean,2,0.0
+Hybrid (H + HGB-D),8,burden,T2-1,max,2,0.0
+Hybrid (H + HGB-D),8,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),8,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),8,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),8,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),8,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),9,frontier,x1,max,4,0.1
+Hybrid (H + HGB-D),9,frontier,x1.5,mean,2,0.0
+Hybrid (H + HGB-D),9,frontier,x2,mean,1,0.0
+Hybrid (H + HGB-D),9,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),9,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),9,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,d_target,max,2,0.0
+Hybrid (H + HGB-D),9,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),9,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),9,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),9,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),9,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,T2-1,max,2,0.0
+Hybrid (H + HGB-D),9,burden,T2+1,max,1,0.0
+Hybrid (H + HGB-D),9,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),9,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),9,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,primary,max,1,0.0
+Hybrid (H + HGB-D),10,frontier,x1,mean,4,0.3
+Hybrid (H + HGB-D),10,frontier,x1.5,mean,4,0.2
+Hybrid (H + HGB-D),10,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),10,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),10,frontier,x4,max,1,0.0
+Hybrid (H + HGB-D),10,frontier,x6,max,1,0.0
+Hybrid (H + HGB-D),10,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,0.05,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),10,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),10,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),10,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),10,burden,T2-1,max,1,0.0
+Hybrid (H + HGB-D),10,burden,T2+1,max,1,0.0
+Hybrid (H + HGB-D),10,burden,T2+2,max,1,0.0
+Hybrid (H + HGB-D),10,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),10,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),10,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),11,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),11,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),11,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),11,frontier,x3,max,2,0.0
+Hybrid (H + HGB-D),11,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),11,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,d_target,max,1,0.0
+Hybrid (H + HGB-D),11,burden,0.05,max,1,0.1
+Hybrid (H + HGB-D),11,burden,0.10,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),11,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),11,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,0.40,max,1,0.0
+Hybrid (H + HGB-D),11,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,T2-3,max,1,0.0
+Hybrid (H + HGB-D),11,burden,T2-2,max,1,0.0
+Hybrid (H + HGB-D),11,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),11,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),12,frontier,x1,mean,1,0.3
+Hybrid (H + HGB-D),12,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),12,frontier,x2,mean,4,0.0
+Hybrid (H + HGB-D),12,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),12,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),12,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,0.05,max,1,0.1
+Hybrid (H + HGB-D),12,burden,0.10,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),12,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),12,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),12,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),12,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),12,burden,T2+5,max,1,0.0
+Hybrid (H + HGB-D),13,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),13,frontier,x1,mean,8,0.1
+Hybrid (H + HGB-D),13,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),13,frontier,x2,mean,1,0.1
+Hybrid (H + HGB-D),13,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),13,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),13,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),13,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),13,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),13,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),13,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2-2,max,1,0.0
+Hybrid (H + HGB-D),13,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),13,burden,T2+5,mean,2,0.0
+Hybrid (H + HGB-D),14,burden,primary,max,1,0.0
+Hybrid (H + HGB-D),14,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),14,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),14,frontier,x2,mean,1,0.2
+Hybrid (H + HGB-D),14,frontier,x3,max,2,0.0
+Hybrid (H + HGB-D),14,frontier,x4,max,1,0.0
+Hybrid (H + HGB-D),14,frontier,x6,max,1,0.0
+Hybrid (H + HGB-D),14,burden,d_target,max,1,0.0
+Hybrid (H + HGB-D),14,burden,0.05,mean,8,0.0
+Hybrid (H + HGB-D),14,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),14,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),14,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),14,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),14,burden,0.40,max,1,0.0
+Hybrid (H + HGB-D),14,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),14,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),14,burden,T2-4,max,1,0.0
+Hybrid (H + HGB-D),14,burden,T2-3,max,1,0.0
+Hybrid (H + HGB-D),14,burden,T2-2,max,1,0.0
+Hybrid (H + HGB-D),14,burden,T2-1,max,1,0.0
+Hybrid (H + HGB-D),14,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),14,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),14,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),14,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),14,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),15,burden,primary,max,1,0.0
+Hybrid (H + HGB-D),15,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),15,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),15,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),15,frontier,x3,max,2,0.0
+Hybrid (H + HGB-D),15,frontier,x4,max,2,0.0
+Hybrid (H + HGB-D),15,frontier,x6,max,2,0.0
+Hybrid (H + HGB-D),15,burden,d_target,max,2,0.0
+Hybrid (H + HGB-D),15,burden,0.05,mean,8,0.0
+Hybrid (H + HGB-D),15,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),15,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),15,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),15,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),15,burden,0.40,max,2,0.0
+Hybrid (H + HGB-D),15,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),15,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),15,burden,T2-4,mean,2,0.0
+Hybrid (H + HGB-D),15,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),15,burden,T2-2,max,2,0.0
+Hybrid (H + HGB-D),15,burden,T2-1,max,2,0.0
+Hybrid (H + HGB-D),15,burden,T2+1,mean,2,0.0
+Hybrid (H + HGB-D),15,burden,T2+2,mean,2,0.0
+Hybrid (H + HGB-D),15,burden,T2+3,mean,2,0.0
+Hybrid (H + HGB-D),15,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),15,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),16,frontier,x1,mean,2,0.2
+Hybrid (H + HGB-D),16,frontier,x1.5,mean,2,0.1
+Hybrid (H + HGB-D),16,frontier,x2,mean,4,0.0
+Hybrid (H + HGB-D),16,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),16,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),16,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),16,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),16,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),16,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,T2+2,mean,2,0.0
+Hybrid (H + HGB-D),16,burden,T2+3,mean,2,0.0
+Hybrid (H + HGB-D),16,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),16,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),17,frontier,x1,mean,1,0.3
+Hybrid (H + HGB-D),17,frontier,x1.5,mean,1,0.2
+Hybrid (H + HGB-D),17,frontier,x2,mean,4,0.0
+Hybrid (H + HGB-D),17,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),17,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),17,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),17,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,0.05,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,0.10,max,1,0.1
+Hybrid (H + HGB-D),17,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),17,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),17,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),17,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),17,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,T2+2,mean,2,0.0
+Hybrid (H + HGB-D),17,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),17,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,primary,mean,2,0.0
+Hybrid (H + HGB-D),18,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),18,frontier,x1.5,mean,8,0.0
+Hybrid (H + HGB-D),18,frontier,x2,mean,1,0.2
+Hybrid (H + HGB-D),18,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),18,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),18,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),18,burden,d_target,mean,2,0.0
+Hybrid (H + HGB-D),18,burden,0.05,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,0.10,max,1,0.1
+Hybrid (H + HGB-D),18,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),18,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,0.40,mean,2,0.0
+Hybrid (H + HGB-D),18,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),18,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,T2-2,mean,2,0.0
+Hybrid (H + HGB-D),18,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),18,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,T2+2,mean,2,0.0
+Hybrid (H + HGB-D),18,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),18,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),19,frontier,x1,max,4,0.2
+Hybrid (H + HGB-D),19,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),19,frontier,x2,mean,1,0.1
+Hybrid (H + HGB-D),19,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),19,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),19,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),19,burden,0.10,max,4,0.0
+Hybrid (H + HGB-D),19,burden,0.15,mean,4,0.0
+Hybrid (H + HGB-D),19,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),19,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),19,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),19,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),19,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),19,burden,T2+5,mean,2,0.0
+Hybrid (H + HGB-D),20,burden,primary,mean,2,0.0
+Hybrid (H + HGB-D),20,frontier,x1,mean,1,0.3
+Hybrid (H + HGB-D),20,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),20,frontier,x2,mean,4,0.0
+Hybrid (H + HGB-D),20,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),20,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),20,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),20,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),20,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),20,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),20,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),20,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),20,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),20,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),20,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),20,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),20,burden,T2+5,max,1,0.0
+Hybrid (H + HGB-D),21,burden,primary,max,1,0.0
+Hybrid (H + HGB-D),21,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),21,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),21,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),21,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),21,frontier,x4,max,1,0.0
+Hybrid (H + HGB-D),21,frontier,x6,max,1,0.0
+Hybrid (H + HGB-D),21,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),21,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),21,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),21,burden,0.15,max,1,0.1
+Hybrid (H + HGB-D),21,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),21,burden,0.30,max,2,0.0
+Hybrid (H + HGB-D),21,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),21,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),21,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),21,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),21,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),21,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),21,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),21,burden,T2+1,max,1,0.0
+Hybrid (H + HGB-D),21,burden,T2+2,max,1,0.0
+Hybrid (H + HGB-D),21,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),21,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),21,burden,T2+5,max,1,0.0
+Hybrid (H + HGB-D),22,burden,primary,max,1,0.0
+Hybrid (H + HGB-D),22,frontier,x1,max,4,0.3
+Hybrid (H + HGB-D),22,frontier,x1.5,mean,1,0.3
+Hybrid (H + HGB-D),22,frontier,x2,max,8,0.0
+Hybrid (H + HGB-D),22,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),22,frontier,x4,max,1,0.0
+Hybrid (H + HGB-D),22,frontier,x6,max,1,0.0
+Hybrid (H + HGB-D),22,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),22,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),22,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),22,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),22,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),22,burden,0.30,max,2,0.0
+Hybrid (H + HGB-D),22,burden,0.40,mean,1,0.1
+Hybrid (H + HGB-D),22,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),22,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),22,burden,T2-4,max,1,0.0
+Hybrid (H + HGB-D),22,burden,T2-3,max,1,0.0
+Hybrid (H + HGB-D),22,burden,T2-2,mean,1,0.1
+Hybrid (H + HGB-D),22,burden,T2-1,max,1,0.0
+Hybrid (H + HGB-D),22,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),22,burden,T2+2,max,1,0.0
+Hybrid (H + HGB-D),22,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),22,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),22,burden,T2+5,max,1,0.0
+Hybrid (H + HGB-D),23,burden,primary,max,2,0.0
+Hybrid (H + HGB-D),23,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),23,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),23,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),23,frontier,x3,max,2,0.0
+Hybrid (H + HGB-D),23,frontier,x4,max,2,0.0
+Hybrid (H + HGB-D),23,frontier,x6,max,2,0.0
+Hybrid (H + HGB-D),23,burden,d_target,max,2,0.0
+Hybrid (H + HGB-D),23,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),23,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),23,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),23,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),23,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),23,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),23,burden,0.50,max,2,0.0
+Hybrid (H + HGB-D),23,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),23,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),23,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),23,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),23,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),23,burden,T2+1,max,2,0.0
+Hybrid (H + HGB-D),23,burden,T2+2,max,2,0.0
+Hybrid (H + HGB-D),23,burden,T2+3,max,2,0.0
+Hybrid (H + HGB-D),23,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),23,burden,T2+5,mean,2,0.0
+Hybrid (H + HGB-D),24,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),24,frontier,x1,mean,8,0.1
+Hybrid (H + HGB-D),24,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),24,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),24,frontier,x3,max,2,0.0
+Hybrid (H + HGB-D),24,frontier,x4,max,2,0.0
+Hybrid (H + HGB-D),24,frontier,x6,max,2,0.0
+Hybrid (H + HGB-D),24,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),24,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),24,burden,0.10,max,4,0.0
+Hybrid (H + HGB-D),24,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),24,burden,0.20,max,1,0.1
+Hybrid (H + HGB-D),24,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),24,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),24,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),24,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),24,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),24,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),24,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),24,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),24,burden,T2+1,max,2,0.0
+Hybrid (H + HGB-D),24,burden,T2+2,max,2,0.0
+Hybrid (H + HGB-D),24,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),24,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),24,burden,T2+5,max,1,0.0
+Hybrid (H + HGB-D),25,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),25,frontier,x1,max,4,0.3
+Hybrid (H + HGB-D),25,frontier,x1.5,max,8,0.1
+Hybrid (H + HGB-D),25,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),25,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),25,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),25,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),25,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),25,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),25,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),25,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),25,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),25,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),25,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),25,burden,T2+5,max,1,0.0
+Hybrid (H + HGB-D),26,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),26,frontier,x1,mean,8,0.1
+Hybrid (H + HGB-D),26,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),26,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),26,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),26,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),26,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,0.05,max,1,0.1
+Hybrid (H + HGB-D),26,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),26,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),26,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),26,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),26,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),26,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),26,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),27,frontier,x1,mean,8,0.1
+Hybrid (H + HGB-D),27,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),27,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),27,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),27,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),27,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),27,burden,0.10,max,4,0.0
+Hybrid (H + HGB-D),27,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),27,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),27,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),27,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),27,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),27,burden,T2+4,mean,2,0.0
+Hybrid (H + HGB-D),27,burden,T2+5,mean,2,0.0
+Hybrid (H + HGB-D),28,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),28,frontier,x1,max,4,0.3
+Hybrid (H + HGB-D),28,frontier,x1.5,mean,8,0.1
+Hybrid (H + HGB-D),28,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),28,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),28,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),28,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),28,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),28,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),28,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),28,burden,0.30,max,2,0.0
+Hybrid (H + HGB-D),28,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),28,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),28,burden,T2+3,mean,2,0.0
+Hybrid (H + HGB-D),28,burden,T2+4,mean,2,0.0
+Hybrid (H + HGB-D),28,burden,T2+5,mean,2,0.0
+Hybrid (H + HGB-D),29,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),29,frontier,x1,max,4,0.3
+Hybrid (H + HGB-D),29,frontier,x1.5,mean,8,0.1
+Hybrid (H + HGB-D),29,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),29,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),29,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),29,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),29,burden,d_target,max,1,0.0
+Hybrid (H + HGB-D),29,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),29,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),29,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),29,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),29,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),29,burden,0.40,max,1,0.0
+Hybrid (H + HGB-D),29,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),29,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),29,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),29,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),29,burden,T2-2,max,1,0.0
+Hybrid (H + HGB-D),29,burden,T2-1,max,1,0.0
+Hybrid (H + HGB-D),29,burden,T2+1,mean,2,0.0
+Hybrid (H + HGB-D),29,burden,T2+2,max,1,0.0
+Hybrid (H + HGB-D),29,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),29,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),29,burden,T2+5,max,1,0.0
+Hybrid (H + HGB-D),30,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),30,frontier,x1,max,8,0.2
+Hybrid (H + HGB-D),30,frontier,x1.5,mean,8,0.1
+Hybrid (H + HGB-D),30,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),30,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),30,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),30,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),30,burden,d_target,max,1,0.0
+Hybrid (H + HGB-D),30,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),30,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),30,burden,0.15,max,1,0.1
+Hybrid (H + HGB-D),30,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),30,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),30,burden,0.40,max,1,0.0
+Hybrid (H + HGB-D),30,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),30,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),30,burden,T2-4,max,1,0.0
+Hybrid (H + HGB-D),30,burden,T2-3,mean,2,0.0
+Hybrid (H + HGB-D),30,burden,T2-2,max,1,0.0
+Hybrid (H + HGB-D),30,burden,T2-1,max,1,0.0
+Hybrid (H + HGB-D),30,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),30,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),30,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),30,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),30,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),31,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),31,frontier,x1,mean,8,0.2
+Hybrid (H + HGB-D),31,frontier,x1.5,mean,2,0.3
+Hybrid (H + HGB-D),31,frontier,x2,mean,4,0.2
+Hybrid (H + HGB-D),31,frontier,x3,mean,2,0.1
+Hybrid (H + HGB-D),31,frontier,x4,mean,2,0.1
+Hybrid (H + HGB-D),31,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),31,burden,d_target,max,1,0.0
+Hybrid (H + HGB-D),31,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),31,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),31,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),31,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),31,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),31,burden,0.40,max,1,0.0
+Hybrid (H + HGB-D),31,burden,0.50,mean,2,0.0
+Hybrid (H + HGB-D),31,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),31,burden,T2-4,max,1,0.0
+Hybrid (H + HGB-D),31,burden,T2-3,mean,2,0.0
+Hybrid (H + HGB-D),31,burden,T2-2,max,1,0.0
+Hybrid (H + HGB-D),31,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),31,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),31,burden,T2+2,mean,2,0.0
+Hybrid (H + HGB-D),31,burden,T2+3,mean,2,0.0
+Hybrid (H + HGB-D),31,burden,T2+4,mean,2,0.0
+Hybrid (H + HGB-D),31,burden,T2+5,mean,2,0.0
+Hybrid (H + HGB-D),32,burden,primary,mean,2,0.0
+Hybrid (H + HGB-D),32,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),32,frontier,x1.5,mean,8,0.0
+Hybrid (H + HGB-D),32,frontier,x2,mean,4,0.0
+Hybrid (H + HGB-D),32,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),32,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),32,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),32,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),32,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),32,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),32,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),32,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),32,burden,0.30,max,2,0.0
+Hybrid (H + HGB-D),32,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),32,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),32,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),32,burden,T2-4,max,1,0.0
+Hybrid (H + HGB-D),32,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),32,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),32,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),32,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),32,burden,T2+2,mean,2,0.0
+Hybrid (H + HGB-D),32,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),32,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),32,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),33,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),33,frontier,x1.5,mean,8,0.0
+Hybrid (H + HGB-D),33,frontier,x2,mean,4,0.0
+Hybrid (H + HGB-D),33,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),33,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),33,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),33,burden,0.10,max,1,0.1
+Hybrid (H + HGB-D),33,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),33,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),33,burden,0.30,max,2,0.0
+Hybrid (H + HGB-D),33,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),33,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,T2-4,mean,2,0.0
+Hybrid (H + HGB-D),33,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),33,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),33,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),34,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),34,frontier,x1.5,mean,8,0.0
+Hybrid (H + HGB-D),34,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),34,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),34,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),34,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),34,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),34,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),34,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),34,burden,0.30,max,2,0.0
+Hybrid (H + HGB-D),34,burden,0.40,max,2,0.0
+Hybrid (H + HGB-D),34,burden,0.50,mean,2,0.0
+Hybrid (H + HGB-D),34,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,T2-2,max,1,0.0
+Hybrid (H + HGB-D),34,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),34,burden,T2+1,max,1,0.0
+Hybrid (H + HGB-D),34,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),34,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),35,burden,primary,mean,2,0.0
+Hybrid (H + HGB-D),35,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),35,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),35,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),35,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),35,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),35,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),35,burden,d_target,max,4,0.0
+Hybrid (H + HGB-D),35,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),35,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),35,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),35,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),35,burden,0.30,max,2,0.0
+Hybrid (H + HGB-D),35,burden,0.40,max,4,0.0
+Hybrid (H + HGB-D),35,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),35,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),35,burden,T2-4,max,1,0.0
+Hybrid (H + HGB-D),35,burden,T2-3,max,1,0.1
+Hybrid (H + HGB-D),35,burden,T2-2,max,2,0.0
+Hybrid (H + HGB-D),35,burden,T2-1,max,4,0.0
+Hybrid (H + HGB-D),35,burden,T2+1,max,2,0.0
+Hybrid (H + HGB-D),35,burden,T2+2,max,1,0.0
+Hybrid (H + HGB-D),35,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),35,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),35,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),36,burden,primary,max,1,0.0
+Hybrid (H + HGB-D),36,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),36,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),36,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),36,frontier,x3,max,2,0.0
+Hybrid (H + HGB-D),36,frontier,x4,max,1,0.0
+Hybrid (H + HGB-D),36,frontier,x6,max,1,0.0
+Hybrid (H + HGB-D),36,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),36,burden,0.05,max,1,0.1
+Hybrid (H + HGB-D),36,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),36,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),36,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),36,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),36,burden,0.40,max,2,0.0
+Hybrid (H + HGB-D),36,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),36,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),36,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),36,burden,T2-3,max,2,0.0
+Hybrid (H + HGB-D),36,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),36,burden,T2-1,max,1,0.0
+Hybrid (H + HGB-D),36,burden,T2+1,max,1,0.0
+Hybrid (H + HGB-D),36,burden,T2+2,max,1,0.0
+Hybrid (H + HGB-D),36,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),36,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),36,burden,T2+5,max,2,0.0
+Hybrid (H + HGB-D),37,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),37,frontier,x1,mean,8,0.3
+Hybrid (H + HGB-D),37,frontier,x1.5,mean,2,0.3
+Hybrid (H + HGB-D),37,frontier,x2,mean,8,0.1
+Hybrid (H + HGB-D),37,frontier,x3,mean,2,0.1
+Hybrid (H + HGB-D),37,frontier,x4,mean,4,0.0
+Hybrid (H + HGB-D),37,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),37,burden,d_target,max,1,0.0
+Hybrid (H + HGB-D),37,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),37,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),37,burden,0.15,max,1,0.1
+Hybrid (H + HGB-D),37,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),37,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),37,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),37,burden,0.50,mean,2,0.0
+Hybrid (H + HGB-D),37,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),37,burden,T2-4,max,1,0.0
+Hybrid (H + HGB-D),37,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),37,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),37,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),37,burden,T2+1,max,1,0.0
+Hybrid (H + HGB-D),37,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),37,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),37,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),37,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),38,frontier,x1,mean,2,0.2
+Hybrid (H + HGB-D),38,frontier,x1.5,mean,4,0.0
+Hybrid (H + HGB-D),38,frontier,x2,mean,2,0.0
+Hybrid (H + HGB-D),38,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),38,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),38,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,0.05,mean,4,0.0
+Hybrid (H + HGB-D),38,burden,0.10,mean,2,0.0
+Hybrid (H + HGB-D),38,burden,0.15,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,0.40,max,1,0.0
+Hybrid (H + HGB-D),38,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),38,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),38,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),39,frontier,x1,max,4,0.3
+Hybrid (H + HGB-D),39,frontier,x1.5,mean,4,0.2
+Hybrid (H + HGB-D),39,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),39,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),39,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),39,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,0.05,max,8,0.0
+Hybrid (H + HGB-D),39,burden,0.10,max,4,0.0
+Hybrid (H + HGB-D),39,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),39,burden,0.20,mean,2,0.0
+Hybrid (H + HGB-D),39,burden,0.30,mean,1,0.1
+Hybrid (H + HGB-D),39,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),39,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),39,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),40,frontier,x1,max,4,0.3
+Hybrid (H + HGB-D),40,frontier,x1.5,mean,1,0.3
+Hybrid (H + HGB-D),40,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),40,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),40,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),40,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,0.05,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,0.10,max,8,0.0
+Hybrid (H + HGB-D),40,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),40,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),40,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,T2+1,mean,2,0.0
+Hybrid (H + HGB-D),40,burden,T2+2,max,1,0.0
+Hybrid (H + HGB-D),40,burden,T2+3,max,1,0.0
+Hybrid (H + HGB-D),40,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),40,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),41,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),41,frontier,x1.5,mean,1,0.3
+Hybrid (H + HGB-D),41,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),41,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),41,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),41,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,0.05,mean,2,0.0
+Hybrid (H + HGB-D),41,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),41,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),41,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),41,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),41,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2+2,mean,2,0.0
+Hybrid (H + HGB-D),41,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),41,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),42,burden,primary,mean,2,0.0
+Hybrid (H + HGB-D),42,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),42,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),42,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),42,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),42,frontier,x4,mean,2,0.0
+Hybrid (H + HGB-D),42,frontier,x6,mean,2,0.0
+Hybrid (H + HGB-D),42,burden,d_target,mean,1,0.1
+Hybrid (H + HGB-D),42,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),42,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),42,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),42,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),42,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),42,burden,0.40,mean,1,0.1
+Hybrid (H + HGB-D),42,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),42,burden,T2-5,mean,2,0.0
+Hybrid (H + HGB-D),42,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),42,burden,T2-3,mean,4,0.0
+Hybrid (H + HGB-D),42,burden,T2-2,mean,1,0.1
+Hybrid (H + HGB-D),42,burden,T2-1,mean,1,0.1
+Hybrid (H + HGB-D),42,burden,T2+1,mean,2,0.0
+Hybrid (H + HGB-D),42,burden,T2+2,mean,2,0.0
+Hybrid (H + HGB-D),42,burden,T2+3,mean,2,0.0
+Hybrid (H + HGB-D),42,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),42,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),43,frontier,x1,mean,4,0.3
+Hybrid (H + HGB-D),43,frontier,x1.5,mean,4,0.2
+Hybrid (H + HGB-D),43,frontier,x2,mean,2,0.2
+Hybrid (H + HGB-D),43,frontier,x3,mean,2,0.1
+Hybrid (H + HGB-D),43,frontier,x4,mean,1,0.1
+Hybrid (H + HGB-D),43,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,0.05,max,8,0.0
+Hybrid (H + HGB-D),43,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),43,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),43,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),43,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),43,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),44,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),44,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),44,frontier,x2,mean,1,0.2
+Hybrid (H + HGB-D),44,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),44,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),44,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,0.05,max,8,0.0
+Hybrid (H + HGB-D),44,burden,0.10,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),44,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),44,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),44,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),45,frontier,x1,max,8,0.2
+Hybrid (H + HGB-D),45,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),45,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),45,frontier,x3,max,4,0.0
+Hybrid (H + HGB-D),45,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),45,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),45,burden,0.10,max,1,0.1
+Hybrid (H + HGB-D),45,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),45,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),45,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),45,burden,T2+4,max,1,0.0
+Hybrid (H + HGB-D),45,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),46,frontier,x1,mean,8,0.1
+Hybrid (H + HGB-D),46,frontier,x1.5,mean,8,0.0
+Hybrid (H + HGB-D),46,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),46,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),46,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),46,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,0.05,max,8,0.0
+Hybrid (H + HGB-D),46,burden,0.10,max,4,0.0
+Hybrid (H + HGB-D),46,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),46,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),46,burden,0.30,max,2,0.0
+Hybrid (H + HGB-D),46,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),46,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),47,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),47,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),47,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),47,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),47,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),47,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,0.05,max,8,0.0
+Hybrid (H + HGB-D),47,burden,0.10,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),47,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),47,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),47,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,T2-2,mean,4,0.0
+Hybrid (H + HGB-D),47,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),47,burden,T2+1,mean,4,0.0
+Hybrid (H + HGB-D),47,burden,T2+2,mean,4,0.0
+Hybrid (H + HGB-D),47,burden,T2+3,mean,1,0.1
+Hybrid (H + HGB-D),47,burden,T2+4,mean,4,0.0
+Hybrid (H + HGB-D),47,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),48,frontier,x1,mean,4,0.3
+Hybrid (H + HGB-D),48,frontier,x1.5,max,8,0.1
+Hybrid (H + HGB-D),48,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),48,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),48,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),48,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,d_target,mean,1,0.1
+Hybrid (H + HGB-D),48,burden,0.05,max,8,0.0
+Hybrid (H + HGB-D),48,burden,0.10,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),48,burden,0.20,max,1,0.0
+Hybrid (H + HGB-D),48,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),48,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2-5,mean,2,0.0
+Hybrid (H + HGB-D),48,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),48,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),49,frontier,x1,max,8,0.2
+Hybrid (H + HGB-D),49,frontier,x1.5,mean,8,0.1
+Hybrid (H + HGB-D),49,frontier,x2,mean,1,0.2
+Hybrid (H + HGB-D),49,frontier,x3,mean,4,0.0
+Hybrid (H + HGB-D),49,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),49,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,0.05,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),49,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),49,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),49,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,0.50,max,1,0.0
+Hybrid (H + HGB-D),49,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),49,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),50,frontier,x1,mean,8,0.1
+Hybrid (H + HGB-D),50,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),50,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),50,frontier,x3,mean,2,0.0
+Hybrid (H + HGB-D),50,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),50,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,d_target,mean,2,0.0
+Hybrid (H + HGB-D),50,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),50,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),50,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),50,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,0.40,mean,2,0.0
+Hybrid (H + HGB-D),50,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,T2-2,mean,2,0.0
+Hybrid (H + HGB-D),50,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),50,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),50,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),51,frontier,x1,max,4,0.3
+Hybrid (H + HGB-D),51,frontier,x1.5,max,8,0.1
+Hybrid (H + HGB-D),51,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),51,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),51,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),51,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),51,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),51,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),51,burden,0.20,mean,2,0.0
+Hybrid (H + HGB-D),51,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),51,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),51,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),52,frontier,x1,mean,2,0.2
+Hybrid (H + HGB-D),52,frontier,x1.5,mean,4,0.0
+Hybrid (H + HGB-D),52,frontier,x2,mean,1,0.1
+Hybrid (H + HGB-D),52,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),52,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),52,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,d_target,mean,2,0.0
+Hybrid (H + HGB-D),52,burden,0.05,mean,2,0.0
+Hybrid (H + HGB-D),52,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),52,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),52,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),52,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2-4,mean,2,0.0
+Hybrid (H + HGB-D),52,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),52,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),53,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),53,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),53,frontier,x2,mean,1,0.2
+Hybrid (H + HGB-D),53,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),53,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),53,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,d_target,mean,2,0.0
+Hybrid (H + HGB-D),53,burden,0.05,max,2,0.0
+Hybrid (H + HGB-D),53,burden,0.10,max,4,0.0
+Hybrid (H + HGB-D),53,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),53,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),53,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),53,burden,0.40,mean,2,0.0
+Hybrid (H + HGB-D),53,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,T2-4,mean,2,0.0
+Hybrid (H + HGB-D),53,burden,T2-3,mean,2,0.0
+Hybrid (H + HGB-D),53,burden,T2-2,mean,2,0.0
+Hybrid (H + HGB-D),53,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),53,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),54,frontier,x1,max,8,0.2
+Hybrid (H + HGB-D),54,frontier,x1.5,mean,8,0.1
+Hybrid (H + HGB-D),54,frontier,x2,mean,1,0.2
+Hybrid (H + HGB-D),54,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),54,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),54,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),54,burden,0.10,max,4,0.0
+Hybrid (H + HGB-D),54,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),54,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),54,burden,0.30,mean,2,0.0
+Hybrid (H + HGB-D),54,burden,0.40,mean,2,0.0
+Hybrid (H + HGB-D),54,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,T2-4,mean,2,0.0
+Hybrid (H + HGB-D),54,burden,T2-3,mean,2,0.0
+Hybrid (H + HGB-D),54,burden,T2-2,mean,2,0.0
+Hybrid (H + HGB-D),54,burden,T2-1,mean,2,0.0
+Hybrid (H + HGB-D),54,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),54,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),55,frontier,x1,mean,4,0.3
+Hybrid (H + HGB-D),55,frontier,x1.5,mean,1,0.3
+Hybrid (H + HGB-D),55,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),55,frontier,x3,mean,1,0.1
+Hybrid (H + HGB-D),55,frontier,x4,mean,1,0.1
+Hybrid (H + HGB-D),55,frontier,x6,mean,1,0.1
+Hybrid (H + HGB-D),55,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,0.05,mean,4,0.0
+Hybrid (H + HGB-D),55,burden,0.10,mean,4,0.0
+Hybrid (H + HGB-D),55,burden,0.15,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,0.20,max,1,0.1
+Hybrid (H + HGB-D),55,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2-2,mean,2,0.0
+Hybrid (H + HGB-D),55,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),55,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),56,frontier,x1,mean,1,0.3
+Hybrid (H + HGB-D),56,frontier,x1.5,mean,8,0.0
+Hybrid (H + HGB-D),56,frontier,x2,mean,1,0.1
+Hybrid (H + HGB-D),56,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),56,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),56,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,0.05,mean,8,0.0
+Hybrid (H + HGB-D),56,burden,0.10,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),56,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),56,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),57,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),57,frontier,x1.5,mean,8,0.0
+Hybrid (H + HGB-D),57,frontier,x2,mean,2,0.1
+Hybrid (H + HGB-D),57,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),57,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),57,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,0.05,mean,8,0.0
+Hybrid (H + HGB-D),57,burden,0.10,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),57,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),57,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,primary,max,1,0.0
+Hybrid (H + HGB-D),58,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),58,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),58,frontier,x2,mean,1,0.2
+Hybrid (H + HGB-D),58,frontier,x3,max,2,0.0
+Hybrid (H + HGB-D),58,frontier,x4,max,1,0.0
+Hybrid (H + HGB-D),58,frontier,x6,max,1,0.0
+Hybrid (H + HGB-D),58,burden,d_target,max,1,0.0
+Hybrid (H + HGB-D),58,burden,0.05,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,0.10,max,2,0.0
+Hybrid (H + HGB-D),58,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),58,burden,0.20,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,0.40,max,1,0.0
+Hybrid (H + HGB-D),58,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,T2-5,max,1,0.0
+Hybrid (H + HGB-D),58,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,T2-2,max,1,0.0
+Hybrid (H + HGB-D),58,burden,T2-1,max,1,0.0
+Hybrid (H + HGB-D),58,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),58,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),59,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),59,frontier,x1.5,max,8,0.0
+Hybrid (H + HGB-D),59,frontier,x2,mean,1,0.1
+Hybrid (H + HGB-D),59,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),59,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),59,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,0.05,max,8,0.0
+Hybrid (H + HGB-D),59,burden,0.10,mean,2,0.0
+Hybrid (H + HGB-D),59,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),59,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),59,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),59,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),60,frontier,x1,mean,4,0.2
+Hybrid (H + HGB-D),60,frontier,x1.5,mean,4,0.1
+Hybrid (H + HGB-D),60,frontier,x2,mean,1,0.1
+Hybrid (H + HGB-D),60,frontier,x3,mean,1,0.0
+Hybrid (H + HGB-D),60,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),60,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),60,burden,0.10,mean,2,0.0
+Hybrid (H + HGB-D),60,burden,0.15,max,1,0.0
+Hybrid (H + HGB-D),60,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),60,burden,0.30,max,1,0.0
+Hybrid (H + HGB-D),60,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2-5,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2-4,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),60,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),61,frontier,x1,max,4,0.3
+Hybrid (H + HGB-D),61,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),61,frontier,x2,mean,4,0.1
+Hybrid (H + HGB-D),61,frontier,x3,max,4,0.0
+Hybrid (H + HGB-D),61,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),61,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,0.05,max,4,0.0
+Hybrid (H + HGB-D),61,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),61,burden,0.15,max,2,0.0
+Hybrid (H + HGB-D),61,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),61,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,T2-5,mean,2,0.0
+Hybrid (H + HGB-D),61,burden,T2-4,mean,2,0.0
+Hybrid (H + HGB-D),61,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),61,burden,T2+5,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,primary,mean,1,0.0
+Hybrid (H + HGB-D),62,frontier,x1,mean,2,0.3
+Hybrid (H + HGB-D),62,frontier,x1.5,mean,2,0.2
+Hybrid (H + HGB-D),62,frontier,x2,mean,8,0.0
+Hybrid (H + HGB-D),62,frontier,x3,max,2,0.0
+Hybrid (H + HGB-D),62,frontier,x4,mean,1,0.0
+Hybrid (H + HGB-D),62,frontier,x6,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,d_target,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,0.05,max,1,0.0
+Hybrid (H + HGB-D),62,burden,0.10,max,1,0.0
+Hybrid (H + HGB-D),62,burden,0.15,max,4,0.0
+Hybrid (H + HGB-D),62,burden,0.20,max,2,0.0
+Hybrid (H + HGB-D),62,burden,0.30,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,0.40,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,0.50,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,T2-5,mean,2,0.0
+Hybrid (H + HGB-D),62,burden,T2-4,mean,2,0.0
+Hybrid (H + HGB-D),62,burden,T2-3,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,T2-2,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,T2-1,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,T2+1,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,T2+2,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,T2+3,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,T2+4,mean,1,0.0
+Hybrid (H + HGB-D),62,burden,T2+5,mean,1,0.0
+Hybrid mean,1,burden,primary,mean,1,0.0
+Hybrid mean,1,frontier,x1,mean,2,0.3
+Hybrid mean,1,frontier,x1.5,mean,2,0.2
+Hybrid mean,1,frontier,x2,mean,8,0.0
+Hybrid mean,1,frontier,x3,mean,2,0.0
+Hybrid mean,1,frontier,x4,mean,1,0.0
+Hybrid mean,1,frontier,x6,mean,1,0.0
+Hybrid mean,1,burden,d_target,mean,1,0.0
+Hybrid mean,1,burden,0.05,mean,2,0.1
+Hybrid mean,1,burden,0.10,mean,1,0.0
+Hybrid mean,1,burden,0.15,mean,1,0.0
+Hybrid mean,1,burden,0.20,mean,1,0.0
+Hybrid mean,1,burden,0.30,mean,2,0.0
+Hybrid mean,1,burden,0.40,mean,1,0.0
+Hybrid mean,1,burden,0.50,mean,1,0.0
+Hybrid mean,1,burden,T2-5,mean,1,0.0
+Hybrid mean,1,burden,T2-4,mean,2,0.0
+Hybrid mean,1,burden,T2-3,mean,2,0.0
+Hybrid mean,1,burden,T2-2,mean,1,0.0
+Hybrid mean,1,burden,T2-1,mean,1,0.0
+Hybrid mean,1,burden,T2+1,mean,1,0.0
+Hybrid mean,1,burden,T2+2,mean,1,0.0
+Hybrid mean,1,burden,T2+3,mean,1,0.0
+Hybrid mean,1,burden,T2+4,mean,1,0.0
+Hybrid mean,1,burden,T2+5,mean,1,0.0
+Hybrid mean,2,burden,primary,mean,1,0.0
+Hybrid mean,2,frontier,x1,mean,2,0.3
+Hybrid mean,2,frontier,x1.5,mean,2,0.2
+Hybrid mean,2,frontier,x2,mean,8,0.0
+Hybrid mean,2,frontier,x3,mean,2,0.0
+Hybrid mean,2,frontier,x4,mean,1,0.0
+Hybrid mean,2,frontier,x6,mean,1,0.0
+Hybrid mean,2,burden,d_target,mean,1,0.0
+Hybrid mean,2,burden,0.05,mean,2,0.0
+Hybrid mean,2,burden,0.10,mean,1,0.0
+Hybrid mean,2,burden,0.15,mean,1,0.0
+Hybrid mean,2,burden,0.20,mean,1,0.0
+Hybrid mean,2,burden,0.30,mean,1,0.0
+Hybrid mean,2,burden,0.40,mean,1,0.0
+Hybrid mean,2,burden,0.50,mean,1,0.0
+Hybrid mean,2,burden,T2-5,mean,1,0.0
+Hybrid mean,2,burden,T2-4,mean,1,0.0
+Hybrid mean,2,burden,T2-3,mean,1,0.0
+Hybrid mean,2,burden,T2-2,mean,1,0.0
+Hybrid mean,2,burden,T2-1,mean,1,0.0
+Hybrid mean,2,burden,T2+1,mean,1,0.0
+Hybrid mean,2,burden,T2+2,mean,1,0.0
+Hybrid mean,2,burden,T2+3,mean,1,0.0
+Hybrid mean,2,burden,T2+4,mean,1,0.0
+Hybrid mean,2,burden,T2+5,mean,1,0.0
+Hybrid mean,3,burden,primary,mean,1,0.0
+Hybrid mean,3,frontier,x1,mean,1,0.3
+Hybrid mean,3,frontier,x1.5,mean,1,0.2
+Hybrid mean,3,frontier,x2,mean,4,0.0
+Hybrid mean,3,frontier,x3,mean,1,0.0
+Hybrid mean,3,frontier,x4,mean,1,0.0
+Hybrid mean,3,frontier,x6,mean,1,0.0
+Hybrid mean,3,burden,d_target,mean,1,0.0
+Hybrid mean,3,burden,0.05,mean,2,0.1
+Hybrid mean,3,burden,0.10,mean,1,0.0
+Hybrid mean,3,burden,0.15,mean,1,0.0
+Hybrid mean,3,burden,0.20,mean,1,0.0
+Hybrid mean,3,burden,0.30,mean,1,0.0
+Hybrid mean,3,burden,0.40,mean,1,0.0
+Hybrid mean,3,burden,0.50,mean,1,0.0
+Hybrid mean,3,burden,T2-5,mean,1,0.0
+Hybrid mean,3,burden,T2-4,mean,1,0.0
+Hybrid mean,3,burden,T2-3,mean,1,0.0
+Hybrid mean,3,burden,T2-2,mean,1,0.0
+Hybrid mean,3,burden,T2-1,mean,1,0.0
+Hybrid mean,3,burden,T2+1,mean,1,0.0
+Hybrid mean,3,burden,T2+2,mean,1,0.0
+Hybrid mean,3,burden,T2+3,mean,1,0.0
+Hybrid mean,3,burden,T2+4,mean,1,0.0
+Hybrid mean,3,burden,T2+5,mean,1,0.0
+Hybrid mean,4,burden,primary,mean,1,0.0
+Hybrid mean,4,frontier,x1,mean,2,0.3
+Hybrid mean,4,frontier,x1.5,mean,2,0.2
+Hybrid mean,4,frontier,x2,mean,4,0.1
+Hybrid mean,4,frontier,x3,mean,2,0.0
+Hybrid mean,4,frontier,x4,mean,1,0.0
+Hybrid mean,4,frontier,x6,mean,1,0.0
+Hybrid mean,4,burden,d_target,mean,1,0.0
+Hybrid mean,4,burden,0.05,mean,4,0.1
+Hybrid mean,4,burden,0.10,mean,1,0.0
+Hybrid mean,4,burden,0.15,mean,2,0.0
+Hybrid mean,4,burden,0.20,mean,1,0.0
+Hybrid mean,4,burden,0.30,mean,1,0.0
+Hybrid mean,4,burden,0.40,mean,1,0.0
+Hybrid mean,4,burden,0.50,mean,1,0.0
+Hybrid mean,4,burden,T2-5,mean,2,0.0
+Hybrid mean,4,burden,T2-4,mean,4,0.0
+Hybrid mean,4,burden,T2-3,mean,1,0.0
+Hybrid mean,4,burden,T2-2,mean,1,0.0
+Hybrid mean,4,burden,T2-1,mean,1,0.0
+Hybrid mean,4,burden,T2+1,mean,1,0.0
+Hybrid mean,4,burden,T2+2,mean,1,0.0
+Hybrid mean,4,burden,T2+3,mean,1,0.0
+Hybrid mean,4,burden,T2+4,mean,1,0.0
+Hybrid mean,4,burden,T2+5,mean,1,0.0
+Hybrid mean,5,burden,primary,mean,1,0.0
+Hybrid mean,5,frontier,x1,mean,1,0.3
+Hybrid mean,5,frontier,x1.5,mean,4,0.1
+Hybrid mean,5,frontier,x2,mean,2,0.1
+Hybrid mean,5,frontier,x3,mean,1,0.0
+Hybrid mean,5,frontier,x4,mean,1,0.0
+Hybrid mean,5,frontier,x6,mean,1,0.0
+Hybrid mean,5,burden,d_target,mean,1,0.0
+Hybrid mean,5,burden,0.05,mean,2,0.0
+Hybrid mean,5,burden,0.10,mean,1,0.0
+Hybrid mean,5,burden,0.15,mean,8,0.0
+Hybrid mean,5,burden,0.20,mean,1,0.0
+Hybrid mean,5,burden,0.30,mean,1,0.0
+Hybrid mean,5,burden,0.40,mean,1,0.0
+Hybrid mean,5,burden,0.50,mean,1,0.0
+Hybrid mean,5,burden,T2-5,mean,1,0.0
+Hybrid mean,5,burden,T2-4,mean,1,0.0
+Hybrid mean,5,burden,T2-3,mean,1,0.0
+Hybrid mean,5,burden,T2-2,mean,1,0.0
+Hybrid mean,5,burden,T2-1,mean,1,0.0
+Hybrid mean,5,burden,T2+1,mean,1,0.0
+Hybrid mean,5,burden,T2+2,mean,1,0.0
+Hybrid mean,5,burden,T2+3,mean,1,0.0
+Hybrid mean,5,burden,T2+4,mean,1,0.0
+Hybrid mean,5,burden,T2+5,mean,1,0.0
+Hybrid mean,6,burden,primary,mean,1,0.0
+Hybrid mean,6,frontier,x1,mean,1,0.3
+Hybrid mean,6,frontier,x1.5,mean,1,0.2
+Hybrid mean,6,frontier,x2,mean,4,0.0
+Hybrid mean,6,frontier,x3,mean,1,0.0
+Hybrid mean,6,frontier,x4,mean,1,0.0
+Hybrid mean,6,frontier,x6,mean,1,0.0
+Hybrid mean,6,burden,d_target,mean,1,0.0
+Hybrid mean,6,burden,0.05,mean,2,0.0
+Hybrid mean,6,burden,0.10,mean,1,0.0
+Hybrid mean,6,burden,0.15,mean,1,0.0
+Hybrid mean,6,burden,0.20,mean,1,0.0
+Hybrid mean,6,burden,0.30,mean,1,0.0
+Hybrid mean,6,burden,0.40,mean,1,0.0
+Hybrid mean,6,burden,0.50,mean,1,0.0
+Hybrid mean,6,burden,T2-5,mean,1,0.0
+Hybrid mean,6,burden,T2-4,mean,1,0.0
+Hybrid mean,6,burden,T2-3,mean,1,0.0
+Hybrid mean,6,burden,T2-2,mean,1,0.0
+Hybrid mean,6,burden,T2-1,mean,1,0.0
+Hybrid mean,6,burden,T2+1,mean,1,0.0
+Hybrid mean,6,burden,T2+2,mean,1,0.0
+Hybrid mean,6,burden,T2+3,mean,1,0.0
+Hybrid mean,6,burden,T2+4,mean,1,0.0
+Hybrid mean,6,burden,T2+5,mean,1,0.0
+Hybrid mean,7,burden,primary,mean,1,0.0
+Hybrid mean,7,frontier,x1,mean,8,0.1
+Hybrid mean,7,frontier,x1.5,mean,4,0.1
+Hybrid mean,7,frontier,x2,mean,2,0.1
+Hybrid mean,7,frontier,x3,mean,2,0.0
+Hybrid mean,7,frontier,x4,mean,2,0.0
+Hybrid mean,7,frontier,x6,mean,2,0.0
+Hybrid mean,7,burden,d_target,mean,2,0.0
+Hybrid mean,7,burden,0.05,mean,8,0.0
+Hybrid mean,7,burden,0.10,mean,2,0.0
+Hybrid mean,7,burden,0.15,mean,1,0.0
+Hybrid mean,7,burden,0.20,mean,1,0.0
+Hybrid mean,7,burden,0.30,mean,1,0.0
+Hybrid mean,7,burden,0.40,mean,1,0.0
+Hybrid mean,7,burden,0.50,mean,1,0.0
+Hybrid mean,7,burden,T2-5,mean,1,0.0
+Hybrid mean,7,burden,T2-4,mean,1,0.0
+Hybrid mean,7,burden,T2-3,mean,1,0.0
+Hybrid mean,7,burden,T2-2,mean,1,0.0
+Hybrid mean,7,burden,T2-1,mean,2,0.0
+Hybrid mean,7,burden,T2+1,mean,1,0.0
+Hybrid mean,7,burden,T2+2,mean,1,0.0
+Hybrid mean,7,burden,T2+3,mean,1,0.0
+Hybrid mean,7,burden,T2+4,mean,1,0.0
+Hybrid mean,7,burden,T2+5,mean,1,0.0
+Hybrid mean,8,burden,primary,mean,2,0.0
+Hybrid mean,8,frontier,x1,mean,1,0.2
+Hybrid mean,8,frontier,x1.5,mean,2,0.0
+Hybrid mean,8,frontier,x2,mean,2,0.0
+Hybrid mean,8,frontier,x3,mean,2,0.0
+Hybrid mean,8,frontier,x4,mean,2,0.0
+Hybrid mean,8,frontier,x6,mean,2,0.0
+Hybrid mean,8,burden,d_target,mean,2,0.0
+Hybrid mean,8,burden,0.05,mean,8,0.0
+Hybrid mean,8,burden,0.10,mean,2,0.0
+Hybrid mean,8,burden,0.15,mean,1,0.0
+Hybrid mean,8,burden,0.20,mean,1,0.0
+Hybrid mean,8,burden,0.30,mean,1,0.0
+Hybrid mean,8,burden,0.40,mean,2,0.0
+Hybrid mean,8,burden,0.50,mean,1,0.0
+Hybrid mean,8,burden,T2-5,mean,1,0.0
+Hybrid mean,8,burden,T2-4,mean,1,0.0
+Hybrid mean,8,burden,T2-3,mean,2,0.0
+Hybrid mean,8,burden,T2-2,mean,2,0.0
+Hybrid mean,8,burden,T2-1,mean,1,0.0
+Hybrid mean,8,burden,T2+1,mean,1,0.0
+Hybrid mean,8,burden,T2+2,mean,1,0.0
+Hybrid mean,8,burden,T2+3,mean,1,0.0
+Hybrid mean,8,burden,T2+4,mean,2,0.0
+Hybrid mean,8,burden,T2+5,mean,1,0.0
+Hybrid mean,9,burden,primary,mean,1,0.0
+Hybrid mean,9,frontier,x1,mean,8,0.0
+Hybrid mean,9,frontier,x1.5,mean,2,0.0
+Hybrid mean,9,frontier,x2,mean,1,0.0
+Hybrid mean,9,frontier,x3,mean,1,0.0
+Hybrid mean,9,frontier,x4,mean,1,0.0
+Hybrid mean,9,frontier,x6,mean,1,0.0
+Hybrid mean,9,burden,d_target,mean,1,0.0
+Hybrid mean,9,burden,0.05,mean,2,0.1
+Hybrid mean,9,burden,0.10,mean,2,0.0
+Hybrid mean,9,burden,0.15,mean,1,0.0
+Hybrid mean,9,burden,0.20,mean,1,0.0
+Hybrid mean,9,burden,0.30,mean,1,0.0
+Hybrid mean,9,burden,0.40,mean,1,0.0
+Hybrid mean,9,burden,0.50,mean,1,0.0
+Hybrid mean,9,burden,T2-5,mean,1,0.0
+Hybrid mean,9,burden,T2-4,mean,1,0.0
+Hybrid mean,9,burden,T2-3,mean,1,0.0
+Hybrid mean,9,burden,T2-2,mean,1,0.0
+Hybrid mean,9,burden,T2-1,mean,2,0.0
+Hybrid mean,9,burden,T2+1,mean,1,0.0
+Hybrid mean,9,burden,T2+2,mean,1,0.0
+Hybrid mean,9,burden,T2+3,mean,1,0.0
+Hybrid mean,9,burden,T2+4,mean,1,0.0
+Hybrid mean,9,burden,T2+5,mean,1,0.0
+Hybrid mean,10,burden,primary,mean,1,0.0
+Hybrid mean,10,frontier,x1,mean,4,0.3
+Hybrid mean,10,frontier,x1.5,mean,4,0.2
+Hybrid mean,10,frontier,x2,mean,4,0.1
+Hybrid mean,10,frontier,x3,mean,1,0.1
+Hybrid mean,10,frontier,x4,mean,1,0.0
+Hybrid mean,10,frontier,x6,mean,1,0.0
+Hybrid mean,10,burden,d_target,mean,1,0.0
+Hybrid mean,10,burden,0.05,mean,1,0.0
+Hybrid mean,10,burden,0.10,mean,2,0.0
+Hybrid mean,10,burden,0.15,mean,1,0.0
+Hybrid mean,10,burden,0.20,mean,2,0.0
+Hybrid mean,10,burden,0.30,mean,1,0.0
+Hybrid mean,10,burden,0.40,mean,1,0.0
+Hybrid mean,10,burden,0.50,mean,1,0.0
+Hybrid mean,10,burden,T2-5,mean,1,0.0
+Hybrid mean,10,burden,T2-4,mean,1,0.0
+Hybrid mean,10,burden,T2-3,mean,1,0.0
+Hybrid mean,10,burden,T2-2,mean,1,0.0
+Hybrid mean,10,burden,T2-1,mean,1,0.0
+Hybrid mean,10,burden,T2+1,mean,1,0.0
+Hybrid mean,10,burden,T2+2,mean,1,0.0
+Hybrid mean,10,burden,T2+3,mean,1,0.0
+Hybrid mean,10,burden,T2+4,mean,1,0.0
+Hybrid mean,10,burden,T2+5,mean,1,0.0
+Hybrid mean,11,burden,primary,mean,1,0.0
+Hybrid mean,11,frontier,x1,mean,4,0.2
+Hybrid mean,11,frontier,x1.5,mean,2,0.2
+Hybrid mean,11,frontier,x2,mean,2,0.1
+Hybrid mean,11,frontier,x3,mean,2,0.0
+Hybrid mean,11,frontier,x4,mean,1,0.0
+Hybrid mean,11,frontier,x6,mean,1,0.0
+Hybrid mean,11,burden,d_target,mean,1,0.0
+Hybrid mean,11,burden,0.05,mean,2,0.0
+Hybrid mean,11,burden,0.10,mean,1,0.0
+Hybrid mean,11,burden,0.15,mean,1,0.0
+Hybrid mean,11,burden,0.20,mean,1,0.0
+Hybrid mean,11,burden,0.30,mean,1,0.0
+Hybrid mean,11,burden,0.40,mean,1,0.0
+Hybrid mean,11,burden,0.50,mean,1,0.0
+Hybrid mean,11,burden,T2-5,mean,1,0.0
+Hybrid mean,11,burden,T2-4,mean,1,0.0
+Hybrid mean,11,burden,T2-3,mean,1,0.0
+Hybrid mean,11,burden,T2-2,mean,1,0.0
+Hybrid mean,11,burden,T2-1,mean,1,0.0
+Hybrid mean,11,burden,T2+1,mean,1,0.0
+Hybrid mean,11,burden,T2+2,mean,1,0.0
+Hybrid mean,11,burden,T2+3,mean,1,0.0
+Hybrid mean,11,burden,T2+4,mean,1,0.0
+Hybrid mean,11,burden,T2+5,mean,1,0.0
+Hybrid mean,12,burden,primary,mean,1,0.0
+Hybrid mean,12,frontier,x1,mean,1,0.3
+Hybrid mean,12,frontier,x1.5,mean,4,0.1
+Hybrid mean,12,frontier,x2,mean,4,0.0
+Hybrid mean,12,frontier,x3,mean,1,0.0
+Hybrid mean,12,frontier,x4,mean,1,0.0
+Hybrid mean,12,frontier,x6,mean,1,0.0
+Hybrid mean,12,burden,d_target,mean,1,0.0
+Hybrid mean,12,burden,0.05,mean,8,0.0
+Hybrid mean,12,burden,0.10,mean,1,0.0
+Hybrid mean,12,burden,0.15,mean,1,0.0
+Hybrid mean,12,burden,0.20,mean,1,0.0
+Hybrid mean,12,burden,0.30,mean,1,0.0
+Hybrid mean,12,burden,0.40,mean,1,0.0
+Hybrid mean,12,burden,0.50,mean,1,0.0
+Hybrid mean,12,burden,T2-5,mean,1,0.0
+Hybrid mean,12,burden,T2-4,mean,1,0.0
+Hybrid mean,12,burden,T2-3,mean,1,0.0
+Hybrid mean,12,burden,T2-2,mean,1,0.0
+Hybrid mean,12,burden,T2-1,mean,1,0.0
+Hybrid mean,12,burden,T2+1,mean,1,0.0
+Hybrid mean,12,burden,T2+2,mean,1,0.0
+Hybrid mean,12,burden,T2+3,mean,1,0.0
+Hybrid mean,12,burden,T2+4,mean,1,0.0
+Hybrid mean,12,burden,T2+5,mean,1,0.0
+Hybrid mean,13,burden,primary,mean,1,0.0
+Hybrid mean,13,frontier,x1,mean,8,0.1
+Hybrid mean,13,frontier,x1.5,mean,4,0.1
+Hybrid mean,13,frontier,x2,mean,1,0.1
+Hybrid mean,13,frontier,x3,mean,1,0.0
+Hybrid mean,13,frontier,x4,mean,1,0.0
+Hybrid mean,13,frontier,x6,mean,1,0.0
+Hybrid mean,13,burden,d_target,mean,1,0.0
+Hybrid mean,13,burden,0.05,mean,4,0.1
+Hybrid mean,13,burden,0.10,mean,1,0.0
+Hybrid mean,13,burden,0.15,mean,1,0.0
+Hybrid mean,13,burden,0.20,mean,1,0.0
+Hybrid mean,13,burden,0.30,mean,1,0.0
+Hybrid mean,13,burden,0.40,mean,1,0.0
+Hybrid mean,13,burden,0.50,mean,1,0.0
+Hybrid mean,13,burden,T2-5,mean,1,0.0
+Hybrid mean,13,burden,T2-4,mean,1,0.0
+Hybrid mean,13,burden,T2-3,mean,1,0.0
+Hybrid mean,13,burden,T2-2,mean,1,0.0
+Hybrid mean,13,burden,T2-1,mean,1,0.0
+Hybrid mean,13,burden,T2+1,mean,1,0.0
+Hybrid mean,13,burden,T2+2,mean,1,0.0
+Hybrid mean,13,burden,T2+3,mean,1,0.0
+Hybrid mean,13,burden,T2+4,mean,1,0.0
+Hybrid mean,13,burden,T2+5,mean,2,0.0
+Hybrid mean,14,burden,primary,mean,1,0.0
+Hybrid mean,14,frontier,x1,mean,2,0.3
+Hybrid mean,14,frontier,x1.5,mean,2,0.2
+Hybrid mean,14,frontier,x2,mean,1,0.2
+Hybrid mean,14,frontier,x3,mean,2,0.0
+Hybrid mean,14,frontier,x4,mean,1,0.0
+Hybrid mean,14,frontier,x6,mean,1,0.0
+Hybrid mean,14,burden,d_target,mean,2,0.0
+Hybrid mean,14,burden,0.05,mean,8,0.0
+Hybrid mean,14,burden,0.10,mean,8,0.0
+Hybrid mean,14,burden,0.15,mean,1,0.0
+Hybrid mean,14,burden,0.20,mean,1,0.0
+Hybrid mean,14,burden,0.30,mean,1,0.0
+Hybrid mean,14,burden,0.40,mean,2,0.0
+Hybrid mean,14,burden,0.50,mean,1,0.0
+Hybrid mean,14,burden,T2-5,mean,1,0.0
+Hybrid mean,14,burden,T2-4,mean,2,0.0
+Hybrid mean,14,burden,T2-3,mean,2,0.0
+Hybrid mean,14,burden,T2-2,mean,2,0.0
+Hybrid mean,14,burden,T2-1,mean,1,0.0
+Hybrid mean,14,burden,T2+1,mean,1,0.0
+Hybrid mean,14,burden,T2+2,mean,1,0.0
+Hybrid mean,14,burden,T2+3,mean,1,0.0
+Hybrid mean,14,burden,T2+4,mean,1,0.0
+Hybrid mean,14,burden,T2+5,mean,1,0.0
+Hybrid mean,15,burden,primary,mean,1,0.0
+Hybrid mean,15,frontier,x1,mean,2,0.3
+Hybrid mean,15,frontier,x1.5,mean,2,0.2
+Hybrid mean,15,frontier,x2,mean,4,0.1
+Hybrid mean,15,frontier,x3,mean,2,0.0
+Hybrid mean,15,frontier,x4,mean,1,0.0
+Hybrid mean,15,frontier,x6,mean,1,0.0
+Hybrid mean,15,burden,d_target,mean,2,0.0
+Hybrid mean,15,burden,0.05,mean,8,0.0
+Hybrid mean,15,burden,0.10,mean,4,0.0
+Hybrid mean,15,burden,0.15,mean,2,0.0
+Hybrid mean,15,burden,0.20,mean,1,0.0
+Hybrid mean,15,burden,0.30,mean,2,0.0
+Hybrid mean,15,burden,0.40,mean,2,0.0
+Hybrid mean,15,burden,0.50,mean,1,0.0
+Hybrid mean,15,burden,T2-5,mean,1,0.0
+Hybrid mean,15,burden,T2-4,mean,2,0.0
+Hybrid mean,15,burden,T2-3,mean,1,0.0
+Hybrid mean,15,burden,T2-2,mean,2,0.0
+Hybrid mean,15,burden,T2-1,mean,2,0.0
+Hybrid mean,15,burden,T2+1,mean,2,0.0
+Hybrid mean,15,burden,T2+2,mean,2,0.0
+Hybrid mean,15,burden,T2+3,mean,2,0.0
+Hybrid mean,15,burden,T2+4,mean,1,0.0
+Hybrid mean,15,burden,T2+5,mean,1,0.0
+Hybrid mean,16,burden,primary,mean,1,0.0
+Hybrid mean,16,frontier,x1,mean,2,0.2
+Hybrid mean,16,frontier,x1.5,mean,2,0.1
+Hybrid mean,16,frontier,x2,mean,4,0.0
+Hybrid mean,16,frontier,x3,mean,1,0.0
+Hybrid mean,16,frontier,x4,mean,1,0.0
+Hybrid mean,16,frontier,x6,mean,1,0.0
+Hybrid mean,16,burden,d_target,mean,1,0.0
+Hybrid mean,16,burden,0.05,mean,4,0.1
+Hybrid mean,16,burden,0.10,mean,1,0.0
+Hybrid mean,16,burden,0.15,mean,4,0.0
+Hybrid mean,16,burden,0.20,mean,1,0.0
+Hybrid mean,16,burden,0.30,mean,1,0.0
+Hybrid mean,16,burden,0.40,mean,1,0.0
+Hybrid mean,16,burden,0.50,mean,1,0.0
+Hybrid mean,16,burden,T2-5,mean,1,0.0
+Hybrid mean,16,burden,T2-4,mean,1,0.0
+Hybrid mean,16,burden,T2-3,mean,1,0.0
+Hybrid mean,16,burden,T2-2,mean,1,0.0
+Hybrid mean,16,burden,T2-1,mean,1,0.0
+Hybrid mean,16,burden,T2+1,mean,1,0.0
+Hybrid mean,16,burden,T2+2,mean,2,0.0
+Hybrid mean,16,burden,T2+3,mean,2,0.0
+Hybrid mean,16,burden,T2+4,mean,1,0.0
+Hybrid mean,16,burden,T2+5,mean,1,0.0
+Hybrid mean,17,burden,primary,mean,1,0.0
+Hybrid mean,17,frontier,x1,mean,1,0.3
+Hybrid mean,17,frontier,x1.5,mean,1,0.2
+Hybrid mean,17,frontier,x2,mean,4,0.0
+Hybrid mean,17,frontier,x3,mean,2,0.0
+Hybrid mean,17,frontier,x4,mean,2,0.0
+Hybrid mean,17,frontier,x6,mean,2,0.0
+Hybrid mean,17,burden,d_target,mean,1,0.0
+Hybrid mean,17,burden,0.05,mean,1,0.0
+Hybrid mean,17,burden,0.10,mean,1,0.0
+Hybrid mean,17,burden,0.15,mean,1,0.0
+Hybrid mean,17,burden,0.20,mean,1,0.0
+Hybrid mean,17,burden,0.30,mean,1,0.0
+Hybrid mean,17,burden,0.40,mean,1,0.0
+Hybrid mean,17,burden,0.50,mean,1,0.0
+Hybrid mean,17,burden,T2-5,mean,1,0.0
+Hybrid mean,17,burden,T2-4,mean,1,0.0
+Hybrid mean,17,burden,T2-3,mean,1,0.0
+Hybrid mean,17,burden,T2-2,mean,1,0.0
+Hybrid mean,17,burden,T2-1,mean,2,0.0
+Hybrid mean,17,burden,T2+1,mean,1,0.0
+Hybrid mean,17,burden,T2+2,mean,2,0.0
+Hybrid mean,17,burden,T2+3,mean,1,0.0
+Hybrid mean,17,burden,T2+4,mean,1,0.0
+Hybrid mean,17,burden,T2+5,mean,1,0.0
+Hybrid mean,18,burden,primary,mean,2,0.0
+Hybrid mean,18,frontier,x1,mean,4,0.2
+Hybrid mean,18,frontier,x1.5,mean,8,0.0
+Hybrid mean,18,frontier,x2,mean,1,0.2
+Hybrid mean,18,frontier,x3,mean,2,0.0
+Hybrid mean,18,frontier,x4,mean,2,0.0
+Hybrid mean,18,frontier,x6,mean,2,0.0
+Hybrid mean,18,burden,d_target,mean,2,0.0
+Hybrid mean,18,burden,0.05,mean,1,0.0
+Hybrid mean,18,burden,0.10,mean,8,0.0
+Hybrid mean,18,burden,0.15,mean,2,0.0
+Hybrid mean,18,burden,0.20,mean,1,0.0
+Hybrid mean,18,burden,0.30,mean,1,0.0
+Hybrid mean,18,burden,0.40,mean,2,0.0
+Hybrid mean,18,burden,0.50,mean,1,0.0
+Hybrid mean,18,burden,T2-5,mean,1,0.0
+Hybrid mean,18,burden,T2-4,mean,1,0.0
+Hybrid mean,18,burden,T2-3,mean,1,0.0
+Hybrid mean,18,burden,T2-2,mean,2,0.0
+Hybrid mean,18,burden,T2-1,mean,2,0.0
+Hybrid mean,18,burden,T2+1,mean,1,0.0
+Hybrid mean,18,burden,T2+2,mean,2,0.0
+Hybrid mean,18,burden,T2+3,mean,1,0.0
+Hybrid mean,18,burden,T2+4,mean,1,0.0
+Hybrid mean,18,burden,T2+5,mean,1,0.0
+Hybrid mean,19,burden,primary,mean,1,0.0
+Hybrid mean,19,frontier,x1,mean,1,0.3
+Hybrid mean,19,frontier,x1.5,mean,4,0.1
+Hybrid mean,19,frontier,x2,mean,1,0.1
+Hybrid mean,19,frontier,x3,mean,1,0.0
+Hybrid mean,19,frontier,x4,mean,1,0.0
+Hybrid mean,19,frontier,x6,mean,1,0.0
+Hybrid mean,19,burden,d_target,mean,1,0.0
+Hybrid mean,19,burden,0.05,mean,2,0.1
+Hybrid mean,19,burden,0.10,mean,4,0.0
+Hybrid mean,19,burden,0.15,mean,4,0.0
+Hybrid mean,19,burden,0.20,mean,1,0.0
+Hybrid mean,19,burden,0.30,mean,1,0.0
+Hybrid mean,19,burden,0.40,mean,1,0.0
+Hybrid mean,19,burden,0.50,mean,1,0.0
+Hybrid mean,19,burden,T2-5,mean,1,0.0
+Hybrid mean,19,burden,T2-4,mean,1,0.0
+Hybrid mean,19,burden,T2-3,mean,1,0.0
+Hybrid mean,19,burden,T2-2,mean,1,0.0
+Hybrid mean,19,burden,T2-1,mean,1,0.0
+Hybrid mean,19,burden,T2+1,mean,1,0.0
+Hybrid mean,19,burden,T2+2,mean,1,0.0
+Hybrid mean,19,burden,T2+3,mean,1,0.0
+Hybrid mean,19,burden,T2+4,mean,1,0.0
+Hybrid mean,19,burden,T2+5,mean,2,0.0
+Hybrid mean,20,burden,primary,mean,2,0.0
+Hybrid mean,20,frontier,x1,mean,1,0.3
+Hybrid mean,20,frontier,x1.5,mean,4,0.1
+Hybrid mean,20,frontier,x2,mean,4,0.0
+Hybrid mean,20,frontier,x3,mean,2,0.0
+Hybrid mean,20,frontier,x4,mean,2,0.0
+Hybrid mean,20,frontier,x6,mean,2,0.0
+Hybrid mean,20,burden,d_target,mean,1,0.0
+Hybrid mean,20,burden,0.05,mean,8,0.0
+Hybrid mean,20,burden,0.10,mean,2,0.0
+Hybrid mean,20,burden,0.15,mean,1,0.0
+Hybrid mean,20,burden,0.20,mean,2,0.0
+Hybrid mean,20,burden,0.30,mean,1,0.0
+Hybrid mean,20,burden,0.40,mean,1,0.0
+Hybrid mean,20,burden,0.50,mean,1,0.0
+Hybrid mean,20,burden,T2-5,mean,1,0.0
+Hybrid mean,20,burden,T2-4,mean,1,0.0
+Hybrid mean,20,burden,T2-3,mean,1,0.0
+Hybrid mean,20,burden,T2-2,mean,1,0.0
+Hybrid mean,20,burden,T2-1,mean,2,0.0
+Hybrid mean,20,burden,T2+1,mean,1,0.0
+Hybrid mean,20,burden,T2+2,mean,1,0.0
+Hybrid mean,20,burden,T2+3,mean,1,0.0
+Hybrid mean,20,burden,T2+4,mean,1,0.0
+Hybrid mean,20,burden,T2+5,mean,2,0.0
+Hybrid mean,21,burden,primary,mean,2,0.0
+Hybrid mean,21,frontier,x1,mean,2,0.3
+Hybrid mean,21,frontier,x1.5,mean,2,0.2
+Hybrid mean,21,frontier,x2,mean,4,0.1
+Hybrid mean,21,frontier,x3,mean,4,0.0
+Hybrid mean,21,frontier,x4,mean,2,0.0
+Hybrid mean,21,frontier,x6,mean,2,0.0
+Hybrid mean,21,burden,d_target,mean,1,0.0
+Hybrid mean,21,burden,0.05,mean,8,0.0
+Hybrid mean,21,burden,0.10,mean,2,0.0
+Hybrid mean,21,burden,0.15,mean,1,0.0
+Hybrid mean,21,burden,0.20,mean,1,0.0
+Hybrid mean,21,burden,0.30,mean,1,0.0
+Hybrid mean,21,burden,0.40,mean,1,0.0
+Hybrid mean,21,burden,0.50,mean,1,0.0
+Hybrid mean,21,burden,T2-5,mean,1,0.0
+Hybrid mean,21,burden,T2-4,mean,1,0.0
+Hybrid mean,21,burden,T2-3,mean,1,0.0
+Hybrid mean,21,burden,T2-2,mean,1,0.0
+Hybrid mean,21,burden,T2-1,mean,2,0.0
+Hybrid mean,21,burden,T2+1,mean,1,0.0
+Hybrid mean,21,burden,T2+2,mean,1,0.0
+Hybrid mean,21,burden,T2+3,mean,1,0.0
+Hybrid mean,21,burden,T2+4,mean,1,0.0
+Hybrid mean,21,burden,T2+5,mean,1,0.0
+Hybrid mean,22,burden,primary,mean,1,0.0
+Hybrid mean,22,frontier,x1,mean,8,0.2
+Hybrid mean,22,frontier,x1.5,mean,1,0.3
+Hybrid mean,22,frontier,x2,mean,4,0.1
+Hybrid mean,22,frontier,x3,mean,4,0.0
+Hybrid mean,22,frontier,x4,mean,1,0.0
+Hybrid mean,22,frontier,x6,mean,1,0.0
+Hybrid mean,22,burden,d_target,mean,1,0.0
+Hybrid mean,22,burden,0.05,mean,1,0.1
+Hybrid mean,22,burden,0.10,mean,2,0.0
+Hybrid mean,22,burden,0.15,mean,1,0.0
+Hybrid mean,22,burden,0.20,mean,2,0.0
+Hybrid mean,22,burden,0.30,mean,1,0.0
+Hybrid mean,22,burden,0.40,mean,1,0.1
+Hybrid mean,22,burden,0.50,mean,1,0.0
+Hybrid mean,22,burden,T2-5,mean,1,0.0
+Hybrid mean,22,burden,T2-4,mean,1,0.0
+Hybrid mean,22,burden,T2-3,mean,1,0.0
+Hybrid mean,22,burden,T2-2,mean,1,0.1
+Hybrid mean,22,burden,T2-1,mean,2,0.0
+Hybrid mean,22,burden,T2+1,mean,1,0.0
+Hybrid mean,22,burden,T2+2,mean,1,0.0
+Hybrid mean,22,burden,T2+3,mean,1,0.0
+Hybrid mean,22,burden,T2+4,mean,1,0.0
+Hybrid mean,22,burden,T2+5,mean,1,0.0
+Hybrid mean,23,burden,primary,mean,1,0.0
+Hybrid mean,23,frontier,x1,mean,2,0.3
+Hybrid mean,23,frontier,x1.5,mean,2,0.2
+Hybrid mean,23,frontier,x2,mean,8,0.0
+Hybrid mean,23,frontier,x3,mean,4,0.0
+Hybrid mean,23,frontier,x4,mean,1,0.0
+Hybrid mean,23,frontier,x6,mean,1,0.0
+Hybrid mean,23,burden,d_target,mean,1,0.0
+Hybrid mean,23,burden,0.05,mean,1,0.0
+Hybrid mean,23,burden,0.10,mean,4,0.0
+Hybrid mean,23,burden,0.15,mean,2,0.0
+Hybrid mean,23,burden,0.20,mean,1,0.1
+Hybrid mean,23,burden,0.30,mean,1,0.0
+Hybrid mean,23,burden,0.40,mean,1,0.0
+Hybrid mean,23,burden,0.50,mean,1,0.0
+Hybrid mean,23,burden,T2-5,mean,1,0.0
+Hybrid mean,23,burden,T2-4,mean,1,0.0
+Hybrid mean,23,burden,T2-3,mean,1,0.0
+Hybrid mean,23,burden,T2-2,mean,1,0.0
+Hybrid mean,23,burden,T2-1,mean,1,0.0
+Hybrid mean,23,burden,T2+1,mean,1,0.0
+Hybrid mean,23,burden,T2+2,mean,1,0.0
+Hybrid mean,23,burden,T2+3,mean,4,0.0
+Hybrid mean,23,burden,T2+4,mean,2,0.0
+Hybrid mean,23,burden,T2+5,mean,2,0.0
+Hybrid mean,24,burden,primary,mean,1,0.0
+Hybrid mean,24,frontier,x1,mean,8,0.1
+Hybrid mean,24,frontier,x1.5,mean,4,0.1
+Hybrid mean,24,frontier,x2,mean,2,0.1
+Hybrid mean,24,frontier,x3,mean,1,0.1
+Hybrid mean,24,frontier,x4,mean,1,0.0
+Hybrid mean,24,frontier,x6,mean,1,0.0
+Hybrid mean,24,burden,d_target,mean,1,0.0
+Hybrid mean,24,burden,0.05,mean,1,0.0
+Hybrid mean,24,burden,0.10,mean,4,0.0
+Hybrid mean,24,burden,0.15,mean,8,0.0
+Hybrid mean,24,burden,0.20,mean,2,0.0
+Hybrid mean,24,burden,0.30,mean,1,0.0
+Hybrid mean,24,burden,0.40,mean,1,0.0
+Hybrid mean,24,burden,0.50,mean,1,0.0
+Hybrid mean,24,burden,T2-5,mean,1,0.0
+Hybrid mean,24,burden,T2-4,mean,1,0.0
+Hybrid mean,24,burden,T2-3,mean,1,0.0
+Hybrid mean,24,burden,T2-2,mean,1,0.0
+Hybrid mean,24,burden,T2-1,mean,1,0.0
+Hybrid mean,24,burden,T2+1,mean,1,0.0
+Hybrid mean,24,burden,T2+2,mean,1,0.0
+Hybrid mean,24,burden,T2+3,mean,1,0.0
+Hybrid mean,24,burden,T2+4,mean,1,0.0
+Hybrid mean,24,burden,T2+5,mean,2,0.0
+Hybrid mean,25,burden,primary,mean,1,0.0
+Hybrid mean,25,frontier,x1,mean,4,0.3
+Hybrid mean,25,frontier,x1.5,mean,8,0.1
+Hybrid mean,25,frontier,x2,mean,4,0.1
+Hybrid mean,25,frontier,x3,mean,4,0.0
+Hybrid mean,25,frontier,x4,mean,1,0.0
+Hybrid mean,25,frontier,x6,mean,1,0.0
+Hybrid mean,25,burden,d_target,mean,1,0.0
+Hybrid mean,25,burden,0.05,mean,8,0.0
+Hybrid mean,25,burden,0.10,mean,2,0.0
+Hybrid mean,25,burden,0.15,mean,1,0.0
+Hybrid mean,25,burden,0.20,mean,1,0.0
+Hybrid mean,25,burden,0.30,mean,1,0.0
+Hybrid mean,25,burden,0.40,mean,1,0.0
+Hybrid mean,25,burden,0.50,mean,1,0.0
+Hybrid mean,25,burden,T2-5,mean,1,0.0
+Hybrid mean,25,burden,T2-4,mean,1,0.0
+Hybrid mean,25,burden,T2-3,mean,1,0.0
+Hybrid mean,25,burden,T2-2,mean,1,0.0
+Hybrid mean,25,burden,T2-1,mean,1,0.0
+Hybrid mean,25,burden,T2+1,mean,1,0.0
+Hybrid mean,25,burden,T2+2,mean,1,0.0
+Hybrid mean,25,burden,T2+3,mean,1,0.0
+Hybrid mean,25,burden,T2+4,mean,1,0.0
+Hybrid mean,25,burden,T2+5,mean,1,0.0
+Hybrid mean,26,burden,primary,mean,1,0.0
+Hybrid mean,26,frontier,x1,mean,8,0.1
+Hybrid mean,26,frontier,x1.5,mean,4,0.1
+Hybrid mean,26,frontier,x2,mean,2,0.1
+Hybrid mean,26,frontier,x3,mean,2,0.0
+Hybrid mean,26,frontier,x4,mean,1,0.0
+Hybrid mean,26,frontier,x6,mean,1,0.0
+Hybrid mean,26,burden,d_target,mean,1,0.0
+Hybrid mean,26,burden,0.05,mean,2,0.0
+Hybrid mean,26,burden,0.10,mean,4,0.0
+Hybrid mean,26,burden,0.15,mean,1,0.0
+Hybrid mean,26,burden,0.20,mean,1,0.0
+Hybrid mean,26,burden,0.30,mean,1,0.0
+Hybrid mean,26,burden,0.40,mean,1,0.0
+Hybrid mean,26,burden,0.50,mean,2,0.0
+Hybrid mean,26,burden,T2-5,mean,1,0.0
+Hybrid mean,26,burden,T2-4,mean,1,0.0
+Hybrid mean,26,burden,T2-3,mean,1,0.0
+Hybrid mean,26,burden,T2-2,mean,1,0.0
+Hybrid mean,26,burden,T2-1,mean,1,0.0
+Hybrid mean,26,burden,T2+1,mean,1,0.0
+Hybrid mean,26,burden,T2+2,mean,1,0.0
+Hybrid mean,26,burden,T2+3,mean,1,0.0
+Hybrid mean,26,burden,T2+4,mean,1,0.0
+Hybrid mean,26,burden,T2+5,mean,1,0.0
+Hybrid mean,27,burden,primary,mean,1,0.0
+Hybrid mean,27,frontier,x1,mean,8,0.1
+Hybrid mean,27,frontier,x1.5,mean,2,0.2
+Hybrid mean,27,frontier,x2,mean,2,0.1
+Hybrid mean,27,frontier,x3,mean,2,0.0
+Hybrid mean,27,frontier,x4,mean,1,0.0
+Hybrid mean,27,frontier,x6,mean,1,0.0
+Hybrid mean,27,burden,d_target,mean,1,0.0
+Hybrid mean,27,burden,0.05,mean,2,0.0
+Hybrid mean,27,burden,0.10,mean,4,0.0
+Hybrid mean,27,burden,0.15,mean,1,0.0
+Hybrid mean,27,burden,0.20,mean,2,0.0
+Hybrid mean,27,burden,0.30,mean,1,0.0
+Hybrid mean,27,burden,0.40,mean,1,0.0
+Hybrid mean,27,burden,0.50,mean,1,0.0
+Hybrid mean,27,burden,T2-5,mean,1,0.0
+Hybrid mean,27,burden,T2-4,mean,1,0.0
+Hybrid mean,27,burden,T2-3,mean,1,0.0
+Hybrid mean,27,burden,T2-2,mean,1,0.0
+Hybrid mean,27,burden,T2-1,mean,1,0.0
+Hybrid mean,27,burden,T2+1,mean,1,0.0
+Hybrid mean,27,burden,T2+2,mean,1,0.0
+Hybrid mean,27,burden,T2+3,mean,1,0.0
+Hybrid mean,27,burden,T2+4,mean,2,0.0
+Hybrid mean,27,burden,T2+5,mean,2,0.0
+Hybrid mean,28,burden,primary,mean,1,0.0
+Hybrid mean,28,frontier,x1,mean,4,0.3
+Hybrid mean,28,frontier,x1.5,mean,8,0.1
+Hybrid mean,28,frontier,x2,mean,4,0.1
+Hybrid mean,28,frontier,x3,mean,1,0.1
+Hybrid mean,28,frontier,x4,mean,1,0.0
+Hybrid mean,28,frontier,x6,mean,1,0.0
+Hybrid mean,28,burden,d_target,mean,1,0.0
+Hybrid mean,28,burden,0.05,mean,4,0.0
+Hybrid mean,28,burden,0.10,mean,2,0.0
+Hybrid mean,28,burden,0.15,mean,2,0.0
+Hybrid mean,28,burden,0.20,mean,2,0.0
+Hybrid mean,28,burden,0.30,mean,1,0.0
+Hybrid mean,28,burden,0.40,mean,1,0.0
+Hybrid mean,28,burden,0.50,mean,1,0.0
+Hybrid mean,28,burden,T2-5,mean,1,0.0
+Hybrid mean,28,burden,T2-4,mean,1,0.0
+Hybrid mean,28,burden,T2-3,mean,1,0.0
+Hybrid mean,28,burden,T2-2,mean,1,0.0
+Hybrid mean,28,burden,T2-1,mean,1,0.0
+Hybrid mean,28,burden,T2+1,mean,1,0.0
+Hybrid mean,28,burden,T2+2,mean,1,0.0
+Hybrid mean,28,burden,T2+3,mean,2,0.0
+Hybrid mean,28,burden,T2+4,mean,2,0.0
+Hybrid mean,28,burden,T2+5,mean,2,0.0
+Hybrid mean,29,burden,primary,mean,1,0.0
+Hybrid mean,29,frontier,x1,mean,8,0.2
+Hybrid mean,29,frontier,x1.5,mean,8,0.1
+Hybrid mean,29,frontier,x2,mean,4,0.1
+Hybrid mean,29,frontier,x3,mean,4,0.0
+Hybrid mean,29,frontier,x4,mean,2,0.0
+Hybrid mean,29,frontier,x6,mean,2,0.0
+Hybrid mean,29,burden,d_target,mean,1,0.0
+Hybrid mean,29,burden,0.05,mean,1,0.0
+Hybrid mean,29,burden,0.10,mean,1,0.0
+Hybrid mean,29,burden,0.15,mean,1,0.0
+Hybrid mean,29,burden,0.20,mean,1,0.0
+Hybrid mean,29,burden,0.30,mean,1,0.0
+Hybrid mean,29,burden,0.40,mean,1,0.0
+Hybrid mean,29,burden,0.50,mean,1,0.0
+Hybrid mean,29,burden,T2-5,mean,1,0.0
+Hybrid mean,29,burden,T2-4,mean,1,0.0
+Hybrid mean,29,burden,T2-3,mean,1,0.0
+Hybrid mean,29,burden,T2-2,mean,1,0.0
+Hybrid mean,29,burden,T2-1,mean,1,0.0
+Hybrid mean,29,burden,T2+1,mean,2,0.0
+Hybrid mean,29,burden,T2+2,mean,2,0.0
+Hybrid mean,29,burden,T2+3,mean,1,0.0
+Hybrid mean,29,burden,T2+4,mean,1,0.0
+Hybrid mean,29,burden,T2+5,mean,2,0.0
+Hybrid mean,30,burden,primary,mean,1,0.0
+Hybrid mean,30,frontier,x1,mean,4,0.3
+Hybrid mean,30,frontier,x1.5,mean,8,0.1
+Hybrid mean,30,frontier,x2,mean,8,0.0
+Hybrid mean,30,frontier,x3,mean,1,0.1
+Hybrid mean,30,frontier,x4,mean,1,0.0
+Hybrid mean,30,frontier,x6,mean,1,0.0
+Hybrid mean,30,burden,d_target,mean,2,0.0
+Hybrid mean,30,burden,0.05,mean,1,0.0
+Hybrid mean,30,burden,0.10,mean,1,0.0
+Hybrid mean,30,burden,0.15,mean,4,0.0
+Hybrid mean,30,burden,0.20,mean,1,0.0
+Hybrid mean,30,burden,0.30,mean,1,0.0
+Hybrid mean,30,burden,0.40,mean,2,0.0
+Hybrid mean,30,burden,0.50,mean,1,0.0
+Hybrid mean,30,burden,T2-5,mean,1,0.0
+Hybrid mean,30,burden,T2-4,mean,1,0.0
+Hybrid mean,30,burden,T2-3,mean,2,0.0
+Hybrid mean,30,burden,T2-2,mean,2,0.0
+Hybrid mean,30,burden,T2-1,mean,2,0.0
+Hybrid mean,30,burden,T2+1,mean,1,0.0
+Hybrid mean,30,burden,T2+2,mean,1,0.0
+Hybrid mean,30,burden,T2+3,mean,1,0.0
+Hybrid mean,30,burden,T2+4,mean,1,0.0
+Hybrid mean,30,burden,T2+5,mean,1,0.0
+Hybrid mean,31,burden,primary,mean,1,0.0
+Hybrid mean,31,frontier,x1,mean,8,0.2
+Hybrid mean,31,frontier,x1.5,mean,2,0.3
+Hybrid mean,31,frontier,x2,mean,4,0.2
+Hybrid mean,31,frontier,x3,mean,2,0.1
+Hybrid mean,31,frontier,x4,mean,2,0.1
+Hybrid mean,31,frontier,x6,mean,1,0.0
+Hybrid mean,31,burden,d_target,mean,2,0.0
+Hybrid mean,31,burden,0.05,mean,1,0.0
+Hybrid mean,31,burden,0.10,mean,1,0.0
+Hybrid mean,31,burden,0.15,mean,1,0.0
+Hybrid mean,31,burden,0.20,mean,1,0.0
+Hybrid mean,31,burden,0.30,mean,1,0.0
+Hybrid mean,31,burden,0.40,mean,2,0.0
+Hybrid mean,31,burden,0.50,mean,2,0.0
+Hybrid mean,31,burden,T2-5,mean,1,0.0
+Hybrid mean,31,burden,T2-4,mean,2,0.0
+Hybrid mean,31,burden,T2-3,mean,2,0.0
+Hybrid mean,31,burden,T2-2,mean,2,0.0
+Hybrid mean,31,burden,T2-1,mean,1,0.0
+Hybrid mean,31,burden,T2+1,mean,1,0.0
+Hybrid mean,31,burden,T2+2,mean,2,0.0
+Hybrid mean,31,burden,T2+3,mean,2,0.0
+Hybrid mean,31,burden,T2+4,mean,2,0.0
+Hybrid mean,31,burden,T2+5,mean,2,0.0
+Hybrid mean,32,burden,primary,mean,2,0.0
+Hybrid mean,32,frontier,x1,mean,4,0.2
+Hybrid mean,32,frontier,x1.5,mean,8,0.0
+Hybrid mean,32,frontier,x2,mean,4,0.0
+Hybrid mean,32,frontier,x3,mean,2,0.0
+Hybrid mean,32,frontier,x4,mean,2,0.0
+Hybrid mean,32,frontier,x6,mean,2,0.0
+Hybrid mean,32,burden,d_target,mean,1,0.0
+Hybrid mean,32,burden,0.05,mean,2,0.0
+Hybrid mean,32,burden,0.10,mean,4,0.0
+Hybrid mean,32,burden,0.15,mean,1,0.0
+Hybrid mean,32,burden,0.20,mean,2,0.0
+Hybrid mean,32,burden,0.30,mean,1,0.0
+Hybrid mean,32,burden,0.40,mean,1,0.0
+Hybrid mean,32,burden,0.50,mean,1,0.0
+Hybrid mean,32,burden,T2-5,mean,2,0.0
+Hybrid mean,32,burden,T2-4,mean,2,0.0
+Hybrid mean,32,burden,T2-3,mean,1,0.0
+Hybrid mean,32,burden,T2-2,mean,1,0.0
+Hybrid mean,32,burden,T2-1,mean,2,0.0
+Hybrid mean,32,burden,T2+1,mean,1,0.0
+Hybrid mean,32,burden,T2+2,mean,2,0.0
+Hybrid mean,32,burden,T2+3,mean,1,0.0
+Hybrid mean,32,burden,T2+4,mean,1,0.0
+Hybrid mean,32,burden,T2+5,mean,1,0.0
+Hybrid mean,33,burden,primary,mean,1,0.0
+Hybrid mean,33,frontier,x1,mean,4,0.2
+Hybrid mean,33,frontier,x1.5,mean,8,0.0
+Hybrid mean,33,frontier,x2,mean,4,0.0
+Hybrid mean,33,frontier,x3,mean,1,0.0
+Hybrid mean,33,frontier,x4,mean,1,0.0
+Hybrid mean,33,frontier,x6,mean,1,0.0
+Hybrid mean,33,burden,d_target,mean,1,0.0
+Hybrid mean,33,burden,0.05,mean,8,0.0
+Hybrid mean,33,burden,0.10,mean,2,0.0
+Hybrid mean,33,burden,0.15,mean,1,0.0
+Hybrid mean,33,burden,0.20,mean,1,0.1
+Hybrid mean,33,burden,0.30,mean,2,0.0
+Hybrid mean,33,burden,0.40,mean,1,0.0
+Hybrid mean,33,burden,0.50,mean,1,0.0
+Hybrid mean,33,burden,T2-5,mean,1,0.0
+Hybrid mean,33,burden,T2-4,mean,2,0.0
+Hybrid mean,33,burden,T2-3,mean,1,0.0
+Hybrid mean,33,burden,T2-2,mean,1,0.0
+Hybrid mean,33,burden,T2-1,mean,2,0.0
+Hybrid mean,33,burden,T2+1,mean,1,0.0
+Hybrid mean,33,burden,T2+2,mean,1,0.0
+Hybrid mean,33,burden,T2+3,mean,1,0.0
+Hybrid mean,33,burden,T2+4,mean,1,0.0
+Hybrid mean,33,burden,T2+5,mean,1,0.0
+Hybrid mean,34,burden,primary,mean,1,0.0
+Hybrid mean,34,frontier,x1,mean,4,0.2
+Hybrid mean,34,frontier,x1.5,mean,8,0.0
+Hybrid mean,34,frontier,x2,mean,2,0.1
+Hybrid mean,34,frontier,x3,mean,2,0.0
+Hybrid mean,34,frontier,x4,mean,1,0.0
+Hybrid mean,34,frontier,x6,mean,1,0.0
+Hybrid mean,34,burden,d_target,mean,1,0.0
+Hybrid mean,34,burden,0.05,mean,1,0.0
+Hybrid mean,34,burden,0.10,mean,1,0.0
+Hybrid mean,34,burden,0.15,mean,2,0.0
+Hybrid mean,34,burden,0.20,mean,1,0.0
+Hybrid mean,34,burden,0.30,mean,1,0.0
+Hybrid mean,34,burden,0.40,mean,1,0.0
+Hybrid mean,34,burden,0.50,mean,2,0.0
+Hybrid mean,34,burden,T2-5,mean,1,0.0
+Hybrid mean,34,burden,T2-4,mean,1,0.0
+Hybrid mean,34,burden,T2-3,mean,1,0.0
+Hybrid mean,34,burden,T2-2,mean,1,0.0
+Hybrid mean,34,burden,T2-1,mean,2,0.0
+Hybrid mean,34,burden,T2+1,mean,1,0.0
+Hybrid mean,34,burden,T2+2,mean,1,0.0
+Hybrid mean,34,burden,T2+3,mean,1,0.0
+Hybrid mean,34,burden,T2+4,mean,1,0.0
+Hybrid mean,34,burden,T2+5,mean,1,0.0
+Hybrid mean,35,burden,primary,mean,2,0.0
+Hybrid mean,35,frontier,x1,mean,4,0.2
+Hybrid mean,35,frontier,x1.5,mean,4,0.1
+Hybrid mean,35,frontier,x2,mean,4,0.1
+Hybrid mean,35,frontier,x3,mean,2,0.0
+Hybrid mean,35,frontier,x4,mean,2,0.0
+Hybrid mean,35,frontier,x6,mean,2,0.0
+Hybrid mean,35,burden,d_target,mean,2,0.0
+Hybrid mean,35,burden,0.05,mean,2,0.0
+Hybrid mean,35,burden,0.10,mean,1,0.0
+Hybrid mean,35,burden,0.15,mean,2,0.0
+Hybrid mean,35,burden,0.20,mean,1,0.0
+Hybrid mean,35,burden,0.30,mean,1,0.0
+Hybrid mean,35,burden,0.40,mean,2,0.0
+Hybrid mean,35,burden,0.50,mean,1,0.0
+Hybrid mean,35,burden,T2-5,mean,4,0.0
+Hybrid mean,35,burden,T2-4,mean,4,0.0
+Hybrid mean,35,burden,T2-3,mean,1,0.1
+Hybrid mean,35,burden,T2-2,mean,2,0.0
+Hybrid mean,35,burden,T2-1,mean,2,0.0
+Hybrid mean,35,burden,T2+1,mean,2,0.0
+Hybrid mean,35,burden,T2+2,mean,1,0.0
+Hybrid mean,35,burden,T2+3,mean,2,0.0
+Hybrid mean,35,burden,T2+4,mean,2,0.0
+Hybrid mean,35,burden,T2+5,mean,1,0.0
+Hybrid mean,36,burden,primary,mean,1,0.0
+Hybrid mean,36,frontier,x1,mean,4,0.2
+Hybrid mean,36,frontier,x1.5,mean,4,0.1
+Hybrid mean,36,frontier,x2,mean,2,0.1
+Hybrid mean,36,frontier,x3,mean,2,0.0
+Hybrid mean,36,frontier,x4,mean,1,0.0
+Hybrid mean,36,frontier,x6,mean,1,0.0
+Hybrid mean,36,burden,d_target,mean,1,0.0
+Hybrid mean,36,burden,0.05,mean,1,0.0
+Hybrid mean,36,burden,0.10,mean,1,0.0
+Hybrid mean,36,burden,0.15,mean,4,0.0
+Hybrid mean,36,burden,0.20,mean,4,0.0
+Hybrid mean,36,burden,0.30,mean,1,0.0
+Hybrid mean,36,burden,0.40,mean,1,0.0
+Hybrid mean,36,burden,0.50,mean,1,0.0
+Hybrid mean,36,burden,T2-5,mean,1,0.0
+Hybrid mean,36,burden,T2-4,mean,1,0.0
+Hybrid mean,36,burden,T2-3,mean,2,0.1
+Hybrid mean,36,burden,T2-2,mean,1,0.0
+Hybrid mean,36,burden,T2-1,mean,1,0.0
+Hybrid mean,36,burden,T2+1,mean,1,0.0
+Hybrid mean,36,burden,T2+2,mean,1,0.0
+Hybrid mean,36,burden,T2+3,mean,2,0.0
+Hybrid mean,36,burden,T2+4,mean,2,0.0
+Hybrid mean,36,burden,T2+5,mean,1,0.0
+Hybrid mean,37,burden,primary,mean,1,0.0
+Hybrid mean,37,frontier,x1,mean,8,0.3
+Hybrid mean,37,frontier,x1.5,mean,2,0.3
+Hybrid mean,37,frontier,x2,mean,8,0.1
+Hybrid mean,37,frontier,x3,mean,2,0.1
+Hybrid mean,37,frontier,x4,mean,4,0.0
+Hybrid mean,37,frontier,x6,mean,1,0.0
+Hybrid mean,37,burden,d_target,mean,1,0.0
+Hybrid mean,37,burden,0.05,mean,4,0.0
+Hybrid mean,37,burden,0.10,mean,1,0.0
+Hybrid mean,37,burden,0.15,mean,1,0.0
+Hybrid mean,37,burden,0.20,mean,1,0.0
+Hybrid mean,37,burden,0.30,mean,1,0.1
+Hybrid mean,37,burden,0.40,mean,1,0.0
+Hybrid mean,37,burden,0.50,mean,2,0.0
+Hybrid mean,37,burden,T2-5,mean,1,0.0
+Hybrid mean,37,burden,T2-4,mean,1,0.0
+Hybrid mean,37,burden,T2-3,mean,1,0.0
+Hybrid mean,37,burden,T2-2,mean,1,0.0
+Hybrid mean,37,burden,T2-1,mean,1,0.0
+Hybrid mean,37,burden,T2+1,mean,1,0.0
+Hybrid mean,37,burden,T2+2,mean,1,0.0
+Hybrid mean,37,burden,T2+3,mean,1,0.0
+Hybrid mean,37,burden,T2+4,mean,2,0.0
+Hybrid mean,37,burden,T2+5,mean,1,0.0
+Hybrid mean,38,burden,primary,mean,1,0.0
+Hybrid mean,38,frontier,x1,mean,2,0.2
+Hybrid mean,38,frontier,x1.5,mean,4,0.0
+Hybrid mean,38,frontier,x2,mean,2,0.0
+Hybrid mean,38,frontier,x3,mean,1,0.0
+Hybrid mean,38,frontier,x4,mean,1,0.0
+Hybrid mean,38,frontier,x6,mean,1,0.0
+Hybrid mean,38,burden,d_target,mean,1,0.0
+Hybrid mean,38,burden,0.05,mean,4,0.0
+Hybrid mean,38,burden,0.10,mean,2,0.0
+Hybrid mean,38,burden,0.15,mean,1,0.0
+Hybrid mean,38,burden,0.20,mean,1,0.0
+Hybrid mean,38,burden,0.30,mean,1,0.0
+Hybrid mean,38,burden,0.40,mean,1,0.0
+Hybrid mean,38,burden,0.50,mean,1,0.0
+Hybrid mean,38,burden,T2-5,mean,1,0.0
+Hybrid mean,38,burden,T2-4,mean,1,0.0
+Hybrid mean,38,burden,T2-3,mean,1,0.0
+Hybrid mean,38,burden,T2-2,mean,1,0.0
+Hybrid mean,38,burden,T2-1,mean,1,0.0
+Hybrid mean,38,burden,T2+1,mean,1,0.0
+Hybrid mean,38,burden,T2+2,mean,1,0.0
+Hybrid mean,38,burden,T2+3,mean,1,0.0
+Hybrid mean,38,burden,T2+4,mean,1,0.0
+Hybrid mean,38,burden,T2+5,mean,1,0.0
+Hybrid mean,39,burden,primary,mean,1,0.0
+Hybrid mean,39,frontier,x1,mean,8,0.2
+Hybrid mean,39,frontier,x1.5,mean,4,0.2
+Hybrid mean,39,frontier,x2,mean,4,0.1
+Hybrid mean,39,frontier,x3,mean,1,0.1
+Hybrid mean,39,frontier,x4,mean,1,0.0
+Hybrid mean,39,frontier,x6,mean,1,0.0
+Hybrid mean,39,burden,d_target,mean,1,0.0
+Hybrid mean,39,burden,0.05,mean,8,0.0
+Hybrid mean,39,burden,0.10,mean,1,0.0
+Hybrid mean,39,burden,0.15,mean,2,0.0
+Hybrid mean,39,burden,0.20,mean,2,0.0
+Hybrid mean,39,burden,0.30,mean,1,0.1
+Hybrid mean,39,burden,0.40,mean,1,0.0
+Hybrid mean,39,burden,0.50,mean,1,0.0
+Hybrid mean,39,burden,T2-5,mean,1,0.0
+Hybrid mean,39,burden,T2-4,mean,1,0.0
+Hybrid mean,39,burden,T2-3,mean,1,0.0
+Hybrid mean,39,burden,T2-2,mean,1,0.0
+Hybrid mean,39,burden,T2-1,mean,1,0.0
+Hybrid mean,39,burden,T2+1,mean,1,0.0
+Hybrid mean,39,burden,T2+2,mean,1,0.0
+Hybrid mean,39,burden,T2+3,mean,1,0.0
+Hybrid mean,39,burden,T2+4,mean,1,0.0
+Hybrid mean,39,burden,T2+5,mean,1,0.0
+Hybrid mean,40,burden,primary,mean,1,0.0
+Hybrid mean,40,frontier,x1,mean,8,0.2
+Hybrid mean,40,frontier,x1.5,mean,1,0.3
+Hybrid mean,40,frontier,x2,mean,4,0.1
+Hybrid mean,40,frontier,x3,mean,4,0.0
+Hybrid mean,40,frontier,x4,mean,1,0.0
+Hybrid mean,40,frontier,x6,mean,1,0.0
+Hybrid mean,40,burden,d_target,mean,1,0.0
+Hybrid mean,40,burden,0.05,mean,1,0.0
+Hybrid mean,40,burden,0.10,mean,1,0.1
+Hybrid mean,40,burden,0.15,mean,8,0.0
+Hybrid mean,40,burden,0.20,mean,2,0.0
+Hybrid mean,40,burden,0.30,mean,1,0.0
+Hybrid mean,40,burden,0.40,mean,1,0.0
+Hybrid mean,40,burden,0.50,mean,1,0.0
+Hybrid mean,40,burden,T2-5,mean,1,0.0
+Hybrid mean,40,burden,T2-4,mean,1,0.0
+Hybrid mean,40,burden,T2-3,mean,1,0.0
+Hybrid mean,40,burden,T2-2,mean,1,0.0
+Hybrid mean,40,burden,T2-1,mean,1,0.0
+Hybrid mean,40,burden,T2+1,mean,2,0.0
+Hybrid mean,40,burden,T2+2,mean,2,0.0
+Hybrid mean,40,burden,T2+3,mean,4,0.0
+Hybrid mean,40,burden,T2+4,mean,1,0.0
+Hybrid mean,40,burden,T2+5,mean,1,0.0
+Hybrid mean,41,burden,primary,mean,1,0.0
+Hybrid mean,41,frontier,x1,mean,2,0.3
+Hybrid mean,41,frontier,x1.5,mean,1,0.3
+Hybrid mean,41,frontier,x2,mean,4,0.1
+Hybrid mean,41,frontier,x3,mean,4,0.0
+Hybrid mean,41,frontier,x4,mean,1,0.0
+Hybrid mean,41,frontier,x6,mean,1,0.0
+Hybrid mean,41,burden,d_target,mean,1,0.0
+Hybrid mean,41,burden,0.05,mean,2,0.0
+Hybrid mean,41,burden,0.10,mean,1,0.2
+Hybrid mean,41,burden,0.15,mean,2,0.0
+Hybrid mean,41,burden,0.20,mean,1,0.0
+Hybrid mean,41,burden,0.30,mean,2,0.0
+Hybrid mean,41,burden,0.40,mean,1,0.0
+Hybrid mean,41,burden,0.50,mean,1,0.0
+Hybrid mean,41,burden,T2-5,mean,1,0.0
+Hybrid mean,41,burden,T2-4,mean,1,0.0
+Hybrid mean,41,burden,T2-3,mean,1,0.0
+Hybrid mean,41,burden,T2-2,mean,1,0.0
+Hybrid mean,41,burden,T2-1,mean,1,0.0
+Hybrid mean,41,burden,T2+1,mean,1,0.0
+Hybrid mean,41,burden,T2+2,mean,2,0.0
+Hybrid mean,41,burden,T2+3,mean,1,0.0
+Hybrid mean,41,burden,T2+4,mean,1,0.0
+Hybrid mean,41,burden,T2+5,mean,1,0.0
+Hybrid mean,42,burden,primary,mean,2,0.0
+Hybrid mean,42,frontier,x1,mean,2,0.3
+Hybrid mean,42,frontier,x1.5,mean,2,0.2
+Hybrid mean,42,frontier,x2,mean,4,0.1
+Hybrid mean,42,frontier,x3,mean,1,0.1
+Hybrid mean,42,frontier,x4,mean,2,0.0
+Hybrid mean,42,frontier,x6,mean,2,0.0
+Hybrid mean,42,burden,d_target,mean,1,0.1
+Hybrid mean,42,burden,0.05,mean,8,0.0
+Hybrid mean,42,burden,0.10,mean,4,0.0
+Hybrid mean,42,burden,0.15,mean,1,0.0
+Hybrid mean,42,burden,0.20,mean,1,0.0
+Hybrid mean,42,burden,0.30,mean,2,0.0
+Hybrid mean,42,burden,0.40,mean,1,0.1
+Hybrid mean,42,burden,0.50,mean,1,0.0
+Hybrid mean,42,burden,T2-5,mean,2,0.0
+Hybrid mean,42,burden,T2-4,mean,1,0.0
+Hybrid mean,42,burden,T2-3,mean,4,0.0
+Hybrid mean,42,burden,T2-2,mean,1,0.1
+Hybrid mean,42,burden,T2-1,mean,1,0.1
+Hybrid mean,42,burden,T2+1,mean,2,0.0
+Hybrid mean,42,burden,T2+2,mean,2,0.0
+Hybrid mean,42,burden,T2+3,mean,2,0.0
+Hybrid mean,42,burden,T2+4,mean,1,0.0
+Hybrid mean,42,burden,T2+5,mean,1,0.0
+Hybrid mean,43,burden,primary,mean,1,0.0
+Hybrid mean,43,frontier,x1,mean,4,0.3
+Hybrid mean,43,frontier,x1.5,mean,4,0.2
+Hybrid mean,43,frontier,x2,mean,2,0.2
+Hybrid mean,43,frontier,x3,mean,2,0.1
+Hybrid mean,43,frontier,x4,mean,1,0.1
+Hybrid mean,43,frontier,x6,mean,1,0.0
+Hybrid mean,43,burden,d_target,mean,1,0.0
+Hybrid mean,43,burden,0.05,mean,4,0.0
+Hybrid mean,43,burden,0.10,mean,2,0.0
+Hybrid mean,43,burden,0.15,mean,1,0.0
+Hybrid mean,43,burden,0.20,mean,1,0.0
+Hybrid mean,43,burden,0.30,mean,2,0.0
+Hybrid mean,43,burden,0.40,mean,1,0.0
+Hybrid mean,43,burden,0.50,mean,1,0.0
+Hybrid mean,43,burden,T2-5,mean,1,0.0
+Hybrid mean,43,burden,T2-4,mean,1,0.0
+Hybrid mean,43,burden,T2-3,mean,1,0.0
+Hybrid mean,43,burden,T2-2,mean,1,0.0
+Hybrid mean,43,burden,T2-1,mean,1,0.0
+Hybrid mean,43,burden,T2+1,mean,1,0.0
+Hybrid mean,43,burden,T2+2,mean,1,0.0
+Hybrid mean,43,burden,T2+3,mean,1,0.0
+Hybrid mean,43,burden,T2+4,mean,1,0.0
+Hybrid mean,43,burden,T2+5,mean,1,0.0
+Hybrid mean,44,burden,primary,mean,1,0.0
+Hybrid mean,44,frontier,x1,mean,4,0.2
+Hybrid mean,44,frontier,x1.5,mean,4,0.1
+Hybrid mean,44,frontier,x2,mean,1,0.2
+Hybrid mean,44,frontier,x3,mean,2,0.0
+Hybrid mean,44,frontier,x4,mean,1,0.0
+Hybrid mean,44,frontier,x6,mean,1,0.0
+Hybrid mean,44,burden,d_target,mean,1,0.0
+Hybrid mean,44,burden,0.05,mean,2,0.1
+Hybrid mean,44,burden,0.10,mean,1,0.0
+Hybrid mean,44,burden,0.15,mean,1,0.0
+Hybrid mean,44,burden,0.20,mean,1,0.0
+Hybrid mean,44,burden,0.30,mean,2,0.0
+Hybrid mean,44,burden,0.40,mean,1,0.0
+Hybrid mean,44,burden,0.50,mean,1,0.0
+Hybrid mean,44,burden,T2-5,mean,1,0.0
+Hybrid mean,44,burden,T2-4,mean,1,0.0
+Hybrid mean,44,burden,T2-3,mean,1,0.0
+Hybrid mean,44,burden,T2-2,mean,1,0.0
+Hybrid mean,44,burden,T2-1,mean,1,0.0
+Hybrid mean,44,burden,T2+1,mean,1,0.0
+Hybrid mean,44,burden,T2+2,mean,1,0.0
+Hybrid mean,44,burden,T2+3,mean,1,0.0
+Hybrid mean,44,burden,T2+4,mean,1,0.0
+Hybrid mean,44,burden,T2+5,mean,1,0.0
+Hybrid mean,45,burden,primary,mean,1,0.0
+Hybrid mean,45,frontier,x1,mean,4,0.3
+Hybrid mean,45,frontier,x1.5,mean,2,0.2
+Hybrid mean,45,frontier,x2,mean,4,0.1
+Hybrid mean,45,frontier,x3,mean,1,0.1
+Hybrid mean,45,frontier,x4,mean,1,0.0
+Hybrid mean,45,frontier,x6,mean,1,0.0
+Hybrid mean,45,burden,d_target,mean,1,0.0
+Hybrid mean,45,burden,0.05,mean,4,0.1
+Hybrid mean,45,burden,0.10,mean,1,0.0
+Hybrid mean,45,burden,0.15,mean,1,0.0
+Hybrid mean,45,burden,0.20,mean,1,0.0
+Hybrid mean,45,burden,0.30,mean,2,0.0
+Hybrid mean,45,burden,0.40,mean,1,0.0
+Hybrid mean,45,burden,0.50,mean,1,0.0
+Hybrid mean,45,burden,T2-5,mean,1,0.0
+Hybrid mean,45,burden,T2-4,mean,1,0.0
+Hybrid mean,45,burden,T2-3,mean,1,0.0
+Hybrid mean,45,burden,T2-2,mean,1,0.0
+Hybrid mean,45,burden,T2-1,mean,1,0.0
+Hybrid mean,45,burden,T2+1,mean,1,0.0
+Hybrid mean,45,burden,T2+2,mean,1,0.0
+Hybrid mean,45,burden,T2+3,mean,1,0.0
+Hybrid mean,45,burden,T2+4,mean,1,0.0
+Hybrid mean,45,burden,T2+5,mean,1,0.0
+Hybrid mean,46,burden,primary,mean,1,0.0
+Hybrid mean,46,frontier,x1,mean,8,0.1
+Hybrid mean,46,frontier,x1.5,mean,8,0.0
+Hybrid mean,46,frontier,x2,mean,8,0.0
+Hybrid mean,46,frontier,x3,mean,1,0.0
+Hybrid mean,46,frontier,x4,mean,1,0.0
+Hybrid mean,46,frontier,x6,mean,1,0.0
+Hybrid mean,46,burden,d_target,mean,1,0.0
+Hybrid mean,46,burden,0.05,mean,8,0.0
+Hybrid mean,46,burden,0.10,mean,2,0.0
+Hybrid mean,46,burden,0.15,mean,2,0.0
+Hybrid mean,46,burden,0.20,mean,1,0.0
+Hybrid mean,46,burden,0.30,mean,2,0.0
+Hybrid mean,46,burden,0.40,mean,1,0.0
+Hybrid mean,46,burden,0.50,mean,1,0.0
+Hybrid mean,46,burden,T2-5,mean,1,0.0
+Hybrid mean,46,burden,T2-4,mean,1,0.0
+Hybrid mean,46,burden,T2-3,mean,1,0.0
+Hybrid mean,46,burden,T2-2,mean,1,0.0
+Hybrid mean,46,burden,T2-1,mean,1,0.0
+Hybrid mean,46,burden,T2+1,mean,1,0.0
+Hybrid mean,46,burden,T2+2,mean,1,0.0
+Hybrid mean,46,burden,T2+3,mean,1,0.0
+Hybrid mean,46,burden,T2+4,mean,1,0.0
+Hybrid mean,46,burden,T2+5,mean,1,0.0
+Hybrid mean,47,burden,primary,mean,1,0.0
+Hybrid mean,47,frontier,x1,mean,2,0.3
+Hybrid mean,47,frontier,x1.5,mean,2,0.2
+Hybrid mean,47,frontier,x2,mean,8,0.0
+Hybrid mean,47,frontier,x3,mean,4,0.0
+Hybrid mean,47,frontier,x4,mean,1,0.0
+Hybrid mean,47,frontier,x6,mean,1,0.0
+Hybrid mean,47,burden,d_target,mean,1,0.0
+Hybrid mean,47,burden,0.05,mean,4,0.1
+Hybrid mean,47,burden,0.10,mean,1,0.0
+Hybrid mean,47,burden,0.15,mean,1,0.0
+Hybrid mean,47,burden,0.20,mean,2,0.0
+Hybrid mean,47,burden,0.30,mean,2,0.0
+Hybrid mean,47,burden,0.40,mean,1,0.0
+Hybrid mean,47,burden,0.50,mean,1,0.0
+Hybrid mean,47,burden,T2-5,mean,1,0.0
+Hybrid mean,47,burden,T2-4,mean,1,0.0
+Hybrid mean,47,burden,T2-3,mean,1,0.0
+Hybrid mean,47,burden,T2-2,mean,4,0.0
+Hybrid mean,47,burden,T2-1,mean,1,0.0
+Hybrid mean,47,burden,T2+1,mean,4,0.0
+Hybrid mean,47,burden,T2+2,mean,4,0.0
+Hybrid mean,47,burden,T2+3,mean,1,0.1
+Hybrid mean,47,burden,T2+4,mean,4,0.0
+Hybrid mean,47,burden,T2+5,mean,1,0.0
+Hybrid mean,48,burden,primary,mean,1,0.0
+Hybrid mean,48,frontier,x1,mean,4,0.3
+Hybrid mean,48,frontier,x1.5,mean,1,0.3
+Hybrid mean,48,frontier,x2,mean,4,0.1
+Hybrid mean,48,frontier,x3,mean,4,0.0
+Hybrid mean,48,frontier,x4,mean,1,0.0
+Hybrid mean,48,frontier,x6,mean,1,0.0
+Hybrid mean,48,burden,d_target,mean,1,0.1
+Hybrid mean,48,burden,0.05,mean,2,0.0
+Hybrid mean,48,burden,0.10,mean,1,0.0
+Hybrid mean,48,burden,0.15,mean,4,0.0
+Hybrid mean,48,burden,0.20,mean,1,0.0
+Hybrid mean,48,burden,0.30,mean,2,0.0
+Hybrid mean,48,burden,0.40,mean,1,0.0
+Hybrid mean,48,burden,0.50,mean,1,0.0
+Hybrid mean,48,burden,T2-5,mean,2,0.0
+Hybrid mean,48,burden,T2-4,mean,1,0.0
+Hybrid mean,48,burden,T2-3,mean,1,0.0
+Hybrid mean,48,burden,T2-2,mean,1,0.0
+Hybrid mean,48,burden,T2-1,mean,1,0.0
+Hybrid mean,48,burden,T2+1,mean,1,0.0
+Hybrid mean,48,burden,T2+2,mean,1,0.0
+Hybrid mean,48,burden,T2+3,mean,1,0.0
+Hybrid mean,48,burden,T2+4,mean,1,0.0
+Hybrid mean,48,burden,T2+5,mean,1,0.0
+Hybrid mean,49,burden,primary,mean,1,0.0
+Hybrid mean,49,frontier,x1,mean,4,0.3
+Hybrid mean,49,frontier,x1.5,mean,8,0.1
+Hybrid mean,49,frontier,x2,mean,1,0.2
+Hybrid mean,49,frontier,x3,mean,4,0.0
+Hybrid mean,49,frontier,x4,mean,1,0.0
+Hybrid mean,49,frontier,x6,mean,1,0.0
+Hybrid mean,49,burden,d_target,mean,1,0.0
+Hybrid mean,49,burden,0.05,mean,1,0.0
+Hybrid mean,49,burden,0.10,mean,2,0.0
+Hybrid mean,49,burden,0.15,mean,1,0.0
+Hybrid mean,49,burden,0.20,mean,1,0.0
+Hybrid mean,49,burden,0.30,mean,2,0.0
+Hybrid mean,49,burden,0.40,mean,1,0.0
+Hybrid mean,49,burden,0.50,mean,1,0.0
+Hybrid mean,49,burden,T2-5,mean,1,0.0
+Hybrid mean,49,burden,T2-4,mean,1,0.0
+Hybrid mean,49,burden,T2-3,mean,1,0.0
+Hybrid mean,49,burden,T2-2,mean,1,0.0
+Hybrid mean,49,burden,T2-1,mean,1,0.0
+Hybrid mean,49,burden,T2+1,mean,1,0.0
+Hybrid mean,49,burden,T2+2,mean,1,0.0
+Hybrid mean,49,burden,T2+3,mean,1,0.0
+Hybrid mean,49,burden,T2+4,mean,1,0.0
+Hybrid mean,49,burden,T2+5,mean,1,0.0
+Hybrid mean,50,burden,primary,mean,1,0.0
+Hybrid mean,50,frontier,x1,mean,8,0.1
+Hybrid mean,50,frontier,x1.5,mean,4,0.1
+Hybrid mean,50,frontier,x2,mean,2,0.1
+Hybrid mean,50,frontier,x3,mean,2,0.0
+Hybrid mean,50,frontier,x4,mean,1,0.0
+Hybrid mean,50,frontier,x6,mean,1,0.0
+Hybrid mean,50,burden,d_target,mean,2,0.0
+Hybrid mean,50,burden,0.05,mean,2,0.0
+Hybrid mean,50,burden,0.10,mean,2,0.0
+Hybrid mean,50,burden,0.15,mean,2,0.0
+Hybrid mean,50,burden,0.20,mean,1,0.0
+Hybrid mean,50,burden,0.30,mean,1,0.0
+Hybrid mean,50,burden,0.40,mean,2,0.0
+Hybrid mean,50,burden,0.50,mean,1,0.0
+Hybrid mean,50,burden,T2-5,mean,1,0.0
+Hybrid mean,50,burden,T2-4,mean,1,0.0
+Hybrid mean,50,burden,T2-3,mean,1,0.0
+Hybrid mean,50,burden,T2-2,mean,2,0.0
+Hybrid mean,50,burden,T2-1,mean,2,0.0
+Hybrid mean,50,burden,T2+1,mean,1,0.0
+Hybrid mean,50,burden,T2+2,mean,1,0.0
+Hybrid mean,50,burden,T2+3,mean,1,0.0
+Hybrid mean,50,burden,T2+4,mean,1,0.0
+Hybrid mean,50,burden,T2+5,mean,1,0.0
+Hybrid mean,51,burden,primary,mean,1,0.0
+Hybrid mean,51,frontier,x1,mean,4,0.3
+Hybrid mean,51,frontier,x1.5,mean,8,0.1
+Hybrid mean,51,frontier,x2,mean,8,0.0
+Hybrid mean,51,frontier,x3,mean,1,0.1
+Hybrid mean,51,frontier,x4,mean,1,0.0
+Hybrid mean,51,frontier,x6,mean,1,0.0
+Hybrid mean,51,burden,d_target,mean,1,0.0
+Hybrid mean,51,burden,0.05,mean,2,0.0
+Hybrid mean,51,burden,0.10,mean,2,0.0
+Hybrid mean,51,burden,0.15,mean,4,0.0
+Hybrid mean,51,burden,0.20,mean,2,0.0
+Hybrid mean,51,burden,0.30,mean,2,0.0
+Hybrid mean,51,burden,0.40,mean,1,0.0
+Hybrid mean,51,burden,0.50,mean,1,0.0
+Hybrid mean,51,burden,T2-5,mean,1,0.0
+Hybrid mean,51,burden,T2-4,mean,1,0.0
+Hybrid mean,51,burden,T2-3,mean,1,0.0
+Hybrid mean,51,burden,T2-2,mean,1,0.0
+Hybrid mean,51,burden,T2-1,mean,1,0.0
+Hybrid mean,51,burden,T2+1,mean,1,0.0
+Hybrid mean,51,burden,T2+2,mean,1,0.0
+Hybrid mean,51,burden,T2+3,mean,1,0.0
+Hybrid mean,51,burden,T2+4,mean,1,0.0
+Hybrid mean,51,burden,T2+5,mean,1,0.0
+Hybrid mean,52,burden,primary,mean,1,0.0
+Hybrid mean,52,frontier,x1,mean,2,0.2
+Hybrid mean,52,frontier,x1.5,mean,4,0.0
+Hybrid mean,52,frontier,x2,mean,1,0.1
+Hybrid mean,52,frontier,x3,mean,1,0.0
+Hybrid mean,52,frontier,x4,mean,1,0.0
+Hybrid mean,52,frontier,x6,mean,1,0.0
+Hybrid mean,52,burden,d_target,mean,2,0.0
+Hybrid mean,52,burden,0.05,mean,2,0.0
+Hybrid mean,52,burden,0.10,mean,4,0.0
+Hybrid mean,52,burden,0.15,mean,4,0.0
+Hybrid mean,52,burden,0.20,mean,2,0.0
+Hybrid mean,52,burden,0.30,mean,1,0.0
+Hybrid mean,52,burden,0.40,mean,1,0.0
+Hybrid mean,52,burden,0.50,mean,1,0.0
+Hybrid mean,52,burden,T2-5,mean,1,0.0
+Hybrid mean,52,burden,T2-4,mean,2,0.0
+Hybrid mean,52,burden,T2-3,mean,1,0.0
+Hybrid mean,52,burden,T2-2,mean,1,0.0
+Hybrid mean,52,burden,T2-1,mean,1,0.0
+Hybrid mean,52,burden,T2+1,mean,1,0.0
+Hybrid mean,52,burden,T2+2,mean,1,0.0
+Hybrid mean,52,burden,T2+3,mean,1,0.0
+Hybrid mean,52,burden,T2+4,mean,1,0.0
+Hybrid mean,52,burden,T2+5,mean,1,0.0
+Hybrid mean,53,burden,primary,mean,1,0.0
+Hybrid mean,53,frontier,x1,mean,2,0.3
+Hybrid mean,53,frontier,x1.5,mean,2,0.2
+Hybrid mean,53,frontier,x2,mean,1,0.2
+Hybrid mean,53,frontier,x3,mean,1,0.1
+Hybrid mean,53,frontier,x4,mean,1,0.0
+Hybrid mean,53,frontier,x6,mean,1,0.0
+Hybrid mean,53,burden,d_target,mean,2,0.0
+Hybrid mean,53,burden,0.05,mean,8,0.1
+Hybrid mean,53,burden,0.10,mean,2,0.0
+Hybrid mean,53,burden,0.15,mean,2,0.0
+Hybrid mean,53,burden,0.20,mean,1,0.1
+Hybrid mean,53,burden,0.30,mean,2,0.0
+Hybrid mean,53,burden,0.40,mean,2,0.0
+Hybrid mean,53,burden,0.50,mean,1,0.0
+Hybrid mean,53,burden,T2-5,mean,1,0.0
+Hybrid mean,53,burden,T2-4,mean,2,0.0
+Hybrid mean,53,burden,T2-3,mean,2,0.0
+Hybrid mean,53,burden,T2-2,mean,2,0.0
+Hybrid mean,53,burden,T2-1,mean,1,0.0
+Hybrid mean,53,burden,T2+1,mean,1,0.0
+Hybrid mean,53,burden,T2+2,mean,1,0.0
+Hybrid mean,53,burden,T2+3,mean,1,0.0
+Hybrid mean,53,burden,T2+4,mean,1,0.0
+Hybrid mean,53,burden,T2+5,mean,1,0.0
+Hybrid mean,54,burden,primary,mean,1,0.0
+Hybrid mean,54,frontier,x1,mean,8,0.2
+Hybrid mean,54,frontier,x1.5,mean,8,0.1
+Hybrid mean,54,frontier,x2,mean,1,0.2
+Hybrid mean,54,frontier,x3,mean,1,0.1
+Hybrid mean,54,frontier,x4,mean,1,0.0
+Hybrid mean,54,frontier,x6,mean,1,0.0
+Hybrid mean,54,burden,d_target,mean,1,0.0
+Hybrid mean,54,burden,0.05,mean,8,0.0
+Hybrid mean,54,burden,0.10,mean,1,0.0
+Hybrid mean,54,burden,0.15,mean,2,0.0
+Hybrid mean,54,burden,0.20,mean,2,0.0
+Hybrid mean,54,burden,0.30,mean,2,0.0
+Hybrid mean,54,burden,0.40,mean,2,0.0
+Hybrid mean,54,burden,0.50,mean,1,0.0
+Hybrid mean,54,burden,T2-5,mean,1,0.0
+Hybrid mean,54,burden,T2-4,mean,2,0.0
+Hybrid mean,54,burden,T2-3,mean,2,0.0
+Hybrid mean,54,burden,T2-2,mean,2,0.0
+Hybrid mean,54,burden,T2-1,mean,2,0.0
+Hybrid mean,54,burden,T2+1,mean,1,0.0
+Hybrid mean,54,burden,T2+2,mean,1,0.0
+Hybrid mean,54,burden,T2+3,mean,1,0.0
+Hybrid mean,54,burden,T2+4,mean,1,0.0
+Hybrid mean,54,burden,T2+5,mean,1,0.0
+Hybrid mean,55,burden,primary,mean,1,0.0
+Hybrid mean,55,frontier,x1,mean,4,0.3
+Hybrid mean,55,frontier,x1.5,mean,1,0.3
+Hybrid mean,55,frontier,x2,mean,8,0.0
+Hybrid mean,55,frontier,x3,mean,1,0.1
+Hybrid mean,55,frontier,x4,mean,1,0.1
+Hybrid mean,55,frontier,x6,mean,1,0.1
+Hybrid mean,55,burden,d_target,mean,1,0.0
+Hybrid mean,55,burden,0.05,mean,4,0.0
+Hybrid mean,55,burden,0.10,mean,4,0.0
+Hybrid mean,55,burden,0.15,mean,1,0.0
+Hybrid mean,55,burden,0.20,mean,2,0.0
+Hybrid mean,55,burden,0.30,mean,1,0.0
+Hybrid mean,55,burden,0.40,mean,1,0.0
+Hybrid mean,55,burden,0.50,mean,1,0.0
+Hybrid mean,55,burden,T2-5,mean,1,0.0
+Hybrid mean,55,burden,T2-4,mean,1,0.0
+Hybrid mean,55,burden,T2-3,mean,1,0.0
+Hybrid mean,55,burden,T2-2,mean,2,0.0
+Hybrid mean,55,burden,T2-1,mean,1,0.0
+Hybrid mean,55,burden,T2+1,mean,1,0.0
+Hybrid mean,55,burden,T2+2,mean,1,0.0
+Hybrid mean,55,burden,T2+3,mean,1,0.0
+Hybrid mean,55,burden,T2+4,mean,1,0.0
+Hybrid mean,55,burden,T2+5,mean,1,0.0
+Hybrid mean,56,burden,primary,mean,1,0.0
+Hybrid mean,56,frontier,x1,mean,1,0.3
+Hybrid mean,56,frontier,x1.5,mean,8,0.0
+Hybrid mean,56,frontier,x2,mean,1,0.1
+Hybrid mean,56,frontier,x3,mean,1,0.0
+Hybrid mean,56,frontier,x4,mean,1,0.0
+Hybrid mean,56,frontier,x6,mean,1,0.0
+Hybrid mean,56,burden,d_target,mean,1,0.0
+Hybrid mean,56,burden,0.05,mean,8,0.0
+Hybrid mean,56,burden,0.10,mean,1,0.0
+Hybrid mean,56,burden,0.15,mean,2,0.0
+Hybrid mean,56,burden,0.20,mean,1,0.0
+Hybrid mean,56,burden,0.30,mean,1,0.0
+Hybrid mean,56,burden,0.40,mean,1,0.0
+Hybrid mean,56,burden,0.50,mean,1,0.0
+Hybrid mean,56,burden,T2-5,mean,1,0.0
+Hybrid mean,56,burden,T2-4,mean,1,0.0
+Hybrid mean,56,burden,T2-3,mean,1,0.0
+Hybrid mean,56,burden,T2-2,mean,1,0.0
+Hybrid mean,56,burden,T2-1,mean,1,0.0
+Hybrid mean,56,burden,T2+1,mean,1,0.0
+Hybrid mean,56,burden,T2+2,mean,1,0.0
+Hybrid mean,56,burden,T2+3,mean,1,0.0
+Hybrid mean,56,burden,T2+4,mean,1,0.0
+Hybrid mean,56,burden,T2+5,mean,1,0.0
+Hybrid mean,57,burden,primary,mean,1,0.0
+Hybrid mean,57,frontier,x1,mean,4,0.2
+Hybrid mean,57,frontier,x1.5,mean,8,0.0
+Hybrid mean,57,frontier,x2,mean,2,0.1
+Hybrid mean,57,frontier,x3,mean,1,0.0
+Hybrid mean,57,frontier,x4,mean,1,0.0
+Hybrid mean,57,frontier,x6,mean,1,0.0
+Hybrid mean,57,burden,d_target,mean,1,0.0
+Hybrid mean,57,burden,0.05,mean,8,0.0
+Hybrid mean,57,burden,0.10,mean,1,0.0
+Hybrid mean,57,burden,0.15,mean,2,0.0
+Hybrid mean,57,burden,0.20,mean,1,0.0
+Hybrid mean,57,burden,0.30,mean,1,0.0
+Hybrid mean,57,burden,0.40,mean,1,0.0
+Hybrid mean,57,burden,0.50,mean,1,0.0
+Hybrid mean,57,burden,T2-5,mean,1,0.0
+Hybrid mean,57,burden,T2-4,mean,1,0.0
+Hybrid mean,57,burden,T2-3,mean,1,0.0
+Hybrid mean,57,burden,T2-2,mean,1,0.0
+Hybrid mean,57,burden,T2-1,mean,1,0.0
+Hybrid mean,57,burden,T2+1,mean,1,0.0
+Hybrid mean,57,burden,T2+2,mean,1,0.0
+Hybrid mean,57,burden,T2+3,mean,1,0.0
+Hybrid mean,57,burden,T2+4,mean,1,0.0
+Hybrid mean,57,burden,T2+5,mean,1,0.0
+Hybrid mean,58,burden,primary,mean,1,0.0
+Hybrid mean,58,frontier,x1,mean,2,0.3
+Hybrid mean,58,frontier,x1.5,mean,2,0.2
+Hybrid mean,58,frontier,x2,mean,1,0.2
+Hybrid mean,58,frontier,x3,mean,1,0.1
+Hybrid mean,58,frontier,x4,mean,1,0.0
+Hybrid mean,58,frontier,x6,mean,1,0.0
+Hybrid mean,58,burden,d_target,mean,1,0.0
+Hybrid mean,58,burden,0.05,mean,1,0.0
+Hybrid mean,58,burden,0.10,mean,1,0.0
+Hybrid mean,58,burden,0.15,mean,1,0.0
+Hybrid mean,58,burden,0.20,mean,1,0.0
+Hybrid mean,58,burden,0.30,mean,1,0.0
+Hybrid mean,58,burden,0.40,mean,1,0.0
+Hybrid mean,58,burden,0.50,mean,1,0.0
+Hybrid mean,58,burden,T2-5,mean,1,0.0
+Hybrid mean,58,burden,T2-4,mean,1,0.0
+Hybrid mean,58,burden,T2-3,mean,1,0.0
+Hybrid mean,58,burden,T2-2,mean,1,0.0
+Hybrid mean,58,burden,T2-1,mean,1,0.0
+Hybrid mean,58,burden,T2+1,mean,1,0.0
+Hybrid mean,58,burden,T2+2,mean,1,0.0
+Hybrid mean,58,burden,T2+3,mean,1,0.0
+Hybrid mean,58,burden,T2+4,mean,1,0.0
+Hybrid mean,58,burden,T2+5,mean,1,0.0
+Hybrid mean,59,burden,primary,mean,1,0.0
+Hybrid mean,59,frontier,x1,mean,4,0.2
+Hybrid mean,59,frontier,x1.5,mean,8,0.0
+Hybrid mean,59,frontier,x2,mean,1,0.1
+Hybrid mean,59,frontier,x3,mean,1,0.0
+Hybrid mean,59,frontier,x4,mean,1,0.0
+Hybrid mean,59,frontier,x6,mean,1,0.0
+Hybrid mean,59,burden,d_target,mean,1,0.0
+Hybrid mean,59,burden,0.05,mean,1,0.0
+Hybrid mean,59,burden,0.10,mean,2,0.0
+Hybrid mean,59,burden,0.15,mean,2,0.0
+Hybrid mean,59,burden,0.20,mean,1,0.0
+Hybrid mean,59,burden,0.30,mean,1,0.0
+Hybrid mean,59,burden,0.40,mean,1,0.0
+Hybrid mean,59,burden,0.50,mean,1,0.0
+Hybrid mean,59,burden,T2-5,mean,1,0.0
+Hybrid mean,59,burden,T2-4,mean,1,0.0
+Hybrid mean,59,burden,T2-3,mean,1,0.0
+Hybrid mean,59,burden,T2-2,mean,1,0.0
+Hybrid mean,59,burden,T2-1,mean,1,0.0
+Hybrid mean,59,burden,T2+1,mean,1,0.0
+Hybrid mean,59,burden,T2+2,mean,1,0.0
+Hybrid mean,59,burden,T2+3,mean,1,0.0
+Hybrid mean,59,burden,T2+4,mean,1,0.0
+Hybrid mean,59,burden,T2+5,mean,1,0.0
+Hybrid mean,60,burden,primary,mean,1,0.0
+Hybrid mean,60,frontier,x1,mean,4,0.2
+Hybrid mean,60,frontier,x1.5,mean,4,0.1
+Hybrid mean,60,frontier,x2,mean,1,0.1
+Hybrid mean,60,frontier,x3,mean,1,0.0
+Hybrid mean,60,frontier,x4,mean,1,0.0
+Hybrid mean,60,frontier,x6,mean,1,0.0
+Hybrid mean,60,burden,d_target,mean,1,0.0
+Hybrid mean,60,burden,0.05,mean,2,0.1
+Hybrid mean,60,burden,0.10,mean,2,0.0
+Hybrid mean,60,burden,0.15,mean,2,0.0
+Hybrid mean,60,burden,0.20,mean,1,0.0
+Hybrid mean,60,burden,0.30,mean,1,0.0
+Hybrid mean,60,burden,0.40,mean,1,0.0
+Hybrid mean,60,burden,0.50,mean,1,0.0
+Hybrid mean,60,burden,T2-5,mean,1,0.0
+Hybrid mean,60,burden,T2-4,mean,1,0.0
+Hybrid mean,60,burden,T2-3,mean,1,0.0
+Hybrid mean,60,burden,T2-2,mean,1,0.0
+Hybrid mean,60,burden,T2-1,mean,1,0.0
+Hybrid mean,60,burden,T2+1,mean,1,0.0
+Hybrid mean,60,burden,T2+2,mean,1,0.0
+Hybrid mean,60,burden,T2+3,mean,1,0.0
+Hybrid mean,60,burden,T2+4,mean,1,0.0
+Hybrid mean,60,burden,T2+5,mean,1,0.0
+Hybrid mean,61,burden,primary,mean,1,0.0
+Hybrid mean,61,frontier,x1,mean,4,0.3
+Hybrid mean,61,frontier,x1.5,mean,2,0.2
+Hybrid mean,61,frontier,x2,mean,4,0.1
+Hybrid mean,61,frontier,x3,mean,1,0.1
+Hybrid mean,61,frontier,x4,mean,1,0.0
+Hybrid mean,61,frontier,x6,mean,1,0.0
+Hybrid mean,61,burden,d_target,mean,1,0.0
+Hybrid mean,61,burden,0.05,mean,2,0.1
+Hybrid mean,61,burden,0.10,mean,2,0.0
+Hybrid mean,61,burden,0.15,mean,1,0.0
+Hybrid mean,61,burden,0.20,mean,2,0.0
+Hybrid mean,61,burden,0.30,mean,1,0.0
+Hybrid mean,61,burden,0.40,mean,1,0.0
+Hybrid mean,61,burden,0.50,mean,1,0.0
+Hybrid mean,61,burden,T2-5,mean,2,0.0
+Hybrid mean,61,burden,T2-4,mean,2,0.0
+Hybrid mean,61,burden,T2-3,mean,1,0.0
+Hybrid mean,61,burden,T2-2,mean,1,0.0
+Hybrid mean,61,burden,T2-1,mean,1,0.0
+Hybrid mean,61,burden,T2+1,mean,1,0.0
+Hybrid mean,61,burden,T2+2,mean,1,0.0
+Hybrid mean,61,burden,T2+3,mean,1,0.0
+Hybrid mean,61,burden,T2+4,mean,1,0.0
+Hybrid mean,61,burden,T2+5,mean,1,0.0
+Hybrid mean,62,burden,primary,mean,1,0.0
+Hybrid mean,62,frontier,x1,mean,2,0.3
+Hybrid mean,62,frontier,x1.5,mean,2,0.2
+Hybrid mean,62,frontier,x2,mean,8,0.0
+Hybrid mean,62,frontier,x3,mean,2,0.0
+Hybrid mean,62,frontier,x4,mean,1,0.0
+Hybrid mean,62,frontier,x6,mean,1,0.0
+Hybrid mean,62,burden,d_target,mean,1,0.0
+Hybrid mean,62,burden,0.05,mean,1,0.1
+Hybrid mean,62,burden,0.10,mean,2,0.1
+Hybrid mean,62,burden,0.15,mean,1,0.0
+Hybrid mean,62,burden,0.20,mean,1,0.0
+Hybrid mean,62,burden,0.30,mean,1,0.0
+Hybrid mean,62,burden,0.40,mean,1,0.0
+Hybrid mean,62,burden,0.50,mean,1,0.0
+Hybrid mean,62,burden,T2-5,mean,2,0.0
+Hybrid mean,62,burden,T2-4,mean,2,0.0
+Hybrid mean,62,burden,T2-3,mean,1,0.0
+Hybrid mean,62,burden,T2-2,mean,1,0.0
+Hybrid mean,62,burden,T2-1,mean,1,0.0
+Hybrid mean,62,burden,T2+1,mean,1,0.0
+Hybrid mean,62,burden,T2+2,mean,1,0.0
+Hybrid mean,62,burden,T2+3,mean,1,0.0
+Hybrid mean,62,burden,T2+4,mean,1,0.0
+Hybrid mean,62,burden,T2+5,mean,1,0.0
+Hybrid max,1,burden,primary,max,1,0.0
+Hybrid max,1,frontier,x1,max,4,0.3
+Hybrid max,1,frontier,x1.5,max,4,0.2
+Hybrid max,1,frontier,x2,max,8,0.0
+Hybrid max,1,frontier,x3,max,2,0.0
+Hybrid max,1,frontier,x4,max,1,0.0
+Hybrid max,1,frontier,x6,max,1,0.0
+Hybrid max,1,burden,d_target,max,2,0.0
+Hybrid max,1,burden,0.05,max,1,0.0
+Hybrid max,1,burden,0.10,max,2,0.0
+Hybrid max,1,burden,0.15,max,4,0.0
+Hybrid max,1,burden,0.20,max,4,0.0
+Hybrid max,1,burden,0.30,max,1,0.1
+Hybrid max,1,burden,0.40,max,2,0.0
+Hybrid max,1,burden,0.50,max,1,0.0
+Hybrid max,1,burden,T2-5,max,2,0.0
+Hybrid max,1,burden,T2-4,max,2,0.0
+Hybrid max,1,burden,T2-3,max,2,0.0
+Hybrid max,1,burden,T2-2,max,2,0.0
+Hybrid max,1,burden,T2-1,max,2,0.0
+Hybrid max,1,burden,T2+1,max,2,0.0
+Hybrid max,1,burden,T2+2,max,1,0.0
+Hybrid max,1,burden,T2+3,max,1,0.0
+Hybrid max,1,burden,T2+4,max,1,0.0
+Hybrid max,1,burden,T2+5,max,1,0.0
+Hybrid max,2,burden,primary,max,1,0.0
+Hybrid max,2,frontier,x1,max,8,0.2
+Hybrid max,2,frontier,x1.5,max,4,0.2
+Hybrid max,2,frontier,x2,max,8,0.0
+Hybrid max,2,frontier,x3,max,4,0.0
+Hybrid max,2,frontier,x4,max,1,0.0
+Hybrid max,2,frontier,x6,max,1,0.0
+Hybrid max,2,burden,d_target,max,1,0.0
+Hybrid max,2,burden,0.05,max,1,0.0
+Hybrid max,2,burden,0.10,max,2,0.0
+Hybrid max,2,burden,0.15,max,1,0.0
+Hybrid max,2,burden,0.20,max,1,0.0
+Hybrid max,2,burden,0.30,max,1,0.0
+Hybrid max,2,burden,0.40,max,1,0.0
+Hybrid max,2,burden,0.50,max,1,0.0
+Hybrid max,2,burden,T2-5,max,1,0.0
+Hybrid max,2,burden,T2-4,max,2,0.0
+Hybrid max,2,burden,T2-3,max,2,0.0
+Hybrid max,2,burden,T2-2,max,1,0.0
+Hybrid max,2,burden,T2-1,max,1,0.0
+Hybrid max,2,burden,T2+1,max,1,0.0
+Hybrid max,2,burden,T2+2,max,1,0.0
+Hybrid max,2,burden,T2+3,max,1,0.0
+Hybrid max,2,burden,T2+4,max,1,0.1
+Hybrid max,2,burden,T2+5,max,1,0.0
+Hybrid max,3,burden,primary,max,1,0.0
+Hybrid max,3,frontier,x1,max,4,0.2
+Hybrid max,3,frontier,x1.5,max,8,0.0
+Hybrid max,3,frontier,x2,max,4,0.0
+Hybrid max,3,frontier,x3,max,1,0.0
+Hybrid max,3,frontier,x4,max,1,0.0
+Hybrid max,3,frontier,x6,max,1,0.0
+Hybrid max,3,burden,d_target,max,1,0.0
+Hybrid max,3,burden,0.05,max,2,0.0
+Hybrid max,3,burden,0.10,max,4,0.0
+Hybrid max,3,burden,0.15,max,1,0.0
+Hybrid max,3,burden,0.20,max,2,0.0
+Hybrid max,3,burden,0.30,max,1,0.0
+Hybrid max,3,burden,0.40,max,1,0.0
+Hybrid max,3,burden,0.50,max,1,0.0
+Hybrid max,3,burden,T2-5,max,1,0.0
+Hybrid max,3,burden,T2-4,max,1,0.1
+Hybrid max,3,burden,T2-3,max,2,0.0
+Hybrid max,3,burden,T2-2,max,1,0.0
+Hybrid max,3,burden,T2-1,max,1,0.0
+Hybrid max,3,burden,T2+1,max,1,0.0
+Hybrid max,3,burden,T2+2,max,1,0.0
+Hybrid max,3,burden,T2+3,max,1,0.0
+Hybrid max,3,burden,T2+4,max,1,0.0
+Hybrid max,3,burden,T2+5,max,1,0.0
+Hybrid max,4,burden,primary,max,1,0.0
+Hybrid max,4,frontier,x1,max,4,0.3
+Hybrid max,4,frontier,x1.5,max,1,0.3
+Hybrid max,4,frontier,x2,max,4,0.1
+Hybrid max,4,frontier,x3,max,2,0.0
+Hybrid max,4,frontier,x4,max,1,0.0
+Hybrid max,4,frontier,x6,max,1,0.0
+Hybrid max,4,burden,d_target,max,1,0.0
+Hybrid max,4,burden,0.05,max,1,0.0
+Hybrid max,4,burden,0.10,max,1,0.0
+Hybrid max,4,burden,0.15,max,4,0.0
+Hybrid max,4,burden,0.20,max,1,0.0
+Hybrid max,4,burden,0.30,max,1,0.0
+Hybrid max,4,burden,0.40,max,1,0.0
+Hybrid max,4,burden,0.50,max,1,0.0
+Hybrid max,4,burden,T2-5,max,2,0.0
+Hybrid max,4,burden,T2-4,max,1,0.0
+Hybrid max,4,burden,T2-3,max,1,0.0
+Hybrid max,4,burden,T2-2,max,1,0.0
+Hybrid max,4,burden,T2-1,max,2,0.0
+Hybrid max,4,burden,T2+1,max,1,0.0
+Hybrid max,4,burden,T2+2,max,1,0.0
+Hybrid max,4,burden,T2+3,max,1,0.0
+Hybrid max,4,burden,T2+4,max,1,0.0
+Hybrid max,4,burden,T2+5,max,1,0.0
+Hybrid max,5,burden,primary,max,1,0.0
+Hybrid max,5,frontier,x1,max,8,0.1
+Hybrid max,5,frontier,x1.5,max,8,0.0
+Hybrid max,5,frontier,x2,max,4,0.0
+Hybrid max,5,frontier,x3,max,1,0.0
+Hybrid max,5,frontier,x4,max,1,0.0
+Hybrid max,5,frontier,x6,max,1,0.0
+Hybrid max,5,burden,d_target,max,1,0.0
+Hybrid max,5,burden,0.05,max,2,0.0
+Hybrid max,5,burden,0.10,max,2,0.0
+Hybrid max,5,burden,0.15,max,2,0.0
+Hybrid max,5,burden,0.20,max,1,0.1
+Hybrid max,5,burden,0.30,max,1,0.0
+Hybrid max,5,burden,0.40,max,1,0.0
+Hybrid max,5,burden,0.50,max,1,0.0
+Hybrid max,5,burden,T2-5,max,1,0.0
+Hybrid max,5,burden,T2-4,max,1,0.0
+Hybrid max,5,burden,T2-3,max,1,0.0
+Hybrid max,5,burden,T2-2,max,1,0.0
+Hybrid max,5,burden,T2-1,max,1,0.0
+Hybrid max,5,burden,T2+1,max,1,0.0
+Hybrid max,5,burden,T2+2,max,1,0.0
+Hybrid max,5,burden,T2+3,max,1,0.0
+Hybrid max,5,burden,T2+4,max,1,0.0
+Hybrid max,5,burden,T2+5,max,1,0.0
+Hybrid max,6,burden,primary,max,1,0.0
+Hybrid max,6,frontier,x1,max,8,0.1
+Hybrid max,6,frontier,x1.5,max,4,0.1
+Hybrid max,6,frontier,x2,max,4,0.0
+Hybrid max,6,frontier,x3,max,1,0.0
+Hybrid max,6,frontier,x4,max,1,0.0
+Hybrid max,6,frontier,x6,max,1,0.0
+Hybrid max,6,burden,d_target,max,1,0.0
+Hybrid max,6,burden,0.05,max,2,0.0
+Hybrid max,6,burden,0.10,max,1,0.1
+Hybrid max,6,burden,0.15,max,2,0.0
+Hybrid max,6,burden,0.20,max,1,0.0
+Hybrid max,6,burden,0.30,max,1,0.0
+Hybrid max,6,burden,0.40,max,1,0.0
+Hybrid max,6,burden,0.50,max,1,0.0
+Hybrid max,6,burden,T2-5,max,1,0.0
+Hybrid max,6,burden,T2-4,max,1,0.0
+Hybrid max,6,burden,T2-3,max,1,0.0
+Hybrid max,6,burden,T2-2,max,1,0.0
+Hybrid max,6,burden,T2-1,max,1,0.0
+Hybrid max,6,burden,T2+1,max,1,0.0
+Hybrid max,6,burden,T2+2,max,1,0.0
+Hybrid max,6,burden,T2+3,max,1,0.0
+Hybrid max,6,burden,T2+4,max,1,0.0
+Hybrid max,6,burden,T2+5,max,1,0.0
+Hybrid max,7,burden,primary,max,1,0.0
+Hybrid max,7,frontier,x1,max,8,0.2
+Hybrid max,7,frontier,x1.5,max,2,0.2
+Hybrid max,7,frontier,x2,max,1,0.2
+Hybrid max,7,frontier,x3,max,2,0.0
+Hybrid max,7,frontier,x4,max,1,0.0
+Hybrid max,7,frontier,x6,max,1,0.0
+Hybrid max,7,burden,d_target,max,1,0.0
+Hybrid max,7,burden,0.05,max,8,0.0
+Hybrid max,7,burden,0.10,max,1,0.0
+Hybrid max,7,burden,0.15,max,1,0.0
+Hybrid max,7,burden,0.20,max,1,0.0
+Hybrid max,7,burden,0.30,max,1,0.1
+Hybrid max,7,burden,0.40,max,1,0.0
+Hybrid max,7,burden,0.50,max,1,0.0
+Hybrid max,7,burden,T2-5,max,1,0.0
+Hybrid max,7,burden,T2-4,max,1,0.0
+Hybrid max,7,burden,T2-3,max,1,0.0
+Hybrid max,7,burden,T2-2,max,1,0.0
+Hybrid max,7,burden,T2-1,max,1,0.0
+Hybrid max,7,burden,T2+1,max,1,0.0
+Hybrid max,7,burden,T2+2,max,1,0.0
+Hybrid max,7,burden,T2+3,max,1,0.0
+Hybrid max,7,burden,T2+4,max,1,0.0
+Hybrid max,7,burden,T2+5,max,2,0.0
+Hybrid max,8,burden,primary,max,2,0.0
+Hybrid max,8,frontier,x1,max,4,0.1
+Hybrid max,8,frontier,x1.5,max,4,0.0
+Hybrid max,8,frontier,x2,max,2,0.0
+Hybrid max,8,frontier,x3,max,2,0.0
+Hybrid max,8,frontier,x4,max,2,0.0
+Hybrid max,8,frontier,x6,max,2,0.0
+Hybrid max,8,burden,d_target,max,2,0.0
+Hybrid max,8,burden,0.05,max,4,0.0
+Hybrid max,8,burden,0.10,max,1,0.0
+Hybrid max,8,burden,0.15,max,1,0.0
+Hybrid max,8,burden,0.20,max,1,0.0
+Hybrid max,8,burden,0.30,max,1,0.1
+Hybrid max,8,burden,0.40,max,1,0.0
+Hybrid max,8,burden,0.50,max,1,0.0
+Hybrid max,8,burden,T2-5,max,1,0.0
+Hybrid max,8,burden,T2-4,max,1,0.0
+Hybrid max,8,burden,T2-3,max,1,0.0
+Hybrid max,8,burden,T2-2,max,2,0.0
+Hybrid max,8,burden,T2-1,max,2,0.0
+Hybrid max,8,burden,T2+1,max,2,0.0
+Hybrid max,8,burden,T2+2,max,1,0.0
+Hybrid max,8,burden,T2+3,max,1,0.0
+Hybrid max,8,burden,T2+4,max,1,0.0
+Hybrid max,8,burden,T2+5,max,1,0.0
+Hybrid max,9,burden,primary,max,2,0.0
+Hybrid max,9,frontier,x1,max,4,0.1
+Hybrid max,9,frontier,x1.5,max,4,0.0
+Hybrid max,9,frontier,x2,max,2,0.0
+Hybrid max,9,frontier,x3,max,2,0.0
+Hybrid max,9,frontier,x4,max,2,0.0
+Hybrid max,9,frontier,x6,max,2,0.0
+Hybrid max,9,burden,d_target,max,2,0.0
+Hybrid max,9,burden,0.05,max,4,0.0
+Hybrid max,9,burden,0.10,max,1,0.0
+Hybrid max,9,burden,0.15,max,1,0.0
+Hybrid max,9,burden,0.20,max,1,0.0
+Hybrid max,9,burden,0.30,max,1,0.0
+Hybrid max,9,burden,0.40,max,2,0.0
+Hybrid max,9,burden,0.50,max,1,0.0
+Hybrid max,9,burden,T2-5,max,1,0.0
+Hybrid max,9,burden,T2-4,max,1,0.0
+Hybrid max,9,burden,T2-3,max,2,0.0
+Hybrid max,9,burden,T2-2,max,2,0.0
+Hybrid max,9,burden,T2-1,max,2,0.0
+Hybrid max,9,burden,T2+1,max,1,0.0
+Hybrid max,9,burden,T2+2,max,1,0.0
+Hybrid max,9,burden,T2+3,max,1,0.0
+Hybrid max,9,burden,T2+4,max,1,0.0
+Hybrid max,9,burden,T2+5,max,1,0.0
+Hybrid max,10,burden,primary,max,1,0.0
+Hybrid max,10,frontier,x1,max,4,0.3
+Hybrid max,10,frontier,x1.5,max,4,0.2
+Hybrid max,10,frontier,x2,max,4,0.1
+Hybrid max,10,frontier,x3,max,4,0.0
+Hybrid max,10,frontier,x4,max,1,0.0
+Hybrid max,10,frontier,x6,max,1,0.0
+Hybrid max,10,burden,d_target,max,1,0.0
+Hybrid max,10,burden,0.05,max,2,0.0
+Hybrid max,10,burden,0.10,max,1,0.0
+Hybrid max,10,burden,0.15,max,1,0.0
+Hybrid max,10,burden,0.20,max,2,0.0
+Hybrid max,10,burden,0.30,max,1,0.0
+Hybrid max,10,burden,0.40,max,1,0.0
+Hybrid max,10,burden,0.50,max,1,0.0
+Hybrid max,10,burden,T2-5,max,2,0.0
+Hybrid max,10,burden,T2-4,max,2,0.0
+Hybrid max,10,burden,T2-3,max,2,0.0
+Hybrid max,10,burden,T2-2,max,1,0.0
+Hybrid max,10,burden,T2-1,max,1,0.0
+Hybrid max,10,burden,T2+1,max,1,0.0
+Hybrid max,10,burden,T2+2,max,1,0.0
+Hybrid max,10,burden,T2+3,max,1,0.0
+Hybrid max,10,burden,T2+4,max,1,0.0
+Hybrid max,10,burden,T2+5,max,1,0.0
+Hybrid max,11,burden,primary,max,2,0.0
+Hybrid max,11,frontier,x1,max,8,0.2
+Hybrid max,11,frontier,x1.5,max,1,0.3
+Hybrid max,11,frontier,x2,max,4,0.1
+Hybrid max,11,frontier,x3,max,2,0.0
+Hybrid max,11,frontier,x4,max,2,0.0
+Hybrid max,11,frontier,x6,max,2,0.0
+Hybrid max,11,burden,d_target,max,1,0.0
+Hybrid max,11,burden,0.05,max,1,0.1
+Hybrid max,11,burden,0.10,max,2,0.0
+Hybrid max,11,burden,0.15,max,1,0.0
+Hybrid max,11,burden,0.20,max,1,0.0
+Hybrid max,11,burden,0.30,max,1,0.0
+Hybrid max,11,burden,0.40,max,1,0.0
+Hybrid max,11,burden,0.50,max,1,0.0
+Hybrid max,11,burden,T2-5,max,2,0.0
+Hybrid max,11,burden,T2-4,max,2,0.0
+Hybrid max,11,burden,T2-3,max,1,0.0
+Hybrid max,11,burden,T2-2,max,1,0.0
+Hybrid max,11,burden,T2-1,max,1,0.0
+Hybrid max,11,burden,T2+1,max,2,0.0
+Hybrid max,11,burden,T2+2,max,1,0.0
+Hybrid max,11,burden,T2+3,max,1,0.0
+Hybrid max,11,burden,T2+4,max,1,0.0
+Hybrid max,11,burden,T2+5,max,1,0.0
+Hybrid max,12,burden,primary,max,1,0.0
+Hybrid max,12,frontier,x1,max,4,0.2
+Hybrid max,12,frontier,x1.5,max,8,0.0
+Hybrid max,12,frontier,x2,max,4,0.0
+Hybrid max,12,frontier,x3,max,1,0.0
+Hybrid max,12,frontier,x4,max,1,0.0
+Hybrid max,12,frontier,x6,max,1,0.0
+Hybrid max,12,burden,d_target,max,1,0.0
+Hybrid max,12,burden,0.05,max,1,0.1
+Hybrid max,12,burden,0.10,max,2,0.0
+Hybrid max,12,burden,0.15,max,1,0.0
+Hybrid max,12,burden,0.20,max,1,0.0
+Hybrid max,12,burden,0.30,max,1,0.1
+Hybrid max,12,burden,0.40,max,1,0.0
+Hybrid max,12,burden,0.50,max,1,0.0
+Hybrid max,12,burden,T2-5,max,1,0.0
+Hybrid max,12,burden,T2-4,max,1,0.0
+Hybrid max,12,burden,T2-3,max,1,0.0
+Hybrid max,12,burden,T2-2,max,1,0.0
+Hybrid max,12,burden,T2-1,max,1,0.0
+Hybrid max,12,burden,T2+1,max,1,0.0
+Hybrid max,12,burden,T2+2,max,1,0.0
+Hybrid max,12,burden,T2+3,max,1,0.0
+Hybrid max,12,burden,T2+4,max,1,0.0
+Hybrid max,12,burden,T2+5,max,1,0.0
+Hybrid max,13,burden,primary,max,1,0.0
+Hybrid max,13,frontier,x1,max,8,0.1
+Hybrid max,13,frontier,x1.5,max,4,0.1
+Hybrid max,13,frontier,x2,max,4,0.0
+Hybrid max,13,frontier,x3,max,1,0.0
+Hybrid max,13,frontier,x4,max,1,0.0
+Hybrid max,13,frontier,x6,max,1,0.0
+Hybrid max,13,burden,d_target,max,1,0.0
+Hybrid max,13,burden,0.05,max,1,0.0
+Hybrid max,13,burden,0.10,max,2,0.0
+Hybrid max,13,burden,0.15,max,1,0.0
+Hybrid max,13,burden,0.20,max,1,0.0
+Hybrid max,13,burden,0.30,max,1,0.0
+Hybrid max,13,burden,0.40,max,1,0.0
+Hybrid max,13,burden,0.50,max,2,0.0
+Hybrid max,13,burden,T2-5,max,1,0.0
+Hybrid max,13,burden,T2-4,max,1,0.0
+Hybrid max,13,burden,T2-3,max,1,0.0
+Hybrid max,13,burden,T2-2,max,1,0.0
+Hybrid max,13,burden,T2-1,max,1,0.0
+Hybrid max,13,burden,T2+1,max,1,0.0
+Hybrid max,13,burden,T2+2,max,1,0.0
+Hybrid max,13,burden,T2+3,max,1,0.0
+Hybrid max,13,burden,T2+4,max,1,0.0
+Hybrid max,13,burden,T2+5,max,1,0.0
+Hybrid max,14,burden,primary,max,1,0.0
+Hybrid max,14,frontier,x1,max,4,0.3
+Hybrid max,14,frontier,x1.5,max,4,0.2
+Hybrid max,14,frontier,x2,max,4,0.1
+Hybrid max,14,frontier,x3,max,2,0.0
+Hybrid max,14,frontier,x4,max,1,0.0
+Hybrid max,14,frontier,x6,max,1,0.0
+Hybrid max,14,burden,d_target,max,1,0.0
+Hybrid max,14,burden,0.05,max,8,0.0
+Hybrid max,14,burden,0.10,max,2,0.0
+Hybrid max,14,burden,0.15,max,1,0.0
+Hybrid max,14,burden,0.20,max,1,0.0
+Hybrid max,14,burden,0.30,max,1,0.0
+Hybrid max,14,burden,0.40,max,1,0.0
+Hybrid max,14,burden,0.50,max,2,0.0
+Hybrid max,14,burden,T2-5,max,2,0.0
+Hybrid max,14,burden,T2-4,max,1,0.0
+Hybrid max,14,burden,T2-3,max,1,0.0
+Hybrid max,14,burden,T2-2,max,1,0.0
+Hybrid max,14,burden,T2-1,max,1,0.0
+Hybrid max,14,burden,T2+1,max,1,0.0
+Hybrid max,14,burden,T2+2,max,1,0.0
+Hybrid max,14,burden,T2+3,max,1,0.0
+Hybrid max,14,burden,T2+4,max,1,0.0
+Hybrid max,14,burden,T2+5,max,1,0.0
+Hybrid max,15,burden,primary,max,1,0.0
+Hybrid max,15,frontier,x1,max,4,0.3
+Hybrid max,15,frontier,x1.5,max,4,0.2
+Hybrid max,15,frontier,x2,max,2,0.2
+Hybrid max,15,frontier,x3,max,2,0.0
+Hybrid max,15,frontier,x4,max,2,0.0
+Hybrid max,15,frontier,x6,max,2,0.0
+Hybrid max,15,burden,d_target,max,2,0.0
+Hybrid max,15,burden,0.05,max,8,0.0
+Hybrid max,15,burden,0.10,max,2,0.0
+Hybrid max,15,burden,0.15,max,1,0.0
+Hybrid max,15,burden,0.20,max,2,0.0
+Hybrid max,15,burden,0.30,max,2,0.0
+Hybrid max,15,burden,0.40,max,2,0.0
+Hybrid max,15,burden,0.50,max,2,0.0
+Hybrid max,15,burden,T2-5,max,2,0.0
+Hybrid max,15,burden,T2-4,max,2,0.0
+Hybrid max,15,burden,T2-3,max,2,0.0
+Hybrid max,15,burden,T2-2,max,2,0.0
+Hybrid max,15,burden,T2-1,max,2,0.0
+Hybrid max,15,burden,T2+1,max,2,0.0
+Hybrid max,15,burden,T2+2,max,1,0.0
+Hybrid max,15,burden,T2+3,max,1,0.0
+Hybrid max,15,burden,T2+4,max,1,0.0
+Hybrid max,15,burden,T2+5,max,1,0.0
+Hybrid max,16,burden,primary,max,1,0.0
+Hybrid max,16,frontier,x1,max,4,0.2
+Hybrid max,16,frontier,x1.5,max,1,0.2
+Hybrid max,16,frontier,x2,max,2,0.0
+Hybrid max,16,frontier,x3,max,1,0.0
+Hybrid max,16,frontier,x4,max,1,0.0
+Hybrid max,16,frontier,x6,max,1,0.0
+Hybrid max,16,burden,d_target,max,1,0.0
+Hybrid max,16,burden,0.05,max,4,0.0
+Hybrid max,16,burden,0.10,max,2,0.0
+Hybrid max,16,burden,0.15,max,1,0.0
+Hybrid max,16,burden,0.20,max,1,0.1
+Hybrid max,16,burden,0.30,max,1,0.0
+Hybrid max,16,burden,0.40,max,1,0.0
+Hybrid max,16,burden,0.50,max,1,0.0
+Hybrid max,16,burden,T2-5,max,1,0.1
+Hybrid max,16,burden,T2-4,max,2,0.0
+Hybrid max,16,burden,T2-3,max,1,0.0
+Hybrid max,16,burden,T2-2,max,1,0.0
+Hybrid max,16,burden,T2-1,max,1,0.0
+Hybrid max,16,burden,T2+1,max,1,0.0
+Hybrid max,16,burden,T2+2,max,1,0.0
+Hybrid max,16,burden,T2+3,max,1,0.0
+Hybrid max,16,burden,T2+4,max,1,0.0
+Hybrid max,16,burden,T2+5,max,1,0.0
+Hybrid max,17,burden,primary,max,1,0.0
+Hybrid max,17,frontier,x1,max,4,0.2
+Hybrid max,17,frontier,x1.5,max,4,0.1
+Hybrid max,17,frontier,x2,max,2,0.1
+Hybrid max,17,frontier,x3,max,1,0.0
+Hybrid max,17,frontier,x4,max,1,0.0
+Hybrid max,17,frontier,x6,max,1,0.0
+Hybrid max,17,burden,d_target,max,1,0.0
+Hybrid max,17,burden,0.05,max,1,0.0
+Hybrid max,17,burden,0.10,max,1,0.1
+Hybrid max,17,burden,0.15,max,2,0.0
+Hybrid max,17,burden,0.20,max,2,0.0
+Hybrid max,17,burden,0.30,max,1,0.0
+Hybrid max,17,burden,0.40,max,1,0.0
+Hybrid max,17,burden,0.50,max,1,0.0
+Hybrid max,17,burden,T2-5,max,1,0.0
+Hybrid max,17,burden,T2-4,max,1,0.0
+Hybrid max,17,burden,T2-3,max,1,0.0
+Hybrid max,17,burden,T2-2,max,1,0.0
+Hybrid max,17,burden,T2-1,max,1,0.0
+Hybrid max,17,burden,T2+1,max,1,0.0
+Hybrid max,17,burden,T2+2,max,1,0.0
+Hybrid max,17,burden,T2+3,max,1,0.0
+Hybrid max,17,burden,T2+4,max,1,0.0
+Hybrid max,17,burden,T2+5,max,1,0.0
+Hybrid max,18,burden,primary,max,1,0.0
+Hybrid max,18,frontier,x1,max,4,0.3
+Hybrid max,18,frontier,x1.5,max,1,0.3
+Hybrid max,18,frontier,x2,max,1,0.2
+Hybrid max,18,frontier,x3,max,1,0.1
+Hybrid max,18,frontier,x4,max,1,0.0
+Hybrid max,18,frontier,x6,max,1,0.0
+Hybrid max,18,burden,d_target,max,1,0.0
+Hybrid max,18,burden,0.05,max,2,0.0
+Hybrid max,18,burden,0.10,max,1,0.1
+Hybrid max,18,burden,0.15,max,2,0.0
+Hybrid max,18,burden,0.20,max,2,0.0
+Hybrid max,18,burden,0.30,max,1,0.0
+Hybrid max,18,burden,0.40,max,1,0.0
+Hybrid max,18,burden,0.50,max,1,0.0
+Hybrid max,18,burden,T2-5,max,2,0.0
+Hybrid max,18,burden,T2-4,max,2,0.0
+Hybrid max,18,burden,T2-3,max,1,0.0
+Hybrid max,18,burden,T2-2,max,1,0.0
+Hybrid max,18,burden,T2-1,max,1,0.0
+Hybrid max,18,burden,T2+1,max,1,0.1
+Hybrid max,18,burden,T2+2,max,2,0.0
+Hybrid max,18,burden,T2+3,max,1,0.0
+Hybrid max,18,burden,T2+4,max,1,0.0
+Hybrid max,18,burden,T2+5,max,1,0.0
+Hybrid max,19,burden,primary,max,1,0.0
+Hybrid max,19,frontier,x1,max,4,0.2
+Hybrid max,19,frontier,x1.5,max,4,0.1
+Hybrid max,19,frontier,x2,max,4,0.0
+Hybrid max,19,frontier,x3,max,1,0.0
+Hybrid max,19,frontier,x4,max,1,0.0
+Hybrid max,19,frontier,x6,max,1,0.0
+Hybrid max,19,burden,d_target,max,1,0.0
+Hybrid max,19,burden,0.05,max,1,0.0
+Hybrid max,19,burden,0.10,max,4,0.0
+Hybrid max,19,burden,0.15,max,1,0.1
+Hybrid max,19,burden,0.20,max,2,0.0
+Hybrid max,19,burden,0.30,max,1,0.0
+Hybrid max,19,burden,0.40,max,1,0.0
+Hybrid max,19,burden,0.50,max,1,0.0
+Hybrid max,19,burden,T2-5,max,1,0.0
+Hybrid max,19,burden,T2-4,max,1,0.0
+Hybrid max,19,burden,T2-3,max,1,0.0
+Hybrid max,19,burden,T2-2,max,1,0.0
+Hybrid max,19,burden,T2-1,max,1,0.0
+Hybrid max,19,burden,T2+1,max,1,0.0
+Hybrid max,19,burden,T2+2,max,1,0.0
+Hybrid max,19,burden,T2+3,max,1,0.0
+Hybrid max,19,burden,T2+4,max,1,0.0
+Hybrid max,19,burden,T2+5,max,2,0.0
+Hybrid max,20,burden,primary,max,1,0.0
+Hybrid max,20,frontier,x1,max,4,0.2
+Hybrid max,20,frontier,x1.5,max,4,0.1
+Hybrid max,20,frontier,x2,max,4,0.0
+Hybrid max,20,frontier,x3,max,1,0.0
+Hybrid max,20,frontier,x4,max,1,0.0
+Hybrid max,20,frontier,x6,max,1,0.0
+Hybrid max,20,burden,d_target,max,1,0.0
+Hybrid max,20,burden,0.05,max,4,0.0
+Hybrid max,20,burden,0.10,max,1,0.0
+Hybrid max,20,burden,0.15,max,4,0.0
+Hybrid max,20,burden,0.20,max,2,0.0
+Hybrid max,20,burden,0.30,max,1,0.0
+Hybrid max,20,burden,0.40,max,1,0.0
+Hybrid max,20,burden,0.50,max,1,0.0
+Hybrid max,20,burden,T2-5,max,2,0.0
+Hybrid max,20,burden,T2-4,max,1,0.0
+Hybrid max,20,burden,T2-3,max,1,0.0
+Hybrid max,20,burden,T2-2,max,1,0.0
+Hybrid max,20,burden,T2-1,max,1,0.0
+Hybrid max,20,burden,T2+1,max,1,0.0
+Hybrid max,20,burden,T2+2,max,1,0.0
+Hybrid max,20,burden,T2+3,max,1,0.0
+Hybrid max,20,burden,T2+4,max,1,0.0
+Hybrid max,20,burden,T2+5,max,1,0.0
+Hybrid max,21,burden,primary,max,1,0.0
+Hybrid max,21,frontier,x1,max,4,0.3
+Hybrid max,21,frontier,x1.5,max,8,0.1
+Hybrid max,21,frontier,x2,max,8,0.0
+Hybrid max,21,frontier,x3,max,4,0.0
+Hybrid max,21,frontier,x4,max,1,0.0
+Hybrid max,21,frontier,x6,max,1,0.0
+Hybrid max,21,burden,d_target,max,1,0.0
+Hybrid max,21,burden,0.05,max,4,0.0
+Hybrid max,21,burden,0.10,max,1,0.0
+Hybrid max,21,burden,0.15,max,1,0.1
+Hybrid max,21,burden,0.20,max,2,0.0
+Hybrid max,21,burden,0.30,max,2,0.0
+Hybrid max,21,burden,0.40,max,1,0.0
+Hybrid max,21,burden,0.50,max,1,0.0
+Hybrid max,21,burden,T2-5,max,1,0.0
+Hybrid max,21,burden,T2-4,max,1,0.0
+Hybrid max,21,burden,T2-3,max,1,0.0
+Hybrid max,21,burden,T2-2,max,1,0.0
+Hybrid max,21,burden,T2-1,max,1,0.0
+Hybrid max,21,burden,T2+1,max,1,0.0
+Hybrid max,21,burden,T2+2,max,1,0.0
+Hybrid max,21,burden,T2+3,max,1,0.0
+Hybrid max,21,burden,T2+4,max,1,0.0
+Hybrid max,21,burden,T2+5,max,1,0.0
+Hybrid max,22,burden,primary,max,1,0.0
+Hybrid max,22,frontier,x1,max,4,0.3
+Hybrid max,22,frontier,x1.5,max,8,0.1
+Hybrid max,22,frontier,x2,max,8,0.0
+Hybrid max,22,frontier,x3,max,4,0.0
+Hybrid max,22,frontier,x4,max,1,0.0
+Hybrid max,22,frontier,x6,max,1,0.0
+Hybrid max,22,burden,d_target,max,1,0.0
+Hybrid max,22,burden,0.05,max,2,0.0
+Hybrid max,22,burden,0.10,max,2,0.0
+Hybrid max,22,burden,0.15,max,1,0.0
+Hybrid max,22,burden,0.20,max,2,0.0
+Hybrid max,22,burden,0.30,max,2,0.0
+Hybrid max,22,burden,0.40,max,1,0.0
+Hybrid max,22,burden,0.50,max,1,0.0
+Hybrid max,22,burden,T2-5,max,1,0.0
+Hybrid max,22,burden,T2-4,max,1,0.0
+Hybrid max,22,burden,T2-3,max,1,0.0
+Hybrid max,22,burden,T2-2,max,1,0.0
+Hybrid max,22,burden,T2-1,max,1,0.0
+Hybrid max,22,burden,T2+1,max,1,0.0
+Hybrid max,22,burden,T2+2,max,1,0.0
+Hybrid max,22,burden,T2+3,max,1,0.0
+Hybrid max,22,burden,T2+4,max,1,0.0
+Hybrid max,22,burden,T2+5,max,1,0.0
+Hybrid max,23,burden,primary,max,2,0.0
+Hybrid max,23,frontier,x1,max,4,0.3
+Hybrid max,23,frontier,x1.5,max,2,0.2
+Hybrid max,23,frontier,x2,max,1,0.2
+Hybrid max,23,frontier,x3,max,2,0.0
+Hybrid max,23,frontier,x4,max,2,0.0
+Hybrid max,23,frontier,x6,max,2,0.0
+Hybrid max,23,burden,d_target,max,2,0.0
+Hybrid max,23,burden,0.05,max,1,0.0
+Hybrid max,23,burden,0.10,max,1,0.0
+Hybrid max,23,burden,0.15,max,2,0.0
+Hybrid max,23,burden,0.20,max,2,0.0
+Hybrid max,23,burden,0.30,max,1,0.0
+Hybrid max,23,burden,0.40,max,2,0.0
+Hybrid max,23,burden,0.50,max,2,0.0
+Hybrid max,23,burden,T2-5,max,1,0.0
+Hybrid max,23,burden,T2-4,max,2,0.0
+Hybrid max,23,burden,T2-3,max,2,0.0
+Hybrid max,23,burden,T2-2,max,2,0.0
+Hybrid max,23,burden,T2-1,max,2,0.0
+Hybrid max,23,burden,T2+1,max,2,0.0
+Hybrid max,23,burden,T2+2,max,2,0.0
+Hybrid max,23,burden,T2+3,max,2,0.0
+Hybrid max,23,burden,T2+4,max,1,0.0
+Hybrid max,23,burden,T2+5,max,2,0.0
+Hybrid max,24,burden,primary,max,2,0.0
+Hybrid max,24,frontier,x1,max,4,0.3
+Hybrid max,24,frontier,x1.5,max,1,0.3
+Hybrid max,24,frontier,x2,max,8,0.0
+Hybrid max,24,frontier,x3,max,2,0.0
+Hybrid max,24,frontier,x4,max,2,0.0
+Hybrid max,24,frontier,x6,max,2,0.0
+Hybrid max,24,burden,d_target,max,2,0.0
+Hybrid max,24,burden,0.05,max,4,0.0
+Hybrid max,24,burden,0.10,max,4,0.0
+Hybrid max,24,burden,0.15,max,2,0.0
+Hybrid max,24,burden,0.20,max,1,0.1
+Hybrid max,24,burden,0.30,max,1,0.0
+Hybrid max,24,burden,0.40,max,2,0.0
+Hybrid max,24,burden,0.50,max,1,0.0
+Hybrid max,24,burden,T2-5,max,1,0.0
+Hybrid max,24,burden,T2-4,max,1,0.0
+Hybrid max,24,burden,T2-3,max,1,0.0
+Hybrid max,24,burden,T2-2,max,1,0.0
+Hybrid max,24,burden,T2-1,max,2,0.0
+Hybrid max,24,burden,T2+1,max,2,0.0
+Hybrid max,24,burden,T2+2,max,2,0.0
+Hybrid max,24,burden,T2+3,max,1,0.0
+Hybrid max,24,burden,T2+4,max,1,0.0
+Hybrid max,24,burden,T2+5,max,1,0.0
+Hybrid max,25,burden,primary,max,1,0.0
+Hybrid max,25,frontier,x1,max,4,0.3
+Hybrid max,25,frontier,x1.5,max,8,0.1
+Hybrid max,25,frontier,x2,max,8,0.0
+Hybrid max,25,frontier,x3,max,4,0.0
+Hybrid max,25,frontier,x4,max,2,0.0
+Hybrid max,25,frontier,x6,max,1,0.0
+Hybrid max,25,burden,d_target,max,2,0.0
+Hybrid max,25,burden,0.05,max,4,0.0
+Hybrid max,25,burden,0.10,max,1,0.0
+Hybrid max,25,burden,0.15,max,4,0.0
+Hybrid max,25,burden,0.20,max,1,0.0
+Hybrid max,25,burden,0.30,max,1,0.1
+Hybrid max,25,burden,0.40,max,2,0.0
+Hybrid max,25,burden,0.50,max,1,0.0
+Hybrid max,25,burden,T2-5,max,1,0.0
+Hybrid max,25,burden,T2-4,max,1,0.0
+Hybrid max,25,burden,T2-3,max,1,0.0
+Hybrid max,25,burden,T2-2,max,1,0.0
+Hybrid max,25,burden,T2-1,max,1,0.0
+Hybrid max,25,burden,T2+1,max,1,0.0
+Hybrid max,25,burden,T2+2,max,1,0.0
+Hybrid max,25,burden,T2+3,max,1,0.0
+Hybrid max,25,burden,T2+4,max,1,0.0
+Hybrid max,25,burden,T2+5,max,1,0.0
+Hybrid max,26,burden,primary,max,1,0.0
+Hybrid max,26,frontier,x1,max,8,0.2
+Hybrid max,26,frontier,x1.5,max,2,0.2
+Hybrid max,26,frontier,x2,max,8,0.0
+Hybrid max,26,frontier,x3,max,2,0.0
+Hybrid max,26,frontier,x4,max,1,0.0
+Hybrid max,26,frontier,x6,max,1,0.0
+Hybrid max,26,burden,d_target,max,1,0.0
+Hybrid max,26,burden,0.05,max,1,0.1
+Hybrid max,26,burden,0.10,max,2,0.0
+Hybrid max,26,burden,0.15,max,2,0.0
+Hybrid max,26,burden,0.20,max,2,0.0
+Hybrid max,26,burden,0.30,max,1,0.0
+Hybrid max,26,burden,0.40,max,1,0.0
+Hybrid max,26,burden,0.50,max,1,0.0
+Hybrid max,26,burden,T2-5,max,1,0.0
+Hybrid max,26,burden,T2-4,max,1,0.0
+Hybrid max,26,burden,T2-3,max,1,0.0
+Hybrid max,26,burden,T2-2,max,1,0.0
+Hybrid max,26,burden,T2-1,max,1,0.0
+Hybrid max,26,burden,T2+1,max,1,0.0
+Hybrid max,26,burden,T2+2,max,1,0.0
+Hybrid max,26,burden,T2+3,max,1,0.0
+Hybrid max,26,burden,T2+4,max,1,0.0
+Hybrid max,26,burden,T2+5,max,1,0.0
+Hybrid max,27,burden,primary,max,1,0.0
+Hybrid max,27,frontier,x1,max,8,0.2
+Hybrid max,27,frontier,x1.5,max,2,0.2
+Hybrid max,27,frontier,x2,max,1,0.2
+Hybrid max,27,frontier,x3,max,2,0.0
+Hybrid max,27,frontier,x4,max,1,0.0
+Hybrid max,27,frontier,x6,max,1,0.0
+Hybrid max,27,burden,d_target,max,1,0.0
+Hybrid max,27,burden,0.05,max,4,0.0
+Hybrid max,27,burden,0.10,max,4,0.0
+Hybrid max,27,burden,0.15,max,2,0.0
+Hybrid max,27,burden,0.20,max,1,0.0
+Hybrid max,27,burden,0.30,max,1,0.0
+Hybrid max,27,burden,0.40,max,1,0.0
+Hybrid max,27,burden,0.50,max,2,0.0
+Hybrid max,27,burden,T2-5,max,1,0.0
+Hybrid max,27,burden,T2-4,max,2,0.0
+Hybrid max,27,burden,T2-3,max,1,0.0
+Hybrid max,27,burden,T2-2,max,1,0.0
+Hybrid max,27,burden,T2-1,max,1,0.0
+Hybrid max,27,burden,T2+1,max,1,0.0
+Hybrid max,27,burden,T2+2,max,1,0.0
+Hybrid max,27,burden,T2+3,max,1,0.0
+Hybrid max,27,burden,T2+4,max,2,0.0
+Hybrid max,27,burden,T2+5,max,2,0.0
+Hybrid max,28,burden,primary,max,1,0.0
+Hybrid max,28,frontier,x1,max,4,0.3
+Hybrid max,28,frontier,x1.5,max,8,0.1
+Hybrid max,28,frontier,x2,max,8,0.0
+Hybrid max,28,frontier,x3,max,4,0.0
+Hybrid max,28,frontier,x4,max,1,0.0
+Hybrid max,28,frontier,x6,max,1,0.0
+Hybrid max,28,burden,d_target,max,1,0.0
+Hybrid max,28,burden,0.05,max,2,0.0
+Hybrid max,28,burden,0.10,max,2,0.0
+Hybrid max,28,burden,0.15,max,2,0.0
+Hybrid max,28,burden,0.20,max,2,0.0
+Hybrid max,28,burden,0.30,max,2,0.0
+Hybrid max,28,burden,0.40,max,1,0.0
+Hybrid max,28,burden,0.50,max,1,0.0
+Hybrid max,28,burden,T2-5,max,1,0.0
+Hybrid max,28,burden,T2-4,max,1,0.0
+Hybrid max,28,burden,T2-3,max,1,0.0
+Hybrid max,28,burden,T2-2,max,1,0.0
+Hybrid max,28,burden,T2-1,max,1,0.0
+Hybrid max,28,burden,T2+1,max,1,0.0
+Hybrid max,28,burden,T2+2,max,1,0.0
+Hybrid max,28,burden,T2+3,max,1,0.0
+Hybrid max,28,burden,T2+4,max,2,0.0
+Hybrid max,28,burden,T2+5,max,1,0.0
+Hybrid max,29,burden,primary,max,1,0.0
+Hybrid max,29,frontier,x1,max,4,0.3
+Hybrid max,29,frontier,x1.5,max,4,0.2
+Hybrid max,29,frontier,x2,max,8,0.0
+Hybrid max,29,frontier,x3,max,4,0.0
+Hybrid max,29,frontier,x4,max,2,0.0
+Hybrid max,29,frontier,x6,max,1,0.0
+Hybrid max,29,burden,d_target,max,1,0.0
+Hybrid max,29,burden,0.05,max,1,0.0
+Hybrid max,29,burden,0.10,max,2,0.0
+Hybrid max,29,burden,0.15,max,1,0.0
+Hybrid max,29,burden,0.20,max,2,0.0
+Hybrid max,29,burden,0.30,max,1,0.0
+Hybrid max,29,burden,0.40,max,1,0.0
+Hybrid max,29,burden,0.50,max,1,0.0
+Hybrid max,29,burden,T2-5,max,1,0.0
+Hybrid max,29,burden,T2-4,max,1,0.0
+Hybrid max,29,burden,T2-3,max,1,0.0
+Hybrid max,29,burden,T2-2,max,1,0.0
+Hybrid max,29,burden,T2-1,max,1,0.0
+Hybrid max,29,burden,T2+1,max,2,0.0
+Hybrid max,29,burden,T2+2,max,1,0.0
+Hybrid max,29,burden,T2+3,max,1,0.0
+Hybrid max,29,burden,T2+4,max,1,0.0
+Hybrid max,29,burden,T2+5,max,1,0.0
+Hybrid max,30,burden,primary,max,1,0.0
+Hybrid max,30,frontier,x1,max,8,0.2
+Hybrid max,30,frontier,x1.5,max,4,0.2
+Hybrid max,30,frontier,x2,max,8,0.0
+Hybrid max,30,frontier,x3,max,4,0.0
+Hybrid max,30,frontier,x4,max,2,0.0
+Hybrid max,30,frontier,x6,max,1,0.0
+Hybrid max,30,burden,d_target,max,1,0.0
+Hybrid max,30,burden,0.05,max,2,0.0
+Hybrid max,30,burden,0.10,max,1,0.0
+Hybrid max,30,burden,0.15,max,1,0.1
+Hybrid max,30,burden,0.20,max,1,0.0
+Hybrid max,30,burden,0.30,max,1,0.0
+Hybrid max,30,burden,0.40,max,1,0.0
+Hybrid max,30,burden,0.50,max,1,0.0
+Hybrid max,30,burden,T2-5,max,1,0.0
+Hybrid max,30,burden,T2-4,max,1,0.0
+Hybrid max,30,burden,T2-3,max,1,0.0
+Hybrid max,30,burden,T2-2,max,1,0.0
+Hybrid max,30,burden,T2-1,max,1,0.0
+Hybrid max,30,burden,T2+1,max,2,0.0
+Hybrid max,30,burden,T2+2,max,1,0.0
+Hybrid max,30,burden,T2+3,max,1,0.0
+Hybrid max,30,burden,T2+4,max,2,0.0
+Hybrid max,30,burden,T2+5,max,1,0.0
+Hybrid max,31,burden,primary,max,1,0.0
+Hybrid max,31,frontier,x1,max,8,0.3
+Hybrid max,31,frontier,x1.5,max,8,0.2
+Hybrid max,31,frontier,x2,max,4,0.2
+Hybrid max,31,frontier,x3,max,1,0.2
+Hybrid max,31,frontier,x4,max,4,0.0
+Hybrid max,31,frontier,x6,max,2,0.0
+Hybrid max,31,burden,d_target,max,1,0.0
+Hybrid max,31,burden,0.05,max,2,0.0
+Hybrid max,31,burden,0.10,max,1,0.0
+Hybrid max,31,burden,0.15,max,4,0.0
+Hybrid max,31,burden,0.20,max,1,0.0
+Hybrid max,31,burden,0.30,max,1,0.0
+Hybrid max,31,burden,0.40,max,1,0.0
+Hybrid max,31,burden,0.50,max,2,0.0
+Hybrid max,31,burden,T2-5,max,1,0.0
+Hybrid max,31,burden,T2-4,max,1,0.0
+Hybrid max,31,burden,T2-3,max,1,0.0
+Hybrid max,31,burden,T2-2,max,1,0.0
+Hybrid max,31,burden,T2-1,max,1,0.0
+Hybrid max,31,burden,T2+1,max,2,0.0
+Hybrid max,31,burden,T2+2,max,2,0.0
+Hybrid max,31,burden,T2+3,max,1,0.0
+Hybrid max,31,burden,T2+4,max,2,0.0
+Hybrid max,31,burden,T2+5,max,2,0.0
+Hybrid max,32,burden,primary,max,2,0.0
+Hybrid max,32,frontier,x1,max,2,0.3
+Hybrid max,32,frontier,x1.5,max,4,0.1
+Hybrid max,32,frontier,x2,max,4,0.0
+Hybrid max,32,frontier,x3,max,2,0.0
+Hybrid max,32,frontier,x4,max,2,0.0
+Hybrid max,32,frontier,x6,max,2,0.0
+Hybrid max,32,burden,d_target,max,2,0.0
+Hybrid max,32,burden,0.05,max,4,0.0
+Hybrid max,32,burden,0.10,max,1,0.0
+Hybrid max,32,burden,0.15,max,1,0.0
+Hybrid max,32,burden,0.20,max,1,0.0
+Hybrid max,32,burden,0.30,max,2,0.0
+Hybrid max,32,burden,0.40,max,1,0.0
+Hybrid max,32,burden,0.50,max,2,0.0
+Hybrid max,32,burden,T2-5,max,1,0.0
+Hybrid max,32,burden,T2-4,max,1,0.0
+Hybrid max,32,burden,T2-3,max,1,0.0
+Hybrid max,32,burden,T2-2,max,1,0.0
+Hybrid max,32,burden,T2-1,max,2,0.0
+Hybrid max,32,burden,T2+1,max,2,0.0
+Hybrid max,32,burden,T2+2,max,2,0.0
+Hybrid max,32,burden,T2+3,max,2,0.0
+Hybrid max,32,burden,T2+4,max,2,0.0
+Hybrid max,32,burden,T2+5,max,2,0.0
+Hybrid max,33,burden,primary,max,2,0.0
+Hybrid max,33,frontier,x1,max,4,0.2
+Hybrid max,33,frontier,x1.5,max,8,0.0
+Hybrid max,33,frontier,x2,max,4,0.0
+Hybrid max,33,frontier,x3,max,2,0.0
+Hybrid max,33,frontier,x4,max,2,0.0
+Hybrid max,33,frontier,x6,max,2,0.0
+Hybrid max,33,burden,d_target,max,1,0.0
+Hybrid max,33,burden,0.05,max,4,0.0
+Hybrid max,33,burden,0.10,max,1,0.1
+Hybrid max,33,burden,0.15,max,1,0.0
+Hybrid max,33,burden,0.20,max,1,0.0
+Hybrid max,33,burden,0.30,max,2,0.0
+Hybrid max,33,burden,0.40,max,2,0.0
+Hybrid max,33,burden,0.50,max,1,0.0
+Hybrid max,33,burden,T2-5,max,2,0.0
+Hybrid max,33,burden,T2-4,max,2,0.0
+Hybrid max,33,burden,T2-3,max,2,0.0
+Hybrid max,33,burden,T2-2,max,2,0.0
+Hybrid max,33,burden,T2-1,max,1,0.0
+Hybrid max,33,burden,T2+1,max,2,0.0
+Hybrid max,33,burden,T2+2,max,1,0.1
+Hybrid max,33,burden,T2+3,max,1,0.0
+Hybrid max,33,burden,T2+4,max,1,0.0
+Hybrid max,33,burden,T2+5,max,1,0.0
+Hybrid max,34,burden,primary,max,1,0.0
+Hybrid max,34,frontier,x1,max,8,0.1
+Hybrid max,34,frontier,x1.5,max,8,0.0
+Hybrid max,34,frontier,x2,max,1,0.2
+Hybrid max,34,frontier,x3,max,2,0.0
+Hybrid max,34,frontier,x4,max,1,0.0
+Hybrid max,34,frontier,x6,max,1,0.0
+Hybrid max,34,burden,d_target,max,1,0.0
+Hybrid max,34,burden,0.05,max,4,0.0
+Hybrid max,34,burden,0.10,max,1,0.0
+Hybrid max,34,burden,0.15,max,2,0.0
+Hybrid max,34,burden,0.20,max,2,0.0
+Hybrid max,34,burden,0.30,max,2,0.0
+Hybrid max,34,burden,0.40,max,2,0.0
+Hybrid max,34,burden,0.50,max,1,0.0
+Hybrid max,34,burden,T2-5,max,1,0.0
+Hybrid max,34,burden,T2-4,max,2,0.0
+Hybrid max,34,burden,T2-3,max,1,0.0
+Hybrid max,34,burden,T2-2,max,1,0.0
+Hybrid max,34,burden,T2-1,max,2,0.0
+Hybrid max,34,burden,T2+1,max,1,0.0
+Hybrid max,34,burden,T2+2,max,1,0.0
+Hybrid max,34,burden,T2+3,max,1,0.0
+Hybrid max,34,burden,T2+4,max,2,0.0
+Hybrid max,34,burden,T2+5,max,1,0.0
+Hybrid max,35,burden,primary,max,1,0.0
+Hybrid max,35,frontier,x1,max,4,0.3
+Hybrid max,35,frontier,x1.5,max,8,0.0
+Hybrid max,35,frontier,x2,max,1,0.2
+Hybrid max,35,frontier,x3,max,4,0.0
+Hybrid max,35,frontier,x4,max,1,0.0
+Hybrid max,35,frontier,x6,max,1,0.0
+Hybrid max,35,burden,d_target,max,4,0.0
+Hybrid max,35,burden,0.05,max,4,0.0
+Hybrid max,35,burden,0.10,max,1,0.0
+Hybrid max,35,burden,0.15,max,1,0.0
+Hybrid max,35,burden,0.20,max,2,0.0
+Hybrid max,35,burden,0.30,max,2,0.0
+Hybrid max,35,burden,0.40,max,4,0.0
+Hybrid max,35,burden,0.50,max,1,0.0
+Hybrid max,35,burden,T2-5,max,1,0.0
+Hybrid max,35,burden,T2-4,max,1,0.0
+Hybrid max,35,burden,T2-3,max,1,0.1
+Hybrid max,35,burden,T2-2,max,2,0.0
+Hybrid max,35,burden,T2-1,max,4,0.0
+Hybrid max,35,burden,T2+1,max,2,0.0
+Hybrid max,35,burden,T2+2,max,1,0.0
+Hybrid max,35,burden,T2+3,max,1,0.0
+Hybrid max,35,burden,T2+4,max,1,0.0
+Hybrid max,35,burden,T2+5,max,1,0.0
+Hybrid max,36,burden,primary,max,1,0.0
+Hybrid max,36,frontier,x1,max,4,0.3
+Hybrid max,36,frontier,x1.5,max,2,0.2
+Hybrid max,36,frontier,x2,max,1,0.2
+Hybrid max,36,frontier,x3,max,2,0.0
+Hybrid max,36,frontier,x4,max,1,0.0
+Hybrid max,36,frontier,x6,max,1,0.0
+Hybrid max,36,burden,d_target,max,2,0.0
+Hybrid max,36,burden,0.05,max,1,0.1
+Hybrid max,36,burden,0.10,max,1,0.0
+Hybrid max,36,burden,0.15,max,1,0.0
+Hybrid max,36,burden,0.20,max,2,0.0
+Hybrid max,36,burden,0.30,max,2,0.0
+Hybrid max,36,burden,0.40,max,2,0.0
+Hybrid max,36,burden,0.50,max,1,0.0
+Hybrid max,36,burden,T2-5,max,1,0.0
+Hybrid max,36,burden,T2-4,max,2,0.0
+Hybrid max,36,burden,T2-3,max,2,0.0
+Hybrid max,36,burden,T2-2,max,2,0.0
+Hybrid max,36,burden,T2-1,max,1,0.0
+Hybrid max,36,burden,T2+1,max,1,0.0
+Hybrid max,36,burden,T2+2,max,1,0.0
+Hybrid max,36,burden,T2+3,max,1,0.0
+Hybrid max,36,burden,T2+4,max,1,0.0
+Hybrid max,36,burden,T2+5,max,2,0.0
+Hybrid max,37,burden,primary,max,1,0.0
+Hybrid max,37,frontier,x1,max,8,0.3
+Hybrid max,37,frontier,x1.5,max,4,0.3
+Hybrid max,37,frontier,x2,max,4,0.2
+Hybrid max,37,frontier,x3,max,4,0.1
+Hybrid max,37,frontier,x4,max,4,0.0
+Hybrid max,37,frontier,x6,max,1,0.0
+Hybrid max,37,burden,d_target,max,1,0.0
+Hybrid max,37,burden,0.05,max,4,0.0
+Hybrid max,37,burden,0.10,max,1,0.0
+Hybrid max,37,burden,0.15,max,1,0.1
+Hybrid max,37,burden,0.20,max,2,0.0
+Hybrid max,37,burden,0.30,max,1,0.0
+Hybrid max,37,burden,0.40,max,1,0.0
+Hybrid max,37,burden,0.50,max,1,0.0
+Hybrid max,37,burden,T2-5,max,1,0.0
+Hybrid max,37,burden,T2-4,max,1,0.0
+Hybrid max,37,burden,T2-3,max,1,0.0
+Hybrid max,37,burden,T2-2,max,1,0.0
+Hybrid max,37,burden,T2-1,max,1,0.0
+Hybrid max,37,burden,T2+1,max,1,0.0
+Hybrid max,37,burden,T2+2,max,1,0.0
+Hybrid max,37,burden,T2+3,max,1,0.0
+Hybrid max,37,burden,T2+4,max,1,0.0
+Hybrid max,37,burden,T2+5,max,1,0.0
+Hybrid max,38,burden,primary,max,1,0.1
+Hybrid max,38,frontier,x1,max,2,0.2
+Hybrid max,38,frontier,x1.5,max,2,0.1
+Hybrid max,38,frontier,x2,max,4,0.0
+Hybrid max,38,frontier,x3,max,4,0.0
+Hybrid max,38,frontier,x4,max,4,0.0
+Hybrid max,38,frontier,x6,max,4,0.0
+Hybrid max,38,burden,d_target,max,2,0.0
+Hybrid max,38,burden,0.05,max,2,0.0
+Hybrid max,38,burden,0.10,max,1,0.0
+Hybrid max,38,burden,0.15,max,2,0.0
+Hybrid max,38,burden,0.20,max,1,0.0
+Hybrid max,38,burden,0.30,max,1,0.0
+Hybrid max,38,burden,0.40,max,1,0.0
+Hybrid max,38,burden,0.50,max,1,0.0
+Hybrid max,38,burden,T2-5,max,1,0.0
+Hybrid max,38,burden,T2-4,max,1,0.0
+Hybrid max,38,burden,T2-3,max,1,0.0
+Hybrid max,38,burden,T2-2,max,1,0.0
+Hybrid max,38,burden,T2-1,max,1,0.0
+Hybrid max,38,burden,T2+1,max,2,0.0
+Hybrid max,38,burden,T2+2,max,1,0.0
+Hybrid max,38,burden,T2+3,max,1,0.0
+Hybrid max,38,burden,T2+4,max,1,0.0
+Hybrid max,38,burden,T2+5,max,1,0.0
+Hybrid max,39,burden,primary,max,2,0.0
+Hybrid max,39,frontier,x1,max,4,0.3
+Hybrid max,39,frontier,x1.5,max,2,0.3
+Hybrid max,39,frontier,x2,max,4,0.1
+Hybrid max,39,frontier,x3,max,4,0.0
+Hybrid max,39,frontier,x4,max,2,0.0
+Hybrid max,39,frontier,x6,max,2,0.0
+Hybrid max,39,burden,d_target,max,1,0.0
+Hybrid max,39,burden,0.05,max,8,0.0
+Hybrid max,39,burden,0.10,max,4,0.0
+Hybrid max,39,burden,0.15,max,2,0.0
+Hybrid max,39,burden,0.20,max,1,0.0
+Hybrid max,39,burden,0.30,max,2,0.0
+Hybrid max,39,burden,0.40,max,1,0.0
+Hybrid max,39,burden,0.50,max,1,0.0
+Hybrid max,39,burden,T2-5,max,1,0.0
+Hybrid max,39,burden,T2-4,max,1,0.0
+Hybrid max,39,burden,T2-3,max,1,0.0
+Hybrid max,39,burden,T2-2,max,1,0.0
+Hybrid max,39,burden,T2-1,max,2,0.0
+Hybrid max,39,burden,T2+1,max,1,0.0
+Hybrid max,39,burden,T2+2,max,1,0.1
+Hybrid max,39,burden,T2+3,max,1,0.1
+Hybrid max,39,burden,T2+4,max,1,0.0
+Hybrid max,39,burden,T2+5,max,1,0.0
+Hybrid max,40,burden,primary,max,1,0.0
+Hybrid max,40,frontier,x1,max,4,0.3
+Hybrid max,40,frontier,x1.5,max,4,0.2
+Hybrid max,40,frontier,x2,max,4,0.1
+Hybrid max,40,frontier,x3,max,4,0.0
+Hybrid max,40,frontier,x4,max,2,0.0
+Hybrid max,40,frontier,x6,max,2,0.0
+Hybrid max,40,burden,d_target,max,1,0.0
+Hybrid max,40,burden,0.05,max,2,0.1
+Hybrid max,40,burden,0.10,max,8,0.0
+Hybrid max,40,burden,0.15,max,2,0.0
+Hybrid max,40,burden,0.20,max,2,0.0
+Hybrid max,40,burden,0.30,max,1,0.0
+Hybrid max,40,burden,0.40,max,1,0.0
+Hybrid max,40,burden,0.50,max,1,0.0
+Hybrid max,40,burden,T2-5,max,1,0.0
+Hybrid max,40,burden,T2-4,max,1,0.0
+Hybrid max,40,burden,T2-3,max,1,0.0
+Hybrid max,40,burden,T2-2,max,1,0.0
+Hybrid max,40,burden,T2-1,max,1,0.0
+Hybrid max,40,burden,T2+1,max,1,0.0
+Hybrid max,40,burden,T2+2,max,1,0.0
+Hybrid max,40,burden,T2+3,max,1,0.0
+Hybrid max,40,burden,T2+4,max,1,0.0
+Hybrid max,40,burden,T2+5,max,1,0.0
+Hybrid max,41,burden,primary,max,2,0.0
+Hybrid max,41,frontier,x1,max,4,0.3
+Hybrid max,41,frontier,x1.5,max,4,0.2
+Hybrid max,41,frontier,x2,max,8,0.0
+Hybrid max,41,frontier,x3,max,4,0.0
+Hybrid max,41,frontier,x4,max,2,0.0
+Hybrid max,41,frontier,x6,max,2,0.0
+Hybrid max,41,burden,d_target,max,1,0.0
+Hybrid max,41,burden,0.05,max,4,0.1
+Hybrid max,41,burden,0.10,max,1,0.0
+Hybrid max,41,burden,0.15,max,1,0.0
+Hybrid max,41,burden,0.20,max,1,0.0
+Hybrid max,41,burden,0.30,max,4,0.0
+Hybrid max,41,burden,0.40,max,1,0.0
+Hybrid max,41,burden,0.50,max,1,0.0
+Hybrid max,41,burden,T2-5,max,1,0.0
+Hybrid max,41,burden,T2-4,max,2,0.0
+Hybrid max,41,burden,T2-3,max,1,0.0
+Hybrid max,41,burden,T2-2,max,1,0.0
+Hybrid max,41,burden,T2-1,max,2,0.0
+Hybrid max,41,burden,T2+1,max,2,0.0
+Hybrid max,41,burden,T2+2,max,2,0.0
+Hybrid max,41,burden,T2+3,max,2,0.0
+Hybrid max,41,burden,T2+4,max,1,0.0
+Hybrid max,41,burden,T2+5,max,2,0.0
+Hybrid max,42,burden,primary,max,2,0.0
+Hybrid max,42,frontier,x1,max,4,0.3
+Hybrid max,42,frontier,x1.5,max,4,0.2
+Hybrid max,42,frontier,x2,max,8,0.0
+Hybrid max,42,frontier,x3,max,4,0.0
+Hybrid max,42,frontier,x4,max,2,0.0
+Hybrid max,42,frontier,x6,max,2,0.0
+Hybrid max,42,burden,d_target,max,2,0.0
+Hybrid max,42,burden,0.05,max,4,0.0
+Hybrid max,42,burden,0.10,max,1,0.0
+Hybrid max,42,burden,0.15,max,1,0.0
+Hybrid max,42,burden,0.20,max,1,0.0
+Hybrid max,42,burden,0.30,max,1,0.0
+Hybrid max,42,burden,0.40,max,2,0.0
+Hybrid max,42,burden,0.50,max,1,0.0
+Hybrid max,42,burden,T2-5,max,1,0.0
+Hybrid max,42,burden,T2-4,max,1,0.0
+Hybrid max,42,burden,T2-3,max,1,0.0
+Hybrid max,42,burden,T2-2,max,2,0.0
+Hybrid max,42,burden,T2-1,max,2,0.0
+Hybrid max,42,burden,T2+1,max,2,0.0
+Hybrid max,42,burden,T2+2,max,2,0.0
+Hybrid max,42,burden,T2+3,max,2,0.0
+Hybrid max,42,burden,T2+4,max,2,0.0
+Hybrid max,42,burden,T2+5,max,2,0.0
+Hybrid max,43,burden,primary,max,1,0.0
+Hybrid max,43,frontier,x1,max,8,0.3
+Hybrid max,43,frontier,x1.5,max,4,0.3
+Hybrid max,43,frontier,x2,max,1,0.3
+Hybrid max,43,frontier,x3,max,4,0.1
+Hybrid max,43,frontier,x4,max,1,0.1
+Hybrid max,43,frontier,x6,max,1,0.0
+Hybrid max,43,burden,d_target,max,2,0.0
+Hybrid max,43,burden,0.05,max,8,0.0
+Hybrid max,43,burden,0.10,max,1,0.0
+Hybrid max,43,burden,0.15,max,1,0.0
+Hybrid max,43,burden,0.20,max,1,0.0
+Hybrid max,43,burden,0.30,max,1,0.0
+Hybrid max,43,burden,0.40,max,1,0.0
+Hybrid max,43,burden,0.50,max,1,0.0
+Hybrid max,43,burden,T2-5,max,4,0.0
+Hybrid max,43,burden,T2-4,max,2,0.0
+Hybrid max,43,burden,T2-3,max,2,0.0
+Hybrid max,43,burden,T2-2,max,1,0.0
+Hybrid max,43,burden,T2-1,max,1,0.0
+Hybrid max,43,burden,T2+1,max,1,0.0
+Hybrid max,43,burden,T2+2,max,1,0.0
+Hybrid max,43,burden,T2+3,max,1,0.0
+Hybrid max,43,burden,T2+4,max,1,0.0
+Hybrid max,43,burden,T2+5,max,1,0.0
+Hybrid max,44,burden,primary,max,1,0.0
+Hybrid max,44,frontier,x1,max,2,0.3
+Hybrid max,44,frontier,x1.5,max,2,0.2
+Hybrid max,44,frontier,x2,max,1,0.2
+Hybrid max,44,frontier,x3,max,2,0.0
+Hybrid max,44,frontier,x4,max,1,0.0
+Hybrid max,44,frontier,x6,max,1,0.0
+Hybrid max,44,burden,d_target,max,1,0.0
+Hybrid max,44,burden,0.05,max,8,0.0
+Hybrid max,44,burden,0.10,max,1,0.0
+Hybrid max,44,burden,0.15,max,1,0.0
+Hybrid max,44,burden,0.20,max,2,0.0
+Hybrid max,44,burden,0.30,max,1,0.0
+Hybrid max,44,burden,0.40,max,1,0.0
+Hybrid max,44,burden,0.50,max,1,0.0
+Hybrid max,44,burden,T2-5,max,1,0.0
+Hybrid max,44,burden,T2-4,max,1,0.0
+Hybrid max,44,burden,T2-3,max,1,0.0
+Hybrid max,44,burden,T2-2,max,1,0.0
+Hybrid max,44,burden,T2-1,max,1,0.0
+Hybrid max,44,burden,T2+1,max,1,0.0
+Hybrid max,44,burden,T2+2,max,1,0.0
+Hybrid max,44,burden,T2+3,max,1,0.0
+Hybrid max,44,burden,T2+4,max,1,0.0
+Hybrid max,44,burden,T2+5,max,1,0.0
+Hybrid max,45,burden,primary,max,1,0.0
+Hybrid max,45,frontier,x1,max,8,0.2
+Hybrid max,45,frontier,x1.5,max,4,0.2
+Hybrid max,45,frontier,x2,max,4,0.1
+Hybrid max,45,frontier,x3,max,4,0.0
+Hybrid max,45,frontier,x4,max,1,0.0
+Hybrid max,45,frontier,x6,max,1,0.0
+Hybrid max,45,burden,d_target,max,1,0.0
+Hybrid max,45,burden,0.05,max,1,0.0
+Hybrid max,45,burden,0.10,max,1,0.1
+Hybrid max,45,burden,0.15,max,1,0.0
+Hybrid max,45,burden,0.20,max,2,0.0
+Hybrid max,45,burden,0.30,max,1,0.0
+Hybrid max,45,burden,0.40,max,1,0.0
+Hybrid max,45,burden,0.50,max,1,0.0
+Hybrid max,45,burden,T2-5,max,1,0.0
+Hybrid max,45,burden,T2-4,max,1,0.0
+Hybrid max,45,burden,T2-3,max,1,0.0
+Hybrid max,45,burden,T2-2,max,1,0.0
+Hybrid max,45,burden,T2-1,max,1,0.0
+Hybrid max,45,burden,T2+1,max,1,0.0
+Hybrid max,45,burden,T2+2,max,1,0.0
+Hybrid max,45,burden,T2+3,max,1,0.0
+Hybrid max,45,burden,T2+4,max,1,0.0
+Hybrid max,45,burden,T2+5,max,1,0.0
+Hybrid max,46,burden,primary,max,1,0.0
+Hybrid max,46,frontier,x1,max,8,0.1
+Hybrid max,46,frontier,x1.5,max,4,0.1
+Hybrid max,46,frontier,x2,max,1,0.2
+Hybrid max,46,frontier,x3,max,1,0.0
+Hybrid max,46,frontier,x4,max,1,0.0
+Hybrid max,46,frontier,x6,max,1,0.0
+Hybrid max,46,burden,d_target,max,1,0.0
+Hybrid max,46,burden,0.05,max,8,0.0
+Hybrid max,46,burden,0.10,max,4,0.0
+Hybrid max,46,burden,0.15,max,1,0.0
+Hybrid max,46,burden,0.20,max,1,0.0
+Hybrid max,46,burden,0.30,max,2,0.0
+Hybrid max,46,burden,0.40,max,1,0.0
+Hybrid max,46,burden,0.50,max,1,0.0
+Hybrid max,46,burden,T2-5,max,4,0.0
+Hybrid max,46,burden,T2-4,max,1,0.0
+Hybrid max,46,burden,T2-3,max,1,0.0
+Hybrid max,46,burden,T2-2,max,1,0.0
+Hybrid max,46,burden,T2-1,max,2,0.0
+Hybrid max,46,burden,T2+1,max,1,0.0
+Hybrid max,46,burden,T2+2,max,1,0.0
+Hybrid max,46,burden,T2+3,max,1,0.0
+Hybrid max,46,burden,T2+4,max,1,0.0
+Hybrid max,46,burden,T2+5,max,1,0.0
+Hybrid max,47,burden,primary,max,1,0.0
+Hybrid max,47,frontier,x1,max,8,0.2
+Hybrid max,47,frontier,x1.5,max,8,0.1
+Hybrid max,47,frontier,x2,max,4,0.1
+Hybrid max,47,frontier,x3,max,4,0.0
+Hybrid max,47,frontier,x4,max,1,0.0
+Hybrid max,47,frontier,x6,max,1,0.0
+Hybrid max,47,burden,d_target,max,4,0.0
+Hybrid max,47,burden,0.05,max,8,0.0
+Hybrid max,47,burden,0.10,max,4,0.0
+Hybrid max,47,burden,0.15,max,4,0.0
+Hybrid max,47,burden,0.20,max,1,0.0
+Hybrid max,47,burden,0.30,max,2,0.0
+Hybrid max,47,burden,0.40,max,4,0.0
+Hybrid max,47,burden,0.50,max,1,0.0
+Hybrid max,47,burden,T2-5,max,4,0.0
+Hybrid max,47,burden,T2-4,max,4,0.0
+Hybrid max,47,burden,T2-3,max,4,0.0
+Hybrid max,47,burden,T2-2,max,4,0.0
+Hybrid max,47,burden,T2-1,max,4,0.0
+Hybrid max,47,burden,T2+1,max,1,0.0
+Hybrid max,47,burden,T2+2,max,1,0.0
+Hybrid max,47,burden,T2+3,max,1,0.0
+Hybrid max,47,burden,T2+4,max,2,0.0
+Hybrid max,47,burden,T2+5,max,2,0.0
+Hybrid max,48,burden,primary,max,1,0.0
+Hybrid max,48,frontier,x1,max,8,0.2
+Hybrid max,48,frontier,x1.5,max,8,0.1
+Hybrid max,48,frontier,x2,max,2,0.2
+Hybrid max,48,frontier,x3,max,4,0.0
+Hybrid max,48,frontier,x4,max,2,0.0
+Hybrid max,48,frontier,x6,max,1,0.0
+Hybrid max,48,burden,d_target,max,1,0.1
+Hybrid max,48,burden,0.05,max,8,0.0
+Hybrid max,48,burden,0.10,max,8,0.1
+Hybrid max,48,burden,0.15,max,1,0.0
+Hybrid max,48,burden,0.20,max,1,0.0
+Hybrid max,48,burden,0.30,max,2,0.0
+Hybrid max,48,burden,0.40,max,1,0.0
+Hybrid max,48,burden,0.50,max,1,0.0
+Hybrid max,48,burden,T2-5,max,1,0.1
+Hybrid max,48,burden,T2-4,max,1,0.1
+Hybrid max,48,burden,T2-3,max,1,0.1
+Hybrid max,48,burden,T2-2,max,1,0.0
+Hybrid max,48,burden,T2-1,max,2,0.0
+Hybrid max,48,burden,T2+1,max,1,0.0
+Hybrid max,48,burden,T2+2,max,1,0.0
+Hybrid max,48,burden,T2+3,max,1,0.0
+Hybrid max,48,burden,T2+4,max,1,0.0
+Hybrid max,48,burden,T2+5,max,1,0.0
+Hybrid max,49,burden,primary,max,1,0.0
+Hybrid max,49,frontier,x1,max,8,0.2
+Hybrid max,49,frontier,x1.5,max,8,0.1
+Hybrid max,49,frontier,x2,max,1,0.3
+Hybrid max,49,frontier,x3,max,4,0.0
+Hybrid max,49,frontier,x4,max,2,0.0
+Hybrid max,49,frontier,x6,max,2,0.0
+Hybrid max,49,burden,d_target,max,2,0.0
+Hybrid max,49,burden,0.05,max,2,0.0
+Hybrid max,49,burden,0.10,max,2,0.0
+Hybrid max,49,burden,0.15,max,1,0.0
+Hybrid max,49,burden,0.20,max,1,0.0
+Hybrid max,49,burden,0.30,max,2,0.0
+Hybrid max,49,burden,0.40,max,1,0.0
+Hybrid max,49,burden,0.50,max,1,0.0
+Hybrid max,49,burden,T2-5,max,1,0.0
+Hybrid max,49,burden,T2-4,max,1,0.0
+Hybrid max,49,burden,T2-3,max,1,0.0
+Hybrid max,49,burden,T2-2,max,1,0.0
+Hybrid max,49,burden,T2-1,max,2,0.0
+Hybrid max,49,burden,T2+1,max,1,0.0
+Hybrid max,49,burden,T2+2,max,1,0.0
+Hybrid max,49,burden,T2+3,max,1,0.0
+Hybrid max,49,burden,T2+4,max,1,0.0
+Hybrid max,49,burden,T2+5,max,1,0.0
+Hybrid max,50,burden,primary,max,2,0.0
+Hybrid max,50,frontier,x1,max,8,0.2
+Hybrid max,50,frontier,x1.5,max,4,0.2
+Hybrid max,50,frontier,x2,max,2,0.1
+Hybrid max,50,frontier,x3,max,2,0.0
+Hybrid max,50,frontier,x4,max,2,0.0
+Hybrid max,50,frontier,x6,max,2,0.0
+Hybrid max,50,burden,d_target,max,2,0.0
+Hybrid max,50,burden,0.05,max,2,0.0
+Hybrid max,50,burden,0.10,max,1,0.0
+Hybrid max,50,burden,0.15,max,1,0.0
+Hybrid max,50,burden,0.20,max,4,0.0
+Hybrid max,50,burden,0.30,max,1,0.0
+Hybrid max,50,burden,0.40,max,2,0.0
+Hybrid max,50,burden,0.50,max,1,0.0
+Hybrid max,50,burden,T2-5,max,2,0.0
+Hybrid max,50,burden,T2-4,max,2,0.0
+Hybrid max,50,burden,T2-3,max,2,0.0
+Hybrid max,50,burden,T2-2,max,2,0.0
+Hybrid max,50,burden,T2-1,max,2,0.0
+Hybrid max,50,burden,T2+1,max,1,0.0
+Hybrid max,50,burden,T2+2,max,1,0.0
+Hybrid max,50,burden,T2+3,max,1,0.0
+Hybrid max,50,burden,T2+4,max,1,0.0
+Hybrid max,50,burden,T2+5,max,1,0.0
+Hybrid max,51,burden,primary,max,1,0.0
+Hybrid max,51,frontier,x1,max,4,0.3
+Hybrid max,51,frontier,x1.5,max,8,0.1
+Hybrid max,51,frontier,x2,max,8,0.0
+Hybrid max,51,frontier,x3,max,4,0.0
+Hybrid max,51,frontier,x4,max,1,0.0
+Hybrid max,51,frontier,x6,max,1,0.0
+Hybrid max,51,burden,d_target,max,1,0.1
+Hybrid max,51,burden,0.05,max,2,0.0
+Hybrid max,51,burden,0.10,max,2,0.0
+Hybrid max,51,burden,0.15,max,1,0.0
+Hybrid max,51,burden,0.20,max,4,0.0
+Hybrid max,51,burden,0.30,max,1,0.0
+Hybrid max,51,burden,0.40,max,1,0.1
+Hybrid max,51,burden,0.50,max,1,0.0
+Hybrid max,51,burden,T2-5,max,2,0.0
+Hybrid max,51,burden,T2-4,max,1,0.1
+Hybrid max,51,burden,T2-3,max,1,0.1
+Hybrid max,51,burden,T2-2,max,1,0.1
+Hybrid max,51,burden,T2-1,max,2,0.0
+Hybrid max,51,burden,T2+1,max,1,0.0
+Hybrid max,51,burden,T2+2,max,1,0.0
+Hybrid max,51,burden,T2+3,max,1,0.0
+Hybrid max,51,burden,T2+4,max,1,0.0
+Hybrid max,51,burden,T2+5,max,1,0.0
+Hybrid max,52,burden,primary,max,2,0.0
+Hybrid max,52,frontier,x1,max,1,0.3
+Hybrid max,52,frontier,x1.5,max,4,0.0
+Hybrid max,52,frontier,x2,max,2,0.0
+Hybrid max,52,frontier,x3,max,2,0.0
+Hybrid max,52,frontier,x4,max,2,0.0
+Hybrid max,52,frontier,x6,max,2,0.0
+Hybrid max,52,burden,d_target,max,1,0.0
+Hybrid max,52,burden,0.05,max,2,0.0
+Hybrid max,52,burden,0.10,max,2,0.0
+Hybrid max,52,burden,0.15,max,4,0.0
+Hybrid max,52,burden,0.20,max,2,0.0
+Hybrid max,52,burden,0.30,max,1,0.0
+Hybrid max,52,burden,0.40,max,1,0.0
+Hybrid max,52,burden,0.50,max,1,0.0
+Hybrid max,52,burden,T2-5,max,2,0.0
+Hybrid max,52,burden,T2-4,max,1,0.0
+Hybrid max,52,burden,T2-3,max,1,0.0
+Hybrid max,52,burden,T2-2,max,1,0.0
+Hybrid max,52,burden,T2-1,max,2,0.0
+Hybrid max,52,burden,T2+1,max,2,0.0
+Hybrid max,52,burden,T2+2,max,1,0.0
+Hybrid max,52,burden,T2+3,max,1,0.0
+Hybrid max,52,burden,T2+4,max,1,0.0
+Hybrid max,52,burden,T2+5,max,1,0.0
+Hybrid max,53,burden,primary,max,1,0.0
+Hybrid max,53,frontier,x1,max,8,0.2
+Hybrid max,53,frontier,x1.5,max,4,0.2
+Hybrid max,53,frontier,x2,max,2,0.2
+Hybrid max,53,frontier,x3,max,1,0.1
+Hybrid max,53,frontier,x4,max,1,0.0
+Hybrid max,53,frontier,x6,max,1,0.0
+Hybrid max,53,burden,d_target,max,1,0.0
+Hybrid max,53,burden,0.05,max,2,0.0
+Hybrid max,53,burden,0.10,max,4,0.0
+Hybrid max,53,burden,0.15,max,4,0.0
+Hybrid max,53,burden,0.20,max,2,0.0
+Hybrid max,53,burden,0.30,max,2,0.0
+Hybrid max,53,burden,0.40,max,1,0.0
+Hybrid max,53,burden,0.50,max,1,0.0
+Hybrid max,53,burden,T2-5,max,2,0.0
+Hybrid max,53,burden,T2-4,max,1,0.0
+Hybrid max,53,burden,T2-3,max,1,0.0
+Hybrid max,53,burden,T2-2,max,1,0.0
+Hybrid max,53,burden,T2-1,max,1,0.0
+Hybrid max,53,burden,T2+1,max,2,0.0
+Hybrid max,53,burden,T2+2,max,2,0.0
+Hybrid max,53,burden,T2+3,max,1,0.0
+Hybrid max,53,burden,T2+4,max,1,0.0
+Hybrid max,53,burden,T2+5,max,1,0.0
+Hybrid max,54,burden,primary,max,1,0.0
+Hybrid max,54,frontier,x1,max,8,0.2
+Hybrid max,54,frontier,x1.5,max,4,0.2
+Hybrid max,54,frontier,x2,max,8,0.0
+Hybrid max,54,frontier,x3,max,4,0.0
+Hybrid max,54,frontier,x4,max,1,0.0
+Hybrid max,54,frontier,x6,max,1,0.0
+Hybrid max,54,burden,d_target,max,1,0.0
+Hybrid max,54,burden,0.05,max,4,0.0
+Hybrid max,54,burden,0.10,max,4,0.0
+Hybrid max,54,burden,0.15,max,2,0.0
+Hybrid max,54,burden,0.20,max,2,0.0
+Hybrid max,54,burden,0.30,max,2,0.0
+Hybrid max,54,burden,0.40,max,1,0.0
+Hybrid max,54,burden,0.50,max,1,0.0
+Hybrid max,54,burden,T2-5,max,2,0.0
+Hybrid max,54,burden,T2-4,max,1,0.0
+Hybrid max,54,burden,T2-3,max,1,0.0
+Hybrid max,54,burden,T2-2,max,1,0.0
+Hybrid max,54,burden,T2-1,max,1,0.0
+Hybrid max,54,burden,T2+1,max,1,0.0
+Hybrid max,54,burden,T2+2,max,1,0.0
+Hybrid max,54,burden,T2+3,max,2,0.0
+Hybrid max,54,burden,T2+4,max,2,0.0
+Hybrid max,54,burden,T2+5,max,2,0.0
+Hybrid max,55,burden,primary,max,1,0.0
+Hybrid max,55,frontier,x1,max,8,0.3
+Hybrid max,55,frontier,x1.5,max,4,0.2
+Hybrid max,55,frontier,x2,max,4,0.1
+Hybrid max,55,frontier,x3,max,4,0.0
+Hybrid max,55,frontier,x4,max,1,0.0
+Hybrid max,55,frontier,x6,max,1,0.0
+Hybrid max,55,burden,d_target,max,1,0.0
+Hybrid max,55,burden,0.05,max,4,0.0
+Hybrid max,55,burden,0.10,max,4,0.0
+Hybrid max,55,burden,0.15,max,2,0.0
+Hybrid max,55,burden,0.20,max,1,0.1
+Hybrid max,55,burden,0.30,max,2,0.0
+Hybrid max,55,burden,0.40,max,1,0.0
+Hybrid max,55,burden,0.50,max,1,0.0
+Hybrid max,55,burden,T2-5,max,1,0.0
+Hybrid max,55,burden,T2-4,max,1,0.0
+Hybrid max,55,burden,T2-3,max,1,0.0
+Hybrid max,55,burden,T2-2,max,1,0.0
+Hybrid max,55,burden,T2-1,max,1,0.0
+Hybrid max,55,burden,T2+1,max,1,0.0
+Hybrid max,55,burden,T2+2,max,1,0.0
+Hybrid max,55,burden,T2+3,max,1,0.0
+Hybrid max,55,burden,T2+4,max,1,0.0
+Hybrid max,55,burden,T2+5,max,1,0.0
+Hybrid max,56,burden,primary,max,1,0.0
+Hybrid max,56,frontier,x1,max,8,0.1
+Hybrid max,56,frontier,x1.5,max,4,0.1
+Hybrid max,56,frontier,x2,max,4,0.0
+Hybrid max,56,frontier,x3,max,1,0.0
+Hybrid max,56,frontier,x4,max,1,0.0
+Hybrid max,56,frontier,x6,max,1,0.0
+Hybrid max,56,burden,d_target,max,1,0.0
+Hybrid max,56,burden,0.05,max,8,0.0
+Hybrid max,56,burden,0.10,max,1,0.0
+Hybrid max,56,burden,0.15,max,1,0.0
+Hybrid max,56,burden,0.20,max,1,0.1
+Hybrid max,56,burden,0.30,max,2,0.0
+Hybrid max,56,burden,0.40,max,1,0.0
+Hybrid max,56,burden,0.50,max,1,0.0
+Hybrid max,56,burden,T2-5,max,1,0.0
+Hybrid max,56,burden,T2-4,max,1,0.0
+Hybrid max,56,burden,T2-3,max,1,0.0
+Hybrid max,56,burden,T2-2,max,1,0.0
+Hybrid max,56,burden,T2-1,max,1,0.0
+Hybrid max,56,burden,T2+1,max,1,0.0
+Hybrid max,56,burden,T2+2,max,1,0.0
+Hybrid max,56,burden,T2+3,max,1,0.0
+Hybrid max,56,burden,T2+4,max,2,0.0
+Hybrid max,56,burden,T2+5,max,1,0.0
+Hybrid max,57,burden,primary,max,1,0.0
+Hybrid max,57,frontier,x1,max,8,0.1
+Hybrid max,57,frontier,x1.5,max,4,0.1
+Hybrid max,57,frontier,x2,max,4,0.0
+Hybrid max,57,frontier,x3,max,1,0.0
+Hybrid max,57,frontier,x4,max,1,0.0
+Hybrid max,57,frontier,x6,max,1,0.0
+Hybrid max,57,burden,d_target,max,1,0.0
+Hybrid max,57,burden,0.05,max,8,0.0
+Hybrid max,57,burden,0.10,max,8,0.0
+Hybrid max,57,burden,0.15,max,1,0.0
+Hybrid max,57,burden,0.20,max,1,0.0
+Hybrid max,57,burden,0.30,max,1,0.0
+Hybrid max,57,burden,0.40,max,1,0.0
+Hybrid max,57,burden,0.50,max,1,0.0
+Hybrid max,57,burden,T2-5,max,1,0.0
+Hybrid max,57,burden,T2-4,max,1,0.0
+Hybrid max,57,burden,T2-3,max,1,0.0
+Hybrid max,57,burden,T2-2,max,1,0.0
+Hybrid max,57,burden,T2-1,max,1,0.0
+Hybrid max,57,burden,T2+1,max,1,0.0
+Hybrid max,57,burden,T2+2,max,2,0.0
+Hybrid max,57,burden,T2+3,max,1,0.0
+Hybrid max,57,burden,T2+4,max,1,0.0
+Hybrid max,57,burden,T2+5,max,1,0.0
+Hybrid max,58,burden,primary,max,1,0.0
+Hybrid max,58,frontier,x1,max,8,0.2
+Hybrid max,58,frontier,x1.5,max,1,0.3
+Hybrid max,58,frontier,x2,max,1,0.2
+Hybrid max,58,frontier,x3,max,2,0.0
+Hybrid max,58,frontier,x4,max,1,0.0
+Hybrid max,58,frontier,x6,max,1,0.0
+Hybrid max,58,burden,d_target,max,1,0.0
+Hybrid max,58,burden,0.05,max,1,0.1
+Hybrid max,58,burden,0.10,max,2,0.0
+Hybrid max,58,burden,0.15,max,1,0.0
+Hybrid max,58,burden,0.20,max,1,0.0
+Hybrid max,58,burden,0.30,max,1,0.0
+Hybrid max,58,burden,0.40,max,1,0.0
+Hybrid max,58,burden,0.50,max,1,0.0
+Hybrid max,58,burden,T2-5,max,1,0.0
+Hybrid max,58,burden,T2-4,max,1,0.0
+Hybrid max,58,burden,T2-3,max,1,0.0
+Hybrid max,58,burden,T2-2,max,1,0.0
+Hybrid max,58,burden,T2-1,max,1,0.0
+Hybrid max,58,burden,T2+1,max,1,0.0
+Hybrid max,58,burden,T2+2,max,1,0.0
+Hybrid max,58,burden,T2+3,max,1,0.0
+Hybrid max,58,burden,T2+4,max,1,0.0
+Hybrid max,58,burden,T2+5,max,1,0.0
+Hybrid max,59,burden,primary,max,1,0.0
+Hybrid max,59,frontier,x1,max,8,0.1
+Hybrid max,59,frontier,x1.5,max,8,0.0
+Hybrid max,59,frontier,x2,max,8,0.0
+Hybrid max,59,frontier,x3,max,1,0.0
+Hybrid max,59,frontier,x4,max,1,0.0
+Hybrid max,59,frontier,x6,max,1,0.0
+Hybrid max,59,burden,d_target,max,1,0.0
+Hybrid max,59,burden,0.05,max,8,0.0
+Hybrid max,59,burden,0.10,max,1,0.0
+Hybrid max,59,burden,0.15,max,1,0.0
+Hybrid max,59,burden,0.20,max,2,0.0
+Hybrid max,59,burden,0.30,max,1,0.0
+Hybrid max,59,burden,0.40,max,1,0.0
+Hybrid max,59,burden,0.50,max,1,0.0
+Hybrid max,59,burden,T2-5,max,1,0.0
+Hybrid max,59,burden,T2-4,max,1,0.0
+Hybrid max,59,burden,T2-3,max,1,0.0
+Hybrid max,59,burden,T2-2,max,1,0.0
+Hybrid max,59,burden,T2-1,max,1,0.0
+Hybrid max,59,burden,T2+1,max,1,0.0
+Hybrid max,59,burden,T2+2,max,1,0.0
+Hybrid max,59,burden,T2+3,max,1,0.0
+Hybrid max,59,burden,T2+4,max,1,0.0
+Hybrid max,59,burden,T2+5,max,1,0.0
+Hybrid max,60,burden,primary,max,1,0.0
+Hybrid max,60,frontier,x1,max,4,0.2
+Hybrid max,60,frontier,x1.5,max,8,0.0
+Hybrid max,60,frontier,x2,max,4,0.0
+Hybrid max,60,frontier,x3,max,1,0.0
+Hybrid max,60,frontier,x4,max,1,0.0
+Hybrid max,60,frontier,x6,max,1,0.0
+Hybrid max,60,burden,d_target,max,1,0.0
+Hybrid max,60,burden,0.05,max,4,0.0
+Hybrid max,60,burden,0.10,max,1,0.1
+Hybrid max,60,burden,0.15,max,1,0.0
+Hybrid max,60,burden,0.20,max,2,0.0
+Hybrid max,60,burden,0.30,max,1,0.0
+Hybrid max,60,burden,0.40,max,2,0.0
+Hybrid max,60,burden,0.50,max,1,0.0
+Hybrid max,60,burden,T2-5,max,2,0.0
+Hybrid max,60,burden,T2-4,max,2,0.0
+Hybrid max,60,burden,T2-3,max,2,0.0
+Hybrid max,60,burden,T2-2,max,2,0.0
+Hybrid max,60,burden,T2-1,max,2,0.0
+Hybrid max,60,burden,T2+1,max,2,0.0
+Hybrid max,60,burden,T2+2,max,1,0.0
+Hybrid max,60,burden,T2+3,max,1,0.0
+Hybrid max,60,burden,T2+4,max,2,0.0
+Hybrid max,60,burden,T2+5,max,1,0.0
+Hybrid max,61,burden,primary,max,2,0.0
+Hybrid max,61,frontier,x1,max,4,0.3
+Hybrid max,61,frontier,x1.5,max,8,0.1
+Hybrid max,61,frontier,x2,max,4,0.1
+Hybrid max,61,frontier,x3,max,4,0.0
+Hybrid max,61,frontier,x4,max,2,0.0
+Hybrid max,61,frontier,x6,max,2,0.0
+Hybrid max,61,burden,d_target,max,2,0.0
+Hybrid max,61,burden,0.05,max,4,0.0
+Hybrid max,61,burden,0.10,max,1,0.0
+Hybrid max,61,burden,0.15,max,2,0.0
+Hybrid max,61,burden,0.20,max,2,0.0
+Hybrid max,61,burden,0.30,max,2,0.0
+Hybrid max,61,burden,0.40,max,2,0.0
+Hybrid max,61,burden,0.50,max,1,0.0
+Hybrid max,61,burden,T2-5,max,1,0.0
+Hybrid max,61,burden,T2-4,max,1,0.0
+Hybrid max,61,burden,T2-3,max,2,0.0
+Hybrid max,61,burden,T2-2,max,2,0.0
+Hybrid max,61,burden,T2-1,max,2,0.0
+Hybrid max,61,burden,T2+1,max,2,0.0
+Hybrid max,61,burden,T2+2,max,2,0.0
+Hybrid max,61,burden,T2+3,max,2,0.0
+Hybrid max,61,burden,T2+4,max,1,0.0
+Hybrid max,61,burden,T2+5,max,1,0.0
+Hybrid max,62,burden,primary,max,1,0.0
+Hybrid max,62,frontier,x1,max,4,0.3
+Hybrid max,62,frontier,x1.5,max,8,0.1
+Hybrid max,62,frontier,x2,max,4,0.1
+Hybrid max,62,frontier,x3,max,2,0.0
+Hybrid max,62,frontier,x4,max,2,0.0
+Hybrid max,62,frontier,x6,max,2,0.0
+Hybrid max,62,burden,d_target,max,2,0.0
+Hybrid max,62,burden,0.05,max,1,0.0
+Hybrid max,62,burden,0.10,max,1,0.0
+Hybrid max,62,burden,0.15,max,4,0.0
+Hybrid max,62,burden,0.20,max,2,0.0
+Hybrid max,62,burden,0.30,max,1,0.1
+Hybrid max,62,burden,0.40,max,2,0.0
+Hybrid max,62,burden,0.50,max,1,0.0
+Hybrid max,62,burden,T2-5,max,1,0.0
+Hybrid max,62,burden,T2-4,max,1,0.0
+Hybrid max,62,burden,T2-3,max,2,0.0
+Hybrid max,62,burden,T2-2,max,2,0.0
+Hybrid max,62,burden,T2-1,max,1,0.0
+Hybrid max,62,burden,T2+1,max,1,0.0
+Hybrid max,62,burden,T2+2,max,1,0.0
+Hybrid max,62,burden,T2+3,max,1,0.0
+Hybrid max,62,burden,T2+4,max,1,0.0
+Hybrid max,62,burden,T2+5,max,1,0.0

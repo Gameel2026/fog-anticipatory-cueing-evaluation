@@ -1,0 +1,9 @@
+{
+  "primary_reference": {
+    "coverage_%": "R-STRAT",
+    "timely_lead1_%": "R-STRAT"
+  },
+  "tolerance": 0.07179449471770337,
+  "gtime_reps": 400,
+  "gtime_surrogates": 200
+}

@@ -1,0 +1,5 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,seed
+Multimodal FoG,A1 vs chance,A vs R-ALIGN,11.881188118811881,9.131353135313534,11.881188118811881,2.7498349834983493,0.06293706293706294,,,42
+Multimodal FoG,A2 vs detection controller,"A anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",2.64026402640264,,,,0.53125,-5.154639175257731,9.574468085106382,42
+Multimodal FoG,H2 HGB vs detection controller,"HGB anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",7.92079207920792,,,,0.03125,1.0752688172043012,14.465408805031448,42
+Multimodal FoG,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), two-sided",5.2805280528052805,,,,0.125,-0.9345794392523366,10.576923076923077,42

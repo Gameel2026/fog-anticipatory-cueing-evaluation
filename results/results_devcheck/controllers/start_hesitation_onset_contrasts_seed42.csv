@@ -1,0 +1,76 @@
+shift,type,contrast,patients,est,lo,hi,p
+-1.0,start hesitation,HGB anticipation controller - D* detection model,29,5.322207755076882,-6.210143948073254,14.553966895423805,0.30894
+-1.0,start hesitation,HGB detection model - D* detection model,29,-1.4816808930561631,-13.333333333333334,7.692307692307692,0.83561
+-1.0,start hesitation,HGB anticipation controller - HGB detection model,29,6.803888648133045,1.3268489203410612,13.619057377926993,0.02014
+-1.0,start hesitation,A anticipation controller - D* detection model,29,12.922132977851485,2.8815996839954723,22.017352388804234,0.01688
+-1.0,start hesitation,HGB anticipation controller - A anticipation controller,29,-7.599925222774605,-20.777904000962476,1.4844263524808823,0.12497
+-1.0,turn,HGB anticipation controller - D* detection model,41,8.285702612158476,3.4902096418605764,12.711293898715747,0.001
+-1.0,turn,HGB detection model - D* detection model,41,0.3847078874625063,-2.3752067193868727,3.159559102366307,0.78188
+-1.0,turn,HGB anticipation controller - HGB detection model,41,7.90099472469597,2.9870015965862393,12.427253611127407,0.00191
+-1.0,turn,A anticipation controller - D* detection model,41,5.722901403803113,2.1598728433050782,9.227223129732566,0.0032
+-1.0,turn,HGB anticipation controller - A anticipation controller,41,2.5628012083553626,-1.4837618189680188,6.292956843108624,0.20413
+-1.0,walking,HGB anticipation controller - D* detection model,21,3.386902901304494,-3.846153846153846,12.608297749998458,0.328125
+-1.0,walking,HGB detection model - D* detection model,21,7.448301951741801,1.7243295527467681,18.18181818181818,0.015625
+-1.0,walking,HGB anticipation controller - HGB detection model,21,-4.061399050437306,-15.113908308872482,3.2232633351651505,0.265625
+-1.0,walking,A anticipation controller - D* detection model,21,1.1201998812532663,-8.401733477941946,14.285714285714285,0.890625
+-1.0,walking,HGB anticipation controller - A anticipation controller,21,2.2667030200512275,-6.082408117909842,9.090909090909092,0.625
+-0.5,start hesitation,HGB anticipation controller - D* detection model,29,9.298073097860655,-0.9906712632021557,22.29618481996566,0.07534
+-0.5,start hesitation,HGB detection model - D* detection model,29,-5.21994043086617,-18.301841820313317,3.9849936990223918,0.25187
+-0.5,start hesitation,HGB anticipation controller - HGB detection model,29,14.518013528726826,4.220457164129142,28.625276195435077,0.0037
+-0.5,start hesitation,A anticipation controller - D* detection model,29,10.758215799223702,-1.912095976420114,29.405882022135017,0.09845
+-0.5,start hesitation,HGB anticipation controller - A anticipation controller,29,-1.4601427013630464,-14.138207616923088,6.870591562878221,0.74361
+-0.5,turn,HGB anticipation controller - D* detection model,41,6.058164383934428,1.5535470346463827,10.139204072019414,0.01006
+-0.5,turn,HGB detection model - D* detection model,41,1.0026078639445284,-1.546767697738765,3.5226778645567327,0.44916
+-0.5,turn,HGB anticipation controller - HGB detection model,41,5.055556519989901,0.08407338503503602,9.637778907222549,0.04636
+-0.5,turn,A anticipation controller - D* detection model,41,3.8758878810496857,0.6891874836067011,6.784000632931289,0.02036
+-0.5,turn,HGB anticipation controller - A anticipation controller,41,2.1822765028847444,-2.0293078211751525,6.257627460530575,0.29845
+-0.5,walking,HGB anticipation controller - D* detection model,21,-5.250837388202386,-15.407630360068676,3.075968482083413,0.21484375
+-0.5,walking,HGB detection model - D* detection model,21,2.373842237925666,-4.528266786586005,10.206717226189227,0.46875
+-0.5,walking,HGB anticipation controller - HGB detection model,21,-7.624679626128051,-19.617055156354024,1.2303873928333653,0.078125
+-0.5,walking,A anticipation controller - D* detection model,21,-3.0227581322303094,-15.17684182031332,8.930877572915573,0.6171875
+-0.5,walking,HGB anticipation controller - A anticipation controller,21,-2.228079255972076,-12.651698359783703,8.381502025833372,0.6484375
+0.0,start hesitation,HGB anticipation controller - D* detection model,29,18.423751025713404,3.1040436350683676,35.72620185827873,0.02259
+0.0,start hesitation,HGB detection model - D* detection model,29,0.13663678477969887,-12.617652393094579,7.692307692307692,0.96685
+0.0,start hesitation,HGB anticipation controller - HGB detection model,29,18.287114240933708,2.327759932387448,40.845848491905265,0.02099
+0.0,start hesitation,A anticipation controller - D* detection model,29,22.058036952334,8.888888888888888,38.88413687579084,0.00255
+0.0,start hesitation,HGB anticipation controller - A anticipation controller,29,-3.6342859266205965,-15.276091802718096,5.952340431916437,0.43065
+0.0,turn,HGB anticipation controller - D* detection model,41,4.310492675551411,-0.8270736734034162,8.994780094299117,0.09578
+0.0,turn,HGB detection model - D* detection model,41,0.945247033156148,-1.7472943785144734,3.679156600950996,0.48259
+0.0,turn,HGB anticipation controller - HGB detection model,41,3.3652456423952635,-1.0046281734194507,7.27092527634299,0.13028
+0.0,turn,A anticipation controller - D* detection model,41,2.265929048082111,-1.2212050832157175,5.647033031842823,0.18937
+0.0,turn,HGB anticipation controller - A anticipation controller,41,2.0445636274693015,-2.4203455119737183,6.195749699105912,0.35534
+0.0,walking,HGB anticipation controller - D* detection model,21,2.077804911140755,-7.117055156354025,12.050346664386772,0.65625
+0.0,walking,HGB detection model - D* detection model,21,3.4411037044898385,-3.7932471645600763,13.904764674662605,0.375
+0.0,walking,HGB anticipation controller - HGB detection model,21,-1.363298793349084,-9.788276015942166,4.882276655683449,0.6484375
+0.0,walking,A anticipation controller - D* detection model,21,1.6743052197444097,-7.455056065988497,16.924633076579656,0.771484375
+0.0,walking,HGB anticipation controller - A anticipation controller,21,0.4034996913963458,-12.076506051557,10.130072884708808,0.8984375
+0.5,start hesitation,HGB anticipation controller - D* detection model,29,16.208806546357433,2.5331505146569295,31.9128891859691,0.02388
+0.5,start hesitation,HGB detection model - D* detection model,29,2.3820062168908307,-11.428571428571429,9.78213707053077,0.70318
+0.5,start hesitation,HGB anticipation controller - HGB detection model,29,13.8268003294666,1.977223798737521,31.14657436386441,0.01485
+0.5,start hesitation,A anticipation controller - D* detection model,29,21.521831054888416,7.2727272727272725,38.25401174775223,0.00726
+0.5,start hesitation,HGB anticipation controller - A anticipation controller,29,-5.313024508530982,-14.67396471925937,3.4916398985811723,0.19192
+0.5,turn,HGB anticipation controller - D* detection model,41,2.432068137198562,-2.8215593967603816,7.160238472528821,0.34914
+0.5,turn,HGB detection model - D* detection model,41,2.007946006341046,-1.4190416847042708,5.4841517932453385,0.24106
+0.5,turn,HGB anticipation controller - HGB detection model,41,0.4241221308575162,-3.7086923230210513,4.025400675601801,0.85262
+0.5,turn,A anticipation controller - D* detection model,41,-1.2934300715895015,-4.658891721013022,1.722538838388656,0.39746
+0.5,turn,HGB anticipation controller - A anticipation controller,41,3.7254982087880637,-0.4403276863707928,7.712643708593988,0.07958
+0.5,walking,HGB anticipation controller - D* detection model,21,-4.129906348706111,-15.113908308872483,7.947975486064877,0.5234375
+0.5,walking,HGB detection model - D* detection model,21,0.0,-6.568212935504798,9.745002465599933,1.0
+0.5,walking,HGB anticipation controller - HGB detection model,21,-4.129906348706111,-14.832372950099867,3.5248477373752474,0.2802734375
+0.5,walking,A anticipation controller - D* detection model,21,-0.22136161972239682,-8.695652173913043,12.5,1.0
+0.5,walking,HGB anticipation controller - A anticipation controller,21,-3.9085447289837147,-15.606217641719365,6.25,0.421875
+1.0,start hesitation,HGB anticipation controller - D* detection model,29,19.1581544226367,2.3137545872661427,37.33563291932714,0.0245
+1.0,start hesitation,HGB detection model - D* detection model,29,4.602917097059045,-9.850308215518144,12.42002830842916,0.50424
+1.0,start hesitation,HGB anticipation controller - HGB detection model,29,14.555237325577654,0.8383317536350754,34.13302931825207,0.0313
+1.0,start hesitation,A anticipation controller - D* detection model,29,14.447782750508992,1.2096370145749813,29.85659850054887,0.03847
+1.0,start hesitation,HGB anticipation controller - A anticipation controller,29,4.7103716721277085,-8.41639725155235,15.692124672361002,0.40201
+1.0,turn,HGB anticipation controller - D* detection model,41,-0.3921009860112711,-5.172116110068416,3.767353792713266,0.85253
+1.0,turn,HGB detection model - D* detection model,41,2.452596060467936,-0.8043786886944334,5.671184211076967,0.13713
+1.0,turn,HGB anticipation controller - HGB detection model,41,-2.8446970464792067,-6.770992783322193,0.5563015325216363,0.1022
+1.0,turn,A anticipation controller - D* detection model,41,-3.7455223189887548,-7.372027540626633,-0.547011220938368,0.02239
+1.0,turn,HGB anticipation controller - A anticipation controller,41,3.3534213329774847,-0.2121259824352276,6.701070088987686,0.06387
+1.0,walking,HGB anticipation controller - D* detection model,21,-5.080619967083363,-13.12591725000071,7.117055156354026,0.32421875
+1.0,walking,HGB detection model - D* detection model,21,2.268489080610466,-1.9467940511369597,10.489699747941236,0.359375
+1.0,walking,HGB anticipation controller - HGB detection model,21,-7.349109047693828,-16.456471477247504,1.892850204036931,0.0986328125
+1.0,walking,A anticipation controller - D* detection model,21,-3.015866720720073,-11.11111111111111,6.630676366072365,0.46875
+1.0,walking,HGB anticipation controller - A anticipation controller,21,-2.06475324636329,-11.209203141944366,9.109222819044266,0.68359375

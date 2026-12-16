@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or these results, please cite them as below."
+type: software
+title: "Anticipatory cue controllers for freezing of gait: code and results"
+authors:
+  - family-names: "Nashaat Gamil"
+    given-names: "Doaa Y."
+    affiliation: "Biomedical Engineering Department, Capital University (Formerly Helwan University), Cairo, Egypt"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords:
+  - "freezing of gait"
+  - "Parkinson's disease"
+  - "on-demand cueing"
+  - "wearable sensors"
+  - "prediction"
+  - "surrogate testing"
+  - "machine learning"
+  - "evaluation methodology"

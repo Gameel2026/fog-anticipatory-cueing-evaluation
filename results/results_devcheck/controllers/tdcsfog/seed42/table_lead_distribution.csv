@@ -1,0 +1,45 @@
+controller,lead,cohort,episodes_pct
+A anticipation controller,0.5 s,tdcsfog (laboratory),8.580866790765496
+A anticipation controller,1.0 s,tdcsfog (laboratory),6.625889870966612
+A anticipation controller,1.5 s,tdcsfog (laboratory),3.715498938428875
+A anticipation controller,2.0 s,tdcsfog (laboratory),3.923098624816265
+A anticipation controller,2.5 s,tdcsfog (laboratory),3.679780290660505
+A anticipation controller,3.0 s,tdcsfog (laboratory),2.905676393872049
+A anticipation controller,3.5 s,tdcsfog (laboratory),2.0789933562096086
+A anticipation controller,4.0 s,tdcsfog (laboratory),1.3753279241793217
+A anticipation controller,>= 4.5 s,tdcsfog (laboratory),9.035500519195764
+A anticipation controller,carry-over run (not counted),tdcsfog (laboratory),0.5439303478511927
+A anticipation controller,not on before onset,tdcsfog (laboratory),52.43989554178042
+HGB anticipation controller,0.5 s,tdcsfog (laboratory),6.384153803080323
+HGB anticipation controller,1.0 s,tdcsfog (laboratory),4.88629492833158
+HGB anticipation controller,1.5 s,tdcsfog (laboratory),3.8673710814747007
+HGB anticipation controller,2.0 s,tdcsfog (laboratory),2.760084925690021
+HGB anticipation controller,2.5 s,tdcsfog (laboratory),3.5031847133757963
+HGB anticipation controller,3.0 s,tdcsfog (laboratory),3.0196480573177733
+HGB anticipation controller,3.5 s,tdcsfog (laboratory),2.45634063959837
+HGB anticipation controller,4.0 s,tdcsfog (laboratory),1.9712701074849597
+HGB anticipation controller,>= 4.5 s,tdcsfog (laboratory),11.780983447400986
+HGB anticipation controller,carry-over run (not counted),tdcsfog (laboratory),0.7578268391737414
+HGB anticipation controller,not on before onset,tdcsfog (laboratory),50.11567082678244
+HGB detection model,0.5 s,tdcsfog (laboratory),6.958800063425913
+HGB detection model,1.0 s,tdcsfog (laboratory),4.45859872611465
+HGB detection model,1.5 s,tdcsfog (laboratory),2.6026856545460757
+HGB detection model,2.0 s,tdcsfog (laboratory),2.7125155623643415
+HGB detection model,2.5 s,tdcsfog (laboratory),1.775377038350738
+HGB detection model,3.0 s,tdcsfog (laboratory),1.2482642710097682
+HGB detection model,3.5 s,tdcsfog (laboratory),0.8492569002123143
+HGB detection model,4.0 s,tdcsfog (laboratory),1.0359500459566895
+HGB detection model,>= 4.5 s,tdcsfog (laboratory),9.678572728640326
+HGB detection model,carry-over run (not counted),tdcsfog (laboratory),0.9554140127388535
+HGB detection model,not on before onset,tdcsfog (laboratory),57.72017533983694
+D* detection model,0.5 s,tdcsfog (laboratory),5.444049566082943
+D* detection model,1.0 s,tdcsfog (laboratory),3.5488568845540573
+D* detection model,1.5 s,tdcsfog (laboratory),3.4122516579086772
+D* detection model,2.0 s,tdcsfog (laboratory),1.092019239384233
+D* detection model,2.5 s,tdcsfog (laboratory),2.502098529458683
+D* detection model,3.0 s,tdcsfog (laboratory),1.2586612932590513
+D* detection model,3.5 s,tdcsfog (laboratory),1.577132630838669
+D* detection model,4.0 s,tdcsfog (laboratory),1.152504180732512
+D* detection model,>= 4.5 s,tdcsfog (laboratory),10.918547246284724
+D* detection model,carry-over run (not counted),tdcsfog (laboratory),0.7583238447451951
+D* detection model,not on before onset,tdcsfog (laboratory),59.79772504033926

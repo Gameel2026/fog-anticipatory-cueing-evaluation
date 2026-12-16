@@ -1,0 +1,7 @@
+reference,metric,G-ANT,G-TASK,G0,eligible
+R-CS,coverage_%,0.97,0.0425,0.025,True
+R-CS,timely_lead1_%,1.0,0.0375,0.0375,True
+R-J4,coverage_%,0.8,0.0325,0.02,True
+R-J4,timely_lead1_%,1.0,0.0575,0.045,True
+R-STRAT,coverage_%,0.9725,0.0375,0.0275,True
+R-STRAT,timely_lead1_%,1.0,0.0375,0.045,True

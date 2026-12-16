@@ -1,0 +1,9 @@
+reference,metric,G-ANT,G-TASK,G0,eligible
+R-ALIGN,coverage_%,1.0,0.0,0.065,True
+R-ALIGN,timely_lead1_%,1.0,0.005,0.055,True
+R-CS,coverage_%,1.0,0.0025,0.03,True
+R-CS,timely_lead1_%,1.0,0.0125,0.0325,True
+R-J4,coverage_%,1.0,0.0175,0.0175,True
+R-J4,timely_lead1_%,1.0,0.06,0.0325,True
+R-STRAT,coverage_%,1.0,0.0,0.025,True
+R-STRAT,timely_lead1_%,1.0,0.01,0.04,True

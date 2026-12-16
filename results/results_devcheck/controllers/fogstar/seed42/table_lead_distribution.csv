@@ -1,0 +1,45 @@
+controller,lead,cohort,episodes_pct
+A anticipation controller,0.5 s,FoG-STAR,8.910891089108912
+A anticipation controller,1.0 s,FoG-STAR,4.779232053719908
+A anticipation controller,1.5 s,FoG-STAR,2.5608790226449964
+A anticipation controller,2.0 s,FoG-STAR,1.570780012744006
+A anticipation controller,2.5 s,FoG-STAR,2.9702970297029703
+A anticipation controller,3.0 s,FoG-STAR,0.580681002843016
+A anticipation controller,3.5 s,FoG-STAR,0.9900990099009901
+A anticipation controller,4.0 s,FoG-STAR,0.9900990099009901
+A anticipation controller,>= 4.5 s,FoG-STAR,14.375175125968989
+A anticipation controller,carry-over run (not counted),FoG-STAR,0.0
+A anticipation controller,not on before onset,FoG-STAR,62.27186664346522
+HGB anticipation controller,0.5 s,FoG-STAR,3.4057215994229115
+HGB anticipation controller,1.0 s,FoG-STAR,4.9504950495049505
+HGB anticipation controller,1.5 s,FoG-STAR,0.9900990099009901
+HGB anticipation controller,2.0 s,FoG-STAR,1.2078112947609607
+HGB anticipation controller,2.5 s,FoG-STAR,1.2078112947609607
+HGB anticipation controller,3.0 s,FoG-STAR,0.7723867250410194
+HGB anticipation controller,3.5 s,FoG-STAR,1.2078112947609607
+HGB anticipation controller,4.0 s,FoG-STAR,0.9900990099009901
+HGB anticipation controller,>= 4.5 s,FoG-STAR,36.29670121101556
+HGB anticipation controller,carry-over run (not counted),FoG-STAR,0.2177122848599707
+HGB anticipation controller,not on before onset,FoG-STAR,47.76325221616975
+HGB detection model,0.5 s,FoG-STAR,5.833757479976886
+HGB detection model,1.0 s,FoG-STAR,0.05341828971452751
+HGB detection model,1.5 s,FoG-STAR,1.9534888749447166
+HGB detection model,2.0 s,FoG-STAR,1.016808154758254
+HGB detection model,2.5 s,FoG-STAR,1.9534888749447166
+HGB detection model,3.0 s,FoG-STAR,0.9900990099009901
+HGB detection model,3.5 s,FoG-STAR,3.9871051844612246
+HGB detection model,4.0 s,FoG-STAR,0.0
+HGB detection model,>= 4.5 s,FoG-STAR,10.944507398625419
+HGB detection model,carry-over run (not counted),FoG-STAR,1.016808154758254
+HGB detection model,not on before onset,FoG-STAR,70.27032055811304
+D* detection model,0.5 s,FoG-STAR,4.381292937634133
+D* detection model,1.0 s,FoG-STAR,3.391193927733142
+D* detection model,1.5 s,FoG-STAR,3.9603960396039604
+D* detection model,2.0 s,FoG-STAR,0.9900990099009901
+D* detection model,2.5 s,FoG-STAR,0.9900990099009901
+D* detection model,3.0 s,FoG-STAR,0.9900990099009901
+D* detection model,3.5 s,FoG-STAR,0.0
+D* detection model,4.0 s,FoG-STAR,0.5692021118708184
+D* detection model,>= 4.5 s,FoG-STAR,1.4109959079311618
+D* detection model,carry-over run (not counted),FoG-STAR,0.9900990099009901
+D* detection model,not on before onset,FoG-STAR,79.35622600591986

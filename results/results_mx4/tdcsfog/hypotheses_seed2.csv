@@ -1,0 +1,4 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,cost_timely_lead1_pp (hysteresis - single),cost_ci_low,cost_ci_high,seed
+tdcsfog (laboratory),K1 detection,controller vs R-ALIGN,68.47133757961784,41.912526539278126,44.5859872611465,26.558811040339712,0.000999000999000999,,,,,,2
+tdcsfog (laboratory),K2 anticipation,controller vs R-ALIGN,8.386411889596603,7.648619957537155,9.023354564755838,0.7377919320594479,0.2037962037962038,,,,,,2
+tdcsfog (laboratory),K3 hysteresis,"single threshold - hysteresis, false deliveries/h",56.84244992996562,,,,9.99990000099999e-06,34.725808773390305,72.08745090957174,-3.397027600849257,-5.797847356545857,-1.2276303104919652,2

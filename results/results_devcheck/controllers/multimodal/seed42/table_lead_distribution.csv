@@ -1,0 +1,45 @@
+controller,lead,cohort,episodes_pct
+A anticipation controller,0.5 s,Multimodal FoG,5.2805280528052805
+A anticipation controller,1.0 s,Multimodal FoG,7.5335640045246
+A anticipation controller,1.5 s,Multimodal FoG,3.3003300330033003
+A anticipation controller,2.0 s,Multimodal FoG,3.573167964920641
+A anticipation controller,2.5 s,Multimodal FoG,2.6974590977856296
+A anticipation controller,3.0 s,Multimodal FoG,1.923002948418991
+A anticipation controller,3.5 s,Multimodal FoG,0.3872280746833196
+A anticipation controller,4.0 s,Multimodal FoG,2.253035951719321
+A anticipation controller,>= 4.5 s,Multimodal FoG,24.263994455073064
+A anticipation controller,carry-over run (not counted),Multimodal FoG,2.9702970297029703
+A anticipation controller,not on before onset,Multimodal FoG,38.556666314755624
+HGB anticipation controller,0.5 s,Multimodal FoG,8.743866129805589
+HGB anticipation controller,1.0 s,Multimodal FoG,7.427751031910582
+HGB anticipation controller,1.5 s,Multimodal FoG,6.099585188096639
+HGB anticipation controller,2.0 s,Multimodal FoG,2.55675154675098
+HGB anticipation controller,2.5 s,Multimodal FoG,3.7933710803006404
+HGB anticipation controller,3.0 s,Multimodal FoG,2.890801465357621
+HGB anticipation controller,3.5 s,Multimodal FoG,2.147222979105301
+HGB anticipation controller,4.0 s,Multimodal FoG,1.8171899758049705
+HGB anticipation controller,>= 4.5 s,Multimodal FoG,26.17218740160298
+HGB anticipation controller,carry-over run (not counted),Multimodal FoG,3.3003300330033003
+HGB anticipation controller,not on before onset,Multimodal FoG,29.599373240846486
+HGB detection model,0.5 s,Multimodal FoG,11.954907416896225
+HGB detection model,1.0 s,Multimodal FoG,4.74332754301186
+HGB detection model,1.5 s,Multimodal FoG,4.571315847481724
+HGB detection model,2.0 s,Multimodal FoG,2.7139833244869838
+HGB detection model,2.5 s,Multimodal FoG,3.2511838342804036
+HGB detection model,3.0 s,Multimodal FoG,0.9900990099009901
+HGB detection model,3.5 s,Multimodal FoG,2.31023102310231
+HGB detection model,4.0 s,Multimodal FoG,2.31023102310231
+HGB detection model,>= 4.5 s,Multimodal FoG,7.920792079207921
+HGB detection model,carry-over run (not counted),Multimodal FoG,2.615690927041192
+HGB detection model,not on before onset,Multimodal FoG,47.426460077801735
+D* detection model,0.5 s,Multimodal FoG,10.184382556318589
+D* detection model,1.0 s,Multimodal FoG,7.827510987224639
+D* detection model,1.5 s,Multimodal FoG,4.903854503513309
+D* detection model,2.0 s,Multimodal FoG,2.9702970297029703
+D* detection model,2.5 s,Multimodal FoG,0.6600660066006601
+D* detection model,3.0 s,Multimodal FoG,0.046640545991641406
+D* detection model,3.5 s,Multimodal FoG,1.2734914672096789
+D* detection model,4.0 s,Multimodal FoG,0.7067065525923015
+D* detection model,>= 4.5 s,Multimodal FoG,9.14764300042596
+D* detection model,carry-over run (not counted),Multimodal FoG,1.3201320132013201
+D* detection model,not on before onset,Multimodal FoG,54.028582267912

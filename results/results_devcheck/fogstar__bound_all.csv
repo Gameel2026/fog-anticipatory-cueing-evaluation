@@ -1,0 +1,6 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+fogstar,"bound, 1-4 s pairs",D [A],0.05454545454545453,-0.1579626726612987,0.2670535817522078,0.527-0.617,14.0,55.0
+fogstar,"bound, 1-4 s pairs",D [A + DET],0.07272727272727271,-0.1300666142539268,0.2755211597084722,0.536-0.635,14.0,55.0
+fogstar,"bound, 1-4 s pairs",dD DET,0.01818181818181818,-0.24225709499507203,0.2786207313587084,,14.0,55.0
+fogstar,pair AUC (GroupKFold-5 RF),A,0.5441322314049586,,,,,
+fogstar,pair AUC (GroupKFold-5 RF),A + DET,0.6373553719008265,,,,,

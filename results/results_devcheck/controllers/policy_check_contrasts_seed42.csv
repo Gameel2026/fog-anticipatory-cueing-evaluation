@@ -1,0 +1,97 @@
+how,scope,x,o,metric,timely,lo,hi,p,fd
+matched FD,pooled,Event-level policy,"HGB anticipation controller, capped",timely_lead1,1.494324730317245,0.08902401474601643,3.136256487095593,0.03723,3.027869775856192e-15
+matched FD,pooled,Event-level policy,"HGB anticipation controller, capped",detected,0.18854722865190324,-1.593747279667473,1.8172836245223223,0.82559,3.027869775856192e-15
+matched FD,pooled,Event-level policy,"HGB detection model, capped",timely_lead1,2.545770675894952,0.8292557176946537,4.240053036023846,0.0051,-3.78483721982024e-16
+matched FD,pooled,Event-level policy,"HGB detection model, capped",detected,-0.7717062563363192,-2.5773598442163195,1.0242319164387208,0.39976,-3.78483721982024e-16
+matched FD,pooled,Event-level policy,"D* detection model, capped",timely_lead1,8.941035415808434,6.682102336568098,10.990982559663795,1e-05,-2.649386053874168e-15
+matched FD,pooled,Event-level policy,"D* detection model, capped",detected,4.956269628950572,2.851625249628098,6.942900733305549,1e-05,-2.649386053874168e-15
+matched FD,pooled,"HGB anticipation controller, capped",HGB anticipation controller,timely_lead1,7.175527835746877,5.35759358994805,9.038548469150104,1e-05,0.0
+matched FD,pooled,"HGB anticipation controller, capped",HGB anticipation controller,detected,-2.7264919923848963,-3.876067122460165,-1.595805098516436,1e-05,0.0
+matched FD,pooled,"HGB detection model, capped",HGB detection model,timely_lead1,6.144566384080425,4.694650834712786,7.701015425831301,1e-05,4.636425594279794e-15
+matched FD,pooled,"HGB detection model, capped",HGB detection model,detected,-1.7943026455228095,-2.9592787916972796,-0.42523218346947583,0.01301,4.636425594279794e-15
+matched FD,pooled,"D* detection model, capped",D* detection model,timely_lead1,4.5786199617957966,3.115992612115792,6.213446468942581,1e-05,3.879458150315746e-15
+matched FD,pooled,"D* detection model, capped",D* detection model,detected,-1.6568163077920899,-2.6057342716410017,-0.7300851342992692,0.00045,3.879458150315746e-15
+matched FD,pooled,"HGB anticipation controller, capped","HGB detection model, capped",timely_lead1,0.14220168988581963,-2.6209359994972536,2.633658293521343,0.91536,-3.78483721982024e-16
+matched FD,pooled,"HGB anticipation controller, capped","HGB detection model, capped",detected,-2.017511055859106,-4.504511768136909,0.6372977887011245,0.1306,-3.78483721982024e-16
+matched FD,pooled,"HGB anticipation controller, capped","D* detection model, capped",timely_lead1,6.456915685573751,3.835230987231802,8.634487907984566,3e-05,-1.513934887928096e-15
+matched FD,pooled,"HGB anticipation controller, capped","D* detection model, capped",detected,3.632853665934782,0.4924777790018849,6.726785407598539,0.02269,-1.513934887928096e-15
+matched FD,tdcsfog,Event-level policy,"HGB anticipation controller, capped",timely_lead1,3.232135892372478,1.2155308099892532,5.30970622382019,0.00268,2.333825200110656e-15
+matched FD,tdcsfog,Event-level policy,"HGB anticipation controller, capped",detected,-0.9729737885115839,-3.0055821700745544,1.101223069973229,0.34387,2.333825200110656e-15
+matched FD,tdcsfog,Event-level policy,"HGB detection model, capped",timely_lead1,2.0579541751855714,-0.8829896168551361,4.688490370896842,0.15844,7.401352192251238e-15
+matched FD,tdcsfog,Event-level policy,"HGB detection model, capped",detected,-0.17639309840791464,-2.140926441176536,1.8176304635223084,0.85984,7.401352192251238e-15
+matched FD,tdcsfog,Event-level policy,"D* detection model, capped",timely_lead1,7.436904064556966,3.620125051625065,10.97325318982905,0.0001,5.700059055721976e-15
+matched FD,tdcsfog,Event-level policy,"D* detection model, capped",detected,3.947746849291462,1.1669239192637706,6.5280039713676485,0.00678,5.700059055721976e-15
+matched FD,tdcsfog,"HGB anticipation controller, capped",HGB anticipation controller,timely_lead1,7.3433024704996255,4.26810890604872,10.27954340390007,1e-05,1.1632773583106072e-16
+matched FD,tdcsfog,"HGB anticipation controller, capped",HGB anticipation controller,detected,-1.6880213914663227,-2.891533324344992,-0.5047086190952927,0.0058,1.1632773583106072e-16
+matched FD,tdcsfog,"HGB detection model, capped",HGB detection model,timely_lead1,7.403737067856194,5.174637189853302,9.59971762329869,1e-05,2.384718584536745e-15
+matched FD,tdcsfog,"HGB detection model, capped",HGB detection model,detected,0.8741971597842616,-0.7864621205839055,2.5811165512208483,0.30032,2.384718584536745e-15
+matched FD,tdcsfog,"D* detection model, capped",D* detection model,timely_lead1,6.018779000372761,3.4064201308554614,8.56281233594567,1e-05,2.210226980790154e-15
+matched FD,tdcsfog,"D* detection model, capped",D* detection model,detected,-0.5147656026038191,-1.5317015061066188,0.5599708262859836,0.32377,2.210226980790154e-15
+matched FD,tdcsfog,"HGB anticipation controller, capped","HGB detection model, capped",timely_lead1,-1.104613664633165,-4.675368107949564,2.048527511047819,0.50098,2.2683908487056844e-15
+matched FD,tdcsfog,"HGB anticipation controller, capped","HGB detection model, capped",detected,0.785779259475292,-2.167450924845906,3.707688498655505,0.60014,2.2683908487056844e-15
+matched FD,tdcsfog,"HGB anticipation controller, capped","D* detection model, capped",timely_lead1,4.228104326659723,-0.0461144216396733,8.14026210940153,0.05239,3.9551430182560645e-15
+matched FD,tdcsfog,"HGB anticipation controller, capped","D* detection model, capped",detected,4.96443264874955,1.1755056556618866,8.514746515135478,0.01118,3.9551430182560645e-15
+matched FD,twente,Event-level policy,"HGB anticipation controller, capped",timely_lead1,0.1805060187152958,-1.8040445105505198,2.4228598930223453,0.8538417816162109,2.8505642711721853e-15
+matched FD,twente,Event-level policy,"HGB anticipation controller, capped",detected,1.0666794904239776,-1.71976829763804,3.6511701797336067,0.4046010971069336,2.8505642711721853e-15
+matched FD,twente,Event-level policy,"HGB detection model, capped",timely_lead1,2.9145693465757208,0.7207870684518144,5.4582972874782065,0.01280975341796875,-2.375470225976821e-15
+matched FD,twente,Event-level policy,"HGB detection model, capped",detected,-1.2217744704362852,-4.4152483741677955,1.6483380777875198,0.4017162322998047,-2.375470225976821e-15
+matched FD,twente,Event-level policy,"D* detection model, capped",timely_lead1,10.078187689386992,7.440306907393153,12.802647646504433,9.5367431640625e-07,-5.2260344971490064e-15
+matched FD,twente,Event-level policy,"D* detection model, capped",detected,5.718732276172789,2.748798855278346,8.926963521039916,2.193450927734375e-05,-5.2260344971490064e-15
+matched FD,twente,"HGB anticipation controller, capped",HGB anticipation controller,timely_lead1,7.0486869802596495,4.718100775055989,9.644516488622076,9.5367431640625e-06,0.0
+matched FD,twente,"HGB anticipation controller, capped",HGB anticipation controller,detected,-3.5115957693233373,-5.612317231150605,-1.753618845597262,0.000431060791015625,0.0
+matched FD,twente,"HGB detection model, capped",HGB detection model,timely_lead1,5.192609093457015,3.087422473953555,7.297982438831011,0.0002899169921875,5.2260344971490064e-15
+matched FD,twente,"HGB detection model, capped",HGB detection model,detected,-3.8117398980101775,-5.405576179463469,-2.443605648345321,7.62939453125e-06,5.2260344971490064e-15
+matched FD,twente,"D* detection model, capped",D* detection model,timely_lead1,3.4898319888106473,1.7973077734508498,5.424498131877107,0.00090789794921875,4.275846406758278e-15
+matched FD,twente,"D* detection model, capped",D* detection model,detected,-2.5202286386808153,-4.391544266445205,-1.1881205628754419,0.000171661376953125,4.275846406758278e-15
+matched FD,twente,"HGB anticipation controller, capped","HGB detection model, capped",timely_lead1,1.0848181136072346,-3.185938686246167,4.980659204324282,0.5908298492431641,-1.6628291581837748e-15
+matched FD,twente,"HGB anticipation controller, capped","HGB detection model, capped",detected,-4.136852530213041,-8.276466332317877,-0.21666768320085347,0.03979682922363281,-1.6628291581837748e-15
+matched FD,twente,"HGB anticipation controller, capped","D* detection model, capped",timely_lead1,8.141940003468632,5.110893780968243,10.670458517500867,0.000213623046875,-3.0881112937698674e-15
+matched FD,twente,"HGB anticipation controller, capped","D* detection model, capped",detected,2.6261543065354984,-2.540559613544669,7.538651417156379,0.3204002380371094,-3.0881112937698674e-15
+equal cue-on,pooled,Event-level policy,"HGB anticipation controller, capped",timely_lead1,2.0575152719919956,-1.2754568300916427,5.8656571346953665,0.23051,48.85337493013039
+equal cue-on,pooled,Event-level policy,"HGB anticipation controller, capped",detected,3.6195989080360795,1.2629309949973135,6.126876064778659,0.00316,48.85337493013039
+equal cue-on,pooled,Event-level policy,"HGB detection model, capped",timely_lead1,2.917553633112169,-0.1126324475750508,6.258231348146785,0.05917,23.4542414284272
+equal cue-on,pooled,Event-level policy,"HGB detection model, capped",detected,2.9599349317588985,-0.560015146672072,6.700500132895488,0.10278,23.4542414284272
+equal cue-on,pooled,Event-level policy,"D* detection model, capped",timely_lead1,8.997256627273188,5.9085036956706265,12.335429177677373,1e-05,-5.08170405497321
+equal cue-on,pooled,Event-level policy,"D* detection model, capped",detected,6.980730348335405,3.94516109612794,10.396777796433916,2e-05,-5.08170405497321
+equal cue-on,pooled,"HGB anticipation controller, capped",HGB anticipation controller,timely_lead1,15.9472996625271,12.685188199359985,20.211415901079835,1e-05,11.079799030344342
+equal cue-on,pooled,"HGB anticipation controller, capped",HGB anticipation controller,detected,-1.2045911497140198,-3.534143605180713,1.7082389901241473,0.37532,11.079799030344342
+equal cue-on,pooled,"HGB detection model, capped",HGB detection model,timely_lead1,16.66217640291835,12.928929955917441,21.566936782034183,1e-05,55.77349045297769
+equal cue-on,pooled,"HGB detection model, capped",HGB detection model,detected,-3.9612612052816942,-7.7533344126132215,0.3732604279344554,0.07302,55.77349045297769
+equal cue-on,pooled,"D* detection model, capped",D* detection model,timely_lead1,13.15246084792068,9.732942785998835,17.67456650142348,1e-05,73.6754818412059
+equal cue-on,pooled,"D* detection model, capped",D* detection model,detected,-3.85377168244319,-7.318845968850581,-0.2893762542628113,0.03508,73.6754818412059
+equal cue-on,pooled,"HGB anticipation controller, capped","HGB detection model, capped",timely_lead1,0.8600383611201728,-2.6911331423310414,4.288473504561266,0.62506,-25.399133501703197
+equal cue-on,pooled,"HGB anticipation controller, capped","HGB detection model, capped",detected,-0.6596639762771814,-4.109734608096626,2.836753900325546,0.70935,-25.399133501703197
+equal cue-on,pooled,"HGB anticipation controller, capped","D* detection model, capped",timely_lead1,6.939741355281194,3.523705509151309,10.152234734725045,0.00031,-53.93507898510361
+equal cue-on,pooled,"HGB anticipation controller, capped","D* detection model, capped",detected,3.361131440299325,0.5851262002936573,6.340855394723632,0.01677,-53.93507898510361
+equal cue-on,tdcsfog,Event-level policy,"HGB anticipation controller, capped",timely_lead1,4.0339702760084934,-1.598173515981735,9.652509652509654,0.16466,53.96103541738672
+equal cue-on,tdcsfog,Event-level policy,"HGB anticipation controller, capped",detected,4.140127388535032,0.6479481641468683,7.44920993227991,0.02581,53.96103541738672
+equal cue-on,tdcsfog,Event-level policy,"HGB detection model, capped",timely_lead1,4.229344862017105,-0.20631493178348004,8.458178075359069,0.06054,77.98813585383994
+equal cue-on,tdcsfog,Event-level policy,"HGB detection model, capped",detected,3.193529800721999,0.38132892281602665,6.081008363446562,0.02656,77.98813585383994
+equal cue-on,tdcsfog,Event-level policy,"D* detection model, capped",timely_lead1,10.888925389474464,5.34883407711706,16.135475306436067,0.00055,28.257780183443415
+equal cue-on,tdcsfog,Event-level policy,"D* detection model, capped",detected,6.368442683874249,2.6942215852635485,9.939854870294107,0.00052,28.257780183443415
+equal cue-on,tdcsfog,"HGB anticipation controller, capped",HGB anticipation controller,timely_lead1,25.24759797771761,20.902309440455916,29.788647686617285,1e-05,76.22727158379664
+equal cue-on,tdcsfog,"HGB anticipation controller, capped",HGB anticipation controller,detected,5.2468018352538115,1.1510202791827746,9.559607102088847,0.01318,76.22727158379664
+equal cue-on,tdcsfog,"HGB detection model, capped",HGB detection model,timely_lead1,29.57251348945635,25.670195367768724,33.50059063889739,1e-05,76.34830457237862
+equal cue-on,tdcsfog,"HGB detection model, capped",HGB detection model,detected,4.453455096480556,1.2472222311047436,7.521850799423626,0.00889,76.34830457237862
+equal cue-on,tdcsfog,"D* detection model, capped",D* detection model,timely_lead1,23.976279690408692,20.412538362429384,27.666475565990996,1e-05,117.02191012192364
+equal cue-on,tdcsfog,"D* detection model, capped",D* detection model,detected,3.747342407155226,0.4872587607558265,7.0228685572234495,0.02564,117.02191012192364
+equal cue-on,tdcsfog,"HGB anticipation controller, capped","HGB detection model, capped",timely_lead1,0.19537458600861132,-5.07773193046502,5.3125,0.93815,24.027100436453217
+equal cue-on,tdcsfog,"HGB anticipation controller, capped","HGB detection model, capped",detected,-0.9465975878130336,-3.793842201028945,2.14929319617273,0.5239,24.027100436453217
+equal cue-on,tdcsfog,"HGB anticipation controller, capped","D* detection model, capped",timely_lead1,6.85495511346597,0.941793494609721,12.469804933998075,0.0233,-25.703255233943306
+equal cue-on,tdcsfog,"HGB anticipation controller, capped","D* detection model, capped",detected,2.228315295339217,-0.5431579580328189,4.98714318483632,0.11179,-25.703255233943306
+equal cue-on,twente,Event-level policy,"HGB anticipation controller, capped",timely_lead1,0.5632772191962178,-3.664092481190904,5.832023066864843,0.8013458251953125,47.549612834487945
+equal cue-on,twente,Event-level policy,"HGB anticipation controller, capped",detected,3.226069350548109,-0.16584215829234833,7.133520826129836,0.06179332733154297,47.549612834487945
+equal cue-on,twente,Event-level policy,"HGB detection model, capped",timely_lead1,1.925814196813253,-2.410648424271419,7.101871167166418,0.38177967071533203,9.534125818352102
+equal cue-on,twente,Event-level policy,"HGB detection model, capped",detected,2.7833327114031685,-3.379254213554373,9.608837467000775,0.3839530944824219,9.534125818352102
+equal cue-on,twente,Event-level policy,"D* detection model, capped",timely_lead1,7.567118606411554,3.853314855098351,11.841441210098875,0.0006923675537109375,-13.591814691098453
+equal cue-on,twente,Event-level policy,"D* detection model, capped",detected,7.443631616330921,2.832599961367479,13.819025230894265,0.0010776519775390625,-13.591814691098453
+equal cue-on,twente,"HGB anticipation controller, capped",HGB anticipation controller,timely_lead1,8.916094997270713,5.888132689902676,12.37405918173423,6.67572021484375e-06,-5.549498385569797
+equal cue-on,twente,"HGB anticipation controller, capped",HGB anticipation controller,detected,-6.081968510741063,-7.865295025650575,-4.535812984921928,7.62939453125e-06,-5.549498385569797
+equal cue-on,twente,"HGB detection model, capped",HGB detection model,timely_lead1,6.901712891266037,3.6693742209785234,9.881162151069084,0.001247406005859375,50.52164122754621
+equal cue-on,twente,"HGB detection model, capped",HGB detection model,detected,-10.322948810626832,-16.740391467256323,-4.686617058095768,0.000209808349609375,50.52164122754621
+equal cue-on,twente,"D* detection model, capped",D* detection model,timely_lead1,4.969445318527668,1.7478535789844742,8.441589819904948,0.0051212310791015625,62.61103652130146
+equal cue-on,twente,"D* detection model, capped",D* detection model,detected,-9.600360344081802,-16.338325444357967,-4.8039416198246645,0.00014781951904296875,62.61103652130146
+equal cue-on,twente,"HGB anticipation controller, capped","HGB detection model, capped",timely_lead1,1.3625369776170353,-3.8202367004475724,6.3348510863599,0.5774564743041992,-38.01548701613584
+equal cue-on,twente,"HGB anticipation controller, capped","HGB detection model, capped",detected,-0.4427366391449404,-6.611155162784464,5.645251523749669,0.8798866271972656,-38.01548701613584
+equal cue-on,twente,"HGB anticipation controller, capped","D* detection model, capped",timely_lead1,7.003841387215336,2.5910435864965344,10.979184449964865,0.0055370330810546875,-61.141427525586394
+equal cue-on,twente,"HGB anticipation controller, capped","D* detection model, capped",detected,4.217562265782811,-0.3374146051078261,9.875528579953144,0.06882572174072266,-61.141427525586394

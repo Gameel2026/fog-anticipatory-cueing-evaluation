@@ -1,0 +1,7 @@
+cohort,hypothesis,comparison,p_raw,observed,ci_low,ci_high,ci_level,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,seed
+Twente (semi-free living),A1 vs chance,no eligible chance reference,,,,,,,,,3
+Twente (semi-free living),A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",0.09568405151367188,2.4083111319720216,-0.5581104541466154,4.722304568051145,0.95,32.18601004976252,19.819251005922446,44.38818002880476,3
+Twente (semi-free living),A3 vs movement model,"A anticipation controller - B-MOVE*, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",1.9073486328125e-06,9.489062533253893,7.1543670025013615,11.726300520152781,0.95,76.0678363489654,61.715102302266786,90.67952993033616,3
+Twente (semi-free living),H1 HGB vs chance,no eligible chance reference,,,,,,,,,3
+Twente (semi-free living),H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",0.13774871826171875,2.6354913186443176,-0.9479913268733429,5.627252592140187,0.95,8.340144534010198,-2.9485209722429824,19.792916177633565,3
+Twente (semi-free living),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",0.8364667892456055,0.22718018667229642,-2.1231852484931375,2.489792008438068,0.95,-23.845865515752322,-35.81638293997029,-12.228142374322404,3

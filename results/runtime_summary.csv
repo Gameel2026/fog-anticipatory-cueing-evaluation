@@ -1,0 +1,61 @@
+stage,file,cohort,seed,minutes,fold_seconds_total,processor,cpus,python
+results_mx3,results_mx3/runtime_seed1.json,twente,1,147.33968826929728,9764.1319231987,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx3,results_mx3/runtime_seed2.json,twente,2,162.64980465571085,9729.736294031143,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx3,results_mx3/runtime_seed3.json,twente,3,164.46112115383147,9838.831268072128,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx3,results_mx3/runtime_seed4.json,twente,4,161.97660450537998,9689.66653752327,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx3,results_mx3/runtime_seed42.json,twente,42,0.5222867528597513,10268.202493906021,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/daphnet/runtime_seed1.json,daphnet,1,0.016837549209594727,259.2072579860687,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/daphnet/runtime_seed2.json,daphnet,2,0.016646254062652587,252.1552391052246,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/daphnet/runtime_seed3.json,daphnet,3,0.016243072350819905,248.47902154922485,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/daphnet/runtime_seed4.json,daphnet,4,0.017247811953226725,245.43247747421265,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/daphnet/runtime_seed42.json,daphnet,42,0.026161221663157146,287.6921555995941,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/defog/runtime_seed1.json,defog,1,0.05526862541834513,17529.05299091339,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/defog/runtime_seed2.json,defog,2,0.05491760571797689,16354.66518163681,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/defog/runtime_seed3.json,defog,3,0.05725192626317342,16894.688114881516,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/defog/runtime_seed4.json,defog,4,0.057718292872111006,16873.996928691864,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/defog/runtime_seed42.json,defog,42,0.06443963050842286,8990.239356517792,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/fogstar/runtime_seed1.json,fogstar,1,0.01866023540496826,296.09590005874634,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/fogstar/runtime_seed2.json,fogstar,2,0.01678835153579712,291.5777518749237,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/fogstar/runtime_seed3.json,fogstar,3,0.01700448989868164,292.20432472229004,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/fogstar/runtime_seed4.json,fogstar,4,0.01938364505767822,296.08887815475464,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/fogstar/runtime_seed42.json,fogstar,42,0.017065934340159097,305.2659339904785,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/multimodal/runtime_seed1.json,multimodal,1,0.023742032051086426,341.9805772304535,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/multimodal/runtime_seed2.json,multimodal,2,0.023760724067687988,338.27708768844604,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/multimodal/runtime_seed3.json,multimodal,3,0.02276634375254313,338.5672025680542,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/multimodal/runtime_seed4.json,multimodal,4,0.022966289520263673,339.2857475280762,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/multimodal/runtime_seed42.json,multimodal,42,0.03486171960830688,349.59215450286865,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/tdcsfog/runtime_seed1.json,tdcsfog,1,0.16632968187332153,6220.630403995514,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/tdcsfog/runtime_seed2.json,tdcsfog,2,0.17908885478973388,5853.718560695648,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/tdcsfog/runtime_seed3.json,tdcsfog,3,0.17194821437199911,6790.882256746292,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/tdcsfog/runtime_seed4.json,tdcsfog,4,0.16869279146194457,8216.280971288681,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx4,results_mx4/tdcsfog/runtime_seed42.json,tdcsfog,42,0.14111432631810505,5017.471075057983,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
+results_mx5,results_mx5/daphnet/runtime_seed1.json,daphnet,1,0.021140404542287192,,,12,3.8.5
+results_mx5,results_mx5/daphnet/runtime_seed2.json,daphnet,2,0.020330854256947837,,,12,3.8.5
+results_mx5,results_mx5/daphnet/runtime_seed3.json,daphnet,3,0.01951897939046224,,,12,3.8.5
+results_mx5,results_mx5/daphnet/runtime_seed4.json,daphnet,4,0.019771528244018555,,,12,3.8.5
+results_mx5,results_mx5/daphnet/runtime_seed42.json,daphnet,42,0.02341779073079427,,,12,3.8.5
+results_mx5,results_mx5/defog/runtime_seed1.json,defog,1,0.07504989703496297,,,12,3.8.5
+results_mx5,results_mx5/defog/runtime_seed2.json,defog,2,0.07619803349177043,,,12,3.8.5
+results_mx5,results_mx5/defog/runtime_seed3.json,defog,3,0.0764493981997172,,,12,3.8.5
+results_mx5,results_mx5/defog/runtime_seed4.json,defog,4,0.07610633770624796,,,12,3.8.5
+results_mx5,results_mx5/defog/runtime_seed42.json,defog,42,0.08695629040400187,,,12,3.8.5
+results_mx5,results_mx5/fogstar/runtime_seed1.json,fogstar,1,0.04246099392573039,,,12,3.8.5
+results_mx5,results_mx5/fogstar/runtime_seed2.json,fogstar,2,0.03225219249725342,,,12,3.8.5
+results_mx5,results_mx5/fogstar/runtime_seed3.json,fogstar,3,0.03106687863667806,,,12,3.8.5
+results_mx5,results_mx5/fogstar/runtime_seed4.json,fogstar,4,0.029549849033355714,,,12,3.8.5
+results_mx5,results_mx5/fogstar/runtime_seed42.json,fogstar,42,0.03506373167037964,,,12,3.8.5
+results_mx5,results_mx5/multimodal/runtime_seed1.json,multimodal,1,0.025632218519846598,,,12,3.8.5
+results_mx5,results_mx5/multimodal/runtime_seed2.json,multimodal,2,0.025637292861938478,,,12,3.8.5
+results_mx5,results_mx5/multimodal/runtime_seed3.json,multimodal,3,0.022810097535451254,,,12,3.8.5
+results_mx5,results_mx5/multimodal/runtime_seed4.json,multimodal,4,0.023031346003214517,,,12,3.8.5
+results_mx5,results_mx5/multimodal/runtime_seed42.json,multimodal,42,0.025873311360677085,,,12,3.8.5
+results_mx5,results_mx5/tdcsfog/runtime_seed1.json,tdcsfog,1,0.24351198673248292,,,12,3.8.5
+results_mx5,results_mx5/tdcsfog/runtime_seed2.json,tdcsfog,2,0.2536924481391907,,,12,3.8.5
+results_mx5,results_mx5/tdcsfog/runtime_seed3.json,tdcsfog,3,0.14151213566462198,,,12,3.8.5
+results_mx5,results_mx5/tdcsfog/runtime_seed4.json,tdcsfog,4,0.14380429983139037,,,12,3.8.5
+results_mx5,results_mx5/tdcsfog/runtime_seed42.json,tdcsfog,42,0.1485044519106547,,,12,3.8.5
+results_mx5,results_mx5/twente/runtime_seed1.json,twente,1,0.16251362959543864,,,12,3.8.5
+results_mx5,results_mx5/twente/runtime_seed2.json,twente,2,0.16092571020126342,,,12,3.8.5
+results_mx5,results_mx5/twente/runtime_seed3.json,twente,3,0.16617347796758017,,,12,3.8.5
+results_mx5,results_mx5/twente/runtime_seed4.json,twente,4,0.1689846913019816,,,12,3.8.5
+results_mx5,results_mx5/twente/runtime_seed42.json,twente,42,0.22985775073369344,,,12,3.8.5

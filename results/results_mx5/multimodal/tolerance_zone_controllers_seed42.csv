@@ -1,0 +1,16 @@
+cohort,zone,controller,equal_realised_cue_on_%,false_deliveries_per_h,false_deliveries_per_nonfog_h
+Multimodal FoG,"pre 4 s, post 3 s",A anticipation controller,52.860433187417044,73.17896431767322,116.49003111898374
+Multimodal FoG,"pre 4 s, post 3 s",HGB anticipation controller,52.860433187417044,70.935911644256,112.91942475465197
+Multimodal FoG,"pre 4 s, post 3 s",D* detection model,52.860433187417044,75.79389130644748,120.65260610397321
+Multimodal FoG,"pre 2 s, post 3 s",A anticipation controller,52.860433187417044,75.97665020206556,120.9435310936383
+Multimodal FoG,"pre 2 s, post 3 s",HGB anticipation controller,52.860433187417044,74.08321558316919,117.92946469172108
+Multimodal FoG,"pre 2 s, post 3 s",D* detection model,52.860433187417044,82.30567891988949,131.0184038274438
+Multimodal FoG,"pre 6 s, post 3 s",A anticipation controller,52.860433187417044,70.9158300563351,112.88745785236472
+Multimodal FoG,"pre 6 s, post 3 s",HGB anticipation controller,52.860433187417044,68.67277738291789,109.31685148803297
+Multimodal FoG,"pre 6 s, post 3 s",D* detection model,52.860433187417044,69.0044885224331,109.84488630411617
+Multimodal FoG,"pre 4 s, post 1.5 s",A anticipation controller,52.860433187417044,76.14473745091486,121.21110100299313
+Multimodal FoG,"pre 4 s, post 1.5 s",HGB anticipation controller,52.860433187417044,73.76384571448138,117.42107534392426
+Multimodal FoG,"pre 4 s, post 1.5 s",D* detection model,52.860433187417044,76.71811626597358,122.1238348279651
+Multimodal FoG,"pre 4 s, post 4.5 s",A anticipation controller,52.860433187417044,70.00194445585423,111.4326878507415
+Multimodal FoG,"pre 4 s, post 4.5 s",HGB anticipation controller,52.860433187417044,66.90050300197868,106.49565417112689
+Multimodal FoG,"pre 4 s, post 4.5 s",D* detection model,52.860433187417044,72.92983698006012,116.09345743716503

@@ -1,0 +1,7 @@
+cohort,hypothesis,comparison,p_raw,observed,ci_low,ci_high,ci_level,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,seed
+Twente (semi-free living),A1 vs chance,no eligible chance reference,,,,,,,,,2
+Twente (semi-free living),A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",0.9061279296875,0.2407704654895666,-2.610966057441253,3.1690140845070425,0.95,0.20059062796010474,-5.841605210443269,5.9619684920221285,2
+Twente (semi-free living),A3 vs movement model,"A anticipation controller - B-MOVE*, timely lead >= 1 s (pp), at the operating points, two-sided",0.007568359375,4.5746388443017665,1.4150943396226416,8.291032148900168,0.95,9.628350142085027,2.188837939857624,16.88831101287219,2
+Twente (semi-free living),H1 HGB vs chance,no eligible chance reference,,,,,,,,,2
+Twente (semi-free living),H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",0.09979248046875,3.0497592295345104,-0.5802707930367504,6.37720488466757,0.95,2.423803421184599,-2.7250362707374003,7.676139047676831,2
+Twente (semi-free living),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at the operating points, two-sided",0.1540069580078125,2.808988764044944,-1.1804384485666106,6.3573883161512015,0.95,2.2232127932244943,-2.3309308388284005,7.047296588712939,2

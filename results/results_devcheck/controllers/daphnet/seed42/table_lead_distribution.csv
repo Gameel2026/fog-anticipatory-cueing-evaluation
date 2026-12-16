@@ -1,0 +1,45 @@
+controller,lead,cohort,episodes_pct
+A anticipation controller,0.5 s,DAPHNET,8.809158600088626
+A anticipation controller,1.0 s,DAPHNET,8.296283301872165
+A anticipation controller,1.5 s,DAPHNET,3.1443946642295297
+A anticipation controller,2.0 s,DAPHNET,2.9661016949152543
+A anticipation controller,2.5 s,DAPHNET,1.9403510984823353
+A anticipation controller,3.0 s,DAPHNET,1.7840617388944258
+A anticipation controller,3.5 s,DAPHNET,2.1186440677966103
+A anticipation controller,4.0 s,DAPHNET,0.33458232890218453
+A anticipation controller,>= 4.5 s,DAPHNET,7.627118644067797
+A anticipation controller,carry-over run (not counted),DAPHNET,1.6057687695801508
+A anticipation controller,not on before onset,DAPHNET,57.13624695557771
+HGB anticipation controller,0.5 s,DAPHNET,5.796269867864428
+HGB anticipation controller,1.0 s,DAPHNET,7.016835718666674
+HGB anticipation controller,1.5 s,DAPHNET,4.50915517952538
+HGB anticipation controller,2.0 s,DAPHNET,3.389830508474576
+HGB anticipation controller,2.5 s,DAPHNET,2.8301681729491746
+HGB anticipation controller,3.0 s,DAPHNET,0.6102829254011226
+HGB anticipation controller,3.5 s,DAPHNET,2.1186440677966103
+HGB anticipation controller,4.0 s,DAPHNET,1.2205658508022452
+HGB anticipation controller,>= 4.5 s,DAPHNET,13.458080854146864
+HGB anticipation controller,carry-over run (not counted),DAPHNET,0.847457627118644
+HGB anticipation controller,not on before onset,DAPHNET,52.08395172558197
+HGB detection model,0.5 s,DAPHNET,6.9927036948131756
+HGB detection model,1.0 s,DAPHNET,9.215512559373074
+HGB detection model,1.5 s,DAPHNET,3.318816282519902
+HGB detection model,2.0 s,DAPHNET,3.7425450960792244
+HGB detection model,2.5 s,DAPHNET,2.1186440677966103
+HGB detection model,3.0 s,DAPHNET,1.659408141259951
+HGB detection model,3.5 s,DAPHNET,1.694915254237288
+HGB detection model,4.0 s,DAPHNET,1.271186440677966
+HGB detection model,>= 4.5 s,DAPHNET,15.677966101694915
+HGB detection model,carry-over run (not counted),DAPHNET,0.8829647400959811
+HGB detection model,not on before onset,DAPHNET,43.29135320900552
+D* detection model,0.5 s,DAPHNET,6.249223176220067
+D* detection model,1.0 s,DAPHNET,6.989971776168947
+D* detection model,1.5 s,DAPHNET,5.6120763083212175
+D* detection model,2.0 s,DAPHNET,3.3867232133548435
+D* detection model,2.5 s,DAPHNET,2.011935040626846
+D* detection model,3.0 s,DAPHNET,2.859392667745491
+D* detection model,3.5 s,DAPHNET,2.542372881355932
+D* detection model,4.0 s,DAPHNET,1.698022549357021
+D* detection model,>= 4.5 s,DAPHNET,12.922175165999455
+D* detection model,carry-over run (not counted),DAPHNET,0.847457627118644
+D* detection model,not on before onset,DAPHNET,46.71998581381492

@@ -1,0 +1,12 @@
+{
+  "cohort": "tdcsfog (laboratory)",
+  "patients": 62,
+  "hours": 15.270277777777778,
+  "fog_windows_%": 31.354483109890307,
+  "fs": 128,
+  "elements": {
+    "0": "Test 2",
+    "1": "Test 1",
+    "2": "Test 3"
+  }
+}

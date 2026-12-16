@@ -1,0 +1,16 @@
+cohort,zone,comparison,false_deliveries_per_h_difference,ci_low,ci_high,p_two_sided
+Twente (semi-free living),"pre 4 s, post 3 s",A anticipation controller - D* detection model,27.714351952154708,12.199600038540206,42.67908716955028,0.0004673004150390625
+Twente (semi-free living),"pre 4 s, post 3 s",HGB anticipation controller - A anticipation controller,-20.69524457086985,-31.710892467648918,-9.551015324490315,0.00025463104248046875
+Twente (semi-free living),"pre 4 s, post 3 s",HGB anticipation controller - D* detection model,7.019107381284859,-1.3817252319905524,14.981445430249877,0.09759140014648438
+Twente (semi-free living),"pre 2 s, post 3 s",A anticipation controller - D* detection model,28.271957273853154,12.29468965064643,43.70560515574999,0.0005331039428710938
+Twente (semi-free living),"pre 2 s, post 3 s",HGB anticipation controller - A anticipation controller,-20.886986401398037,-32.086789791244485,-9.561563886072316,0.0002651214599609375
+Twente (semi-free living),"pre 2 s, post 3 s",HGB anticipation controller - D* detection model,7.384970872455119,-1.4186715968316994,15.692831605638041,0.09595775604248047
+Twente (semi-free living),"pre 6 s, post 3 s",A anticipation controller - D* detection model,27.230951234374533,11.884757246763876,42.041152157478564,0.000568389892578125
+Twente (semi-free living),"pre 6 s, post 3 s",HGB anticipation controller - A anticipation controller,-20.40416650705992,-31.27476291816869,-9.408514471317924,0.00027561187744140625
+Twente (semi-free living),"pre 6 s, post 3 s",HGB anticipation controller - D* detection model,6.826784727314619,-1.619288773041801,14.864178377361531,0.1079864501953125
+Twente (semi-free living),"pre 4 s, post 1.5 s",A anticipation controller - D* detection model,28.175697670011484,12.606617073915315,43.205039815710116,0.00039958953857421875
+Twente (semi-free living),"pre 4 s, post 1.5 s",HGB anticipation controller - A anticipation controller,-20.86679194436361,-31.848099481876645,-9.761743594857078,0.00019741058349609375
+Twente (semi-free living),"pre 4 s, post 1.5 s",HGB anticipation controller - D* detection model,7.308905725647872,-1.1832442118074613,15.356857379612327,0.08915519714355469
+Twente (semi-free living),"pre 4 s, post 4.5 s",A anticipation controller - D* detection model,27.192504874022976,11.629211252250215,42.20212723865284,0.0006160736083984375
+Twente (semi-free living),"pre 4 s, post 4.5 s",HGB anticipation controller - A anticipation controller,-20.426891769018212,-31.388193595025612,-9.340348376205103,0.00030517578125
+Twente (semi-free living),"pre 4 s, post 4.5 s",HGB anticipation controller - D* detection model,6.765613105004772,-1.8060976021587651,14.885684813407204,0.11606216430664062

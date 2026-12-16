@@ -1,0 +1,6 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,ci_level,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,seed
+tdcsfog (laboratory),A1 vs chance,A vs R-ALIGN (one-sided),7.749469214437367,5.849893842887473,7.1125265392781305,1.8995753715498933,0.01098901098901099,,,,,,,4
+tdcsfog (laboratory),A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",-1.6985138004246287,,,,0.30637,-4.878048780487805,1.3452914798206277,0.95,-0.06548669346770232,-7.46569075937786,7.702968852578597,4
+tdcsfog (laboratory),H1 HGB vs chance,HGB vs R-ALIGN (one-sided),14.75583864118896,10.444692144373674,11.995753715498939,4.311146496815287,0.000999000999000999,,,,,,,4
+tdcsfog (laboratory),H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",5.3078556263269645,,,,0.02895,0.6779661016949152,9.841269841269842,0.95,4.1911483819329485,-0.2553146220811688,9.893816364772016,4
+tdcsfog (laboratory),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at the operating points, two-sided",7.0063694267515935,,,,0.00119,2.766798418972332,11.311053984575837,0.95,4.256635075400651,-2.213001383125864,11.673861494497476,4

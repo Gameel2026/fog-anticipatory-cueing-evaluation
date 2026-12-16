@@ -1,0 +1,21 @@
+cohort,zone,controller,false_deliveries_per_h
+tdcsfog (laboratory),"pre 4 s, post 3 s",A anticipation controller,161.73310559850694
+tdcsfog (laboratory),"pre 2 s, post 3 s",A anticipation controller,167.27223976793158
+tdcsfog (laboratory),"pre 6 s, post 3 s",A anticipation controller,156.433883917338
+tdcsfog (laboratory),"pre 4 s, post 1.5 s",A anticipation controller,164.1288784814819
+tdcsfog (laboratory),"pre 4 s, post 4.5 s",A anticipation controller,160.26225524034115
+tdcsfog (laboratory),"pre 4 s, post 3 s",HGB anticipation controller,89.38857619602254
+tdcsfog (laboratory),"pre 2 s, post 3 s",HGB anticipation controller,93.80249310987824
+tdcsfog (laboratory),"pre 6 s, post 3 s",HGB anticipation controller,85.45937458796041
+tdcsfog (laboratory),"pre 4 s, post 1.5 s",HGB anticipation controller,91.18491782036486
+tdcsfog (laboratory),"pre 4 s, post 4.5 s",HGB anticipation controller,87.96603872381108
+tdcsfog (laboratory),"pre 4 s, post 3 s",HGB detection model,65.24044277098736
+tdcsfog (laboratory),"pre 2 s, post 3 s",HGB detection model,68.11732590147203
+tdcsfog (laboratory),"pre 6 s, post 3 s",HGB detection model,62.47419639473871
+tdcsfog (laboratory),"pre 4 s, post 1.5 s",HGB detection model,66.07596453546235
+tdcsfog (laboratory),"pre 4 s, post 4.5 s",HGB detection model,64.58557583631034
+tdcsfog (laboratory),"pre 4 s, post 3 s",D* detection model,74.29719289183882
+tdcsfog (laboratory),"pre 2 s, post 3 s",D* detection model,77.78651690335364
+tdcsfog (laboratory),"pre 6 s, post 3 s",D* detection model,71.53736027904709
+tdcsfog (laboratory),"pre 4 s, post 1.5 s",D* detection model,75.52265709342872
+tdcsfog (laboratory),"pre 4 s, post 4.5 s",D* detection model,73.69842116348127

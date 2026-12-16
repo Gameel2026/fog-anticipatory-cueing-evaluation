@@ -1,0 +1,4 @@
+cohort,comparison,x,o,timely_lead1_difference_pp,ci_low,ci_high,p_two_sided,p_one_sided_greater,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,fd_p_two_sided
+DAPHNET,A anticipation controller - D* detection model,A anticipation controller,D* detection model,-1.4947666458211635,-11.137598430131945,7.288310653804525,0.671875,0.671875,15.296798753016827,-22.470610468011216,54.33234107709629,0.412109375
+DAPHNET,HGB anticipation controller - A anticipation controller,HGB anticipation controller,A anticipation controller,-0.1980724419940323,-6.672130898966804,13.414176951198176,0.96875,0.51953125,-17.044939112832544,-51.120106745367835,19.93583536807706,0.3046875
+DAPHNET,HGB anticipation controller - D* detection model,HGB anticipation controller,D* detection model,-1.692839087815195,-10.788628949721128,13.792683177916823,0.71875,0.6484375,-1.7481403598157195,-40.772837217127346,29.452236551204887,0.923828125

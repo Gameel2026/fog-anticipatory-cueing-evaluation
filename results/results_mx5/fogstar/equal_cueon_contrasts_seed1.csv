@@ -1,0 +1,6 @@
+cohort,comparison,x,o,timely_lead1_difference_pp,ci_low,ci_high,p_two_sided,p_one_sided_greater,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,fd_p_two_sided
+FoG-STAR,A anticipation controller - D* detection model,A anticipation controller,D* detection model,3.414743798896152,-1.020207356557076,6.899482080405302,0.125,0.0625,16.003337559887893,-28.169262673179713,66.38637799500843,0.47528
+FoG-STAR,A anticipation controller - B-MOVE*,A anticipation controller,B-MOVE*,-1.1617572460261223,-16.877113812818905,10.78969636650343,0.859375,0.59375,80.07841342760804,45.98291363759871,119.50428206977763,1e-05
+FoG-STAR,HGB anticipation controller - A anticipation controller,HGB anticipation controller,A anticipation controller,1.3180389657488274,-5.562845600910717,11.40510650732046,0.673828125,0.3369140625,-43.23978856600105,-76.81394190686582,-12.199505398615667,0.00903
+FoG-STAR,HGB anticipation controller - D* detection model,HGB anticipation controller,D* detection model,4.732782764644979,-2.1401568556290713,13.999519163950305,0.203125,0.1015625,-27.236451006113167,-56.89487677381219,5.396697099763807,0.09547
+FoG-STAR,D* detection model - B-MOVE*,D* detection model,B-MOVE*,-4.576501044922273,-19.30437401702776,8.588054282023952,0.53125,0.75,64.07507586772014,31.390931934094613,95.87632104444376,0.00065

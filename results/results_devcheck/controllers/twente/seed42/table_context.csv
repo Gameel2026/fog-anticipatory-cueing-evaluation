@@ -1,0 +1,5 @@
+cohort,cue,cue_on_%,timely_lead1_%,coverage_%,false_deliveries_per_h,false_deliveries_per_nonfog_h,false_deliveries_le_2s_%
+Twente (semi-free living),A anticipation controller at equal realised cue-on,9.336749772965867,13.716716587927536,77.84249940492754,95.29881821651588,101.45421810146802,63.718964843259286
+Twente (semi-free living),HGB anticipation controller at equal realised cue-on,9.336749772965867,15.950806148325237,81.98263800412302,74.60357364564601,79.42225699586454,59.99996711178093
+Twente (semi-free living),HGB detection model at equal realised cue-on,9.336749772965867,15.286928605693117,86.6663549431537,56.54792104866585,60.20038047294144,56.25010747953857
+Twente (semi-free living),D* detection model at equal realised cue-on,9.336749772965867,11.155392721208607,81.28346757168093,67.58446626436117,71.94978184385806,52.6221325925339

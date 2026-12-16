@@ -1,0 +1,6 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,ci_level,false_deliveries_per_h_difference,fd_ci_low,fd_ci_high,seed
+DAPHNET,A1 vs chance,A vs R-STRAT (one-sided),8.474576271186441,4.907203389830507,7.203389830508474,3.567372881355933,0.013986013986013986,,,,,,,1
+DAPHNET,A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",-4.6610169491525415,,,,0.1875,-9.70873786407767,1.2195121951219512,0.95,-8.078541374474055,-15.652173913043475,-1.93158953722334,1
+DAPHNET,H1 HGB vs chance,HGB vs R-STRAT (one-sided),9.745762711864408,5.905508474576272,8.474576271186441,3.840254237288136,0.01898101898101898,,,,,,,1
+DAPHNET,H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at the operating points, two-sided",-3.389830508474576,,,,0.4375,-9.210526315789474,7.84313725490196,0.95,0.4039270687237027,-21.02654867256637,20.86181277860327,1
+DAPHNET,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at the operating points, two-sided",1.2711864406779658,,,,0.7578125,-6.172839506172839,10.416666666666668,0.95,8.482468443197758,-7.809110629067245,24.95454545454545,1

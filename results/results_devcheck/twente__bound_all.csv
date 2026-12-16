@@ -1,0 +1,6 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+twente,"bound, 1-4 s pairs",D [A],0.12212212212212215,0.030920903927910096,0.2133233403163342,0.561-0.675,21.0,999.0
+twente,"bound, 1-4 s pairs",D [A + DET],0.13913913913913914,0.053511514142664154,0.22476676413561414,0.570-0.687,21.0,999.0
+twente,"bound, 1-4 s pairs",dD DET,0.017017017017016994,-0.11924178094836793,0.15327581498240192,,21.0,999.0
+twente,pair AUC (GroupKFold-5 RF),A,0.6623239856473089,,,,,
+twente,pair AUC (GroupKFold-5 RF),A + DET,0.6816546276005735,,,,,

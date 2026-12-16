@@ -1,0 +1,6 @@
+cohort,hypothesis,comparison,observed,reference_mean,reference_95th,difference,p_raw,ci_low,ci_high,seed
+FoG-STAR,A1 vs chance,A vs R-CS,3.9603960396039604,2.125742574257426,4.9504950495049505,1.8346534653465345,0.16183816183816183,,,3
+FoG-STAR,A2 vs detection controller,"A anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",-4.9504950495049505,,,,0.625,-17.073170731707314,5.555555555555555,3
+FoG-STAR,A3 vs B-MOVE,"A anticipation controller - B-MOVE, timely lead >= 1 s (pp), two-sided",0.0,,,,1.0,-5.714285714285714,8.333333333333334,3
+FoG-STAR,H2 HGB vs detection controller,"HGB anticipation controller - D detection controller, timely lead >= 1 s (pp), two-sided",0.9900990099009901,,,,1.0,-9.615384615384615,11.666666666666664,3
+FoG-STAR,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), two-sided",5.9405940594059405,,,,0.421875,-7.5,17.02127659574468,3

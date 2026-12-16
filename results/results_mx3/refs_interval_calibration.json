@@ -1,0 +1,9 @@
+{
+  "bca_95_coverage_under_G0": {
+    "coverage_%": 1.0,
+    "timely_lead1_%": 0.915,
+    "cue_on_%": 0.925,
+    "false_deliveries_per_h": 1.0
+  },
+  "reps": 400
+}
