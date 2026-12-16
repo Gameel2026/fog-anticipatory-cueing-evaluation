@@ -19,5 +19,12 @@
     "surrogate testing",
     "machine learning",
     "evaluation methodology"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Gameel2026/fog-anticipatory-cueing-evaluation/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }
