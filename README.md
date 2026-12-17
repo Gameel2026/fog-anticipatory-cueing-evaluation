@@ -152,6 +152,7 @@ python devcheck_learnerchance.py
 python devcheck_bca.py
 for %c in (twente tdcsfog daphnet multimodal) do python devcheck_info.py %c
 for %c in (twente tdcsfog defog fogstar multimodal daphnet) do python devcheck_bound_all.py %c
+python devcheck_screen_defog.py
 for %c in (twente tdcsfog) do python devcheck_stride.py %c
 python devcheck_turn.py multimodal
 python devcheck_physio.py
@@ -206,6 +207,8 @@ python paper_figures.py 1 2 3 4
 
   A full refit therefore takes several days on one laptop of this kind; the seeds were divided between two laptops (see "Computers").
 - Numbers that depend on run time and cannot be reproduced exactly: `results/runtime_summary.csv` and the `runtime_seed*.json` files (Table 4, computation), and the rows "ms per window" in `twente__stride_bound.csv`, `tdcsfog__stride_bound.csv` and `multimodal__turn_bound.csv`.
+- The `runtime_seed*.json` files written by stages 3 to 5 are not included because they record machine details; the run times are summarised in the manuscript (Table 4).
+- `devcheck_screen_defog.py` repeats the screening bound that set the cohorts of the pooled tests for defog with the rebuilt labels (`results_precheck_chance/B1_bounds_defog_rebuilt_labels.csv`, and `B1_bounds_defog_rebuilt_labels_patientboot.csv` with a participant bootstrap). It reads the window features of the original screening from `results_mx2_external/cache_defog/cache_Trunk.pkl` when that file is present (not shipped) and otherwise extracts them from the converted files. Extracted again, the features differ in about 2% of windows (minimum, maximum and harmonic mean), and the 1–2 s rows change slightly; the lower 95% limit of D stays 0 in both files.
 - Differences below the printed precision when rerun: six files (`equal_cueon_by_cohort_seed.csv`, `seed_aggregated_decomposition_merged.csv`, `equal_cueon_chance_corrected_by_cohort.csv`, `hybrid2_contrasts_seeds5.csv`, `soft_contrasts_seed42.csv`, `stack_contrasts_dev.csv`) differ by about 1e-14; `ssl_probe_results.csv` (PyTorch) by at most 8e-5; `tdcsfog__info_bound.csv`, computed with NumPy 1.19.2, shifts in the bootstrap limits and in the shuffled-null rows, while the net gain shown in Figure 4b is unchanged (0.02 [-0.12, 0.16]). Figure 4 drawn from rerun files therefore differs slightly from the submitted figure; drawn from the shipped files it is identical.
 
 ## Participant-level results
