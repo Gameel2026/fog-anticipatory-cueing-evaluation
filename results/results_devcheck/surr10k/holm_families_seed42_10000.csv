@@ -1,0 +1,42 @@
+family,cohort,hypothesis,comparison,observed,reference_mean,p_raw,p_raw_10000,p_holm_1000,p_holm_10000
+D,DAPHNET,K1 detection,controller vs R-CS,79.66101694915254,39.85169491525424,0.000999000999000999,9.999000099990003e-05,0.011988011988011988,0.0011998800119988003
+D,DAPHNET,K2 anticipation,controller vs R-STRAT,12.288135593220339,5.861822033898304,0.0012998700129987,0.0012998700129987,0.011988011988011988,0.011698830116988301
+D,DAPHNET,K3 hysteresis,"single threshold - hysteresis, false deliveries/h",67.85974754558204,,0.001879981200187998,0.001879981200187998,0.014959850401495984,0.014959850401495984
+D,Multimodal FoG,K1 detection,controller vs R-CS,82.50825082508251,74.42739273927394,0.000999000999000999,9.999000099990003e-05,0.011988011988011988,0.0011998800119988003
+D,Multimodal FoG,K2 anticipation,controller vs R-ALIGN,9.24092409240924,10.536798679867989,0.8310168983101691,0.8310168983101691,1.0,1.0
+D,Multimodal FoG,K3 hysteresis,"single threshold - hysteresis, false deliveries/h",18.105074090704985,,0.001869981300186998,0.001869981300186998,0.014959850401495984,0.014959850401495984
+D,FoG-STAR,K1 detection,controller vs R-J4,68.31683168316832,63.283168316831684,0.015984015984015984,0.020897910208979104,0.0959040959040959,0.12538746125387462
+D,FoG-STAR,K2 anticipation,controller vs R-CS,7.920792079207921,13.122574257425745,0.9696030396960305,0.9696030396960305,1.0,1.0
+D,FoG-STAR,K3 hysteresis,"single threshold - hysteresis, false deliveries/h",81.9468862774128,,9.999900000999987e-06,9.999900000999987e-06,0.00014999850001499982,0.00014999850001499982
+D,tdcsfog (laboratory),K1 detection,controller vs R-ALIGN,70.16985138004246,42.59225053078556,0.000999000999000999,9.999000099990003e-05,0.011988011988011988,0.0011998800119988003
+D,tdcsfog (laboratory),K2 anticipation,controller vs R-ALIGN,9.447983014861997,7.803673036093419,0.030796920307969208,0.030796920307969208,0.15398460153984606,0.15398460153984603
+D,tdcsfog (laboratory),K3 hysteresis,"single threshold - hysteresis, false deliveries/h",56.056609608353185,,9.999900000999987e-06,9.999900000999987e-06,0.00014999850001499982,0.00014999850001499982
+D,defog (home),K1 detection,controller vs R-J4,63.2034632034632,63.08863636363637,0.4615384615384616,0.4768523147685231,1.0,1.0
+D,defog (home),K2 anticipation,controller vs R-STRAT,6.277056277056277,8.3458658008658,0.9967003299670032,0.9967003299670032,1.0,1.0
+D,defog (home),K3 hysteresis,"single threshold - hysteresis, false deliveries/h",158.01905171371374,,9.999900000999987e-06,9.999900000999987e-06,0.00014999850001499982,0.00014999850001499982
+A,Twente (semi-free living),A1 vs chance,no eligible chance reference,,,,,,
+A,Twente (semi-free living),A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",1.437575604530298,,0.30124855041503906,0.30124855041503906,1.0,1.0
+A,Twente (semi-free living),A3 vs movement model,"A anticipation controller - B-MOVE*, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",8.044855288818571,,1.9073486328125e-06,1.9073486328125e-06,1.52587890625e-05,1.52587890625e-05
+A,FoG-STAR,A1 vs chance,A vs R-CS (one-sided),6.930693069306932,13.312871287128713,0.989010989010989,0.98990100989901,1.0,1.0
+A,FoG-STAR,A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",-0.01147889097219808,,1.0,1.0,1.0,1.0
+A,FoG-STAR,A3 vs movement model,"A anticipation controller - B-MOVE*, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",0.409418007057975,,0.935546875,0.935546875,1.0,1.0
+A,tdcsfog (laboratory),A1 vs chance,A vs R-ALIGN (one-sided),14.861995753715501,13.548832271762207,0.11688311688311688,0.11028897110288972,0.7012987012987013,0.6617338266173384
+A,tdcsfog (laboratory),A2 vs detection model,"A anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",4.256238024471463,,0.00976,0.00976,0.06831999999999999,0.06831999999999999
+H,Twente (semi-free living),H1 HGB vs chance,no eligible chance reference,,,,,,
+H,Twente (semi-free living),H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",3.0571917084722875,,0.09323596954345703,0.09323596954345703,1.0,1.0
+H,Twente (semi-free living),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",1.6196161039419894,,0.13840484619140625,0.13840484619140625,1.0,1.0
+H,FoG-STAR,H1 HGB vs chance,HGB vs R-CS (one-sided),10.891089108910892,13.618811881188119,0.8181818181818182,0.8531146885311469,1.0,1.0
+H,FoG-STAR,H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",2.3316878468128266,,0.5634765625,0.5634765625,1.0,1.0
+H,FoG-STAR,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",2.3431667377850247,,0.6044921875,0.6044921875,1.0,1.0
+H,tdcsfog (laboratory),H1 HGB vs chance,HGB vs R-ALIGN (one-sided),15.711252653927813,12.899469214437367,0.002997002997002997,0.004999500049995001,0.05094905094905095,0.08499150084991501
+H,tdcsfog (laboratory),H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",5.583636826157044,,0.015380000000000001,0.015380000000000001,0.2307,0.23070000000000002
+H,tdcsfog (laboratory),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",1.3273988016855809,,0.46756000000000003,0.46756000000000003,1.0,1.0
+H,Multimodal FoG,H1 HGB vs chance,HGB vs R-ALIGN (one-sided),15.181518151815181,10.82937293729373,0.012987012987012988,0.0131986801319868,0.2077922077922078,0.2111788821117888
+H,Multimodal FoG,H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",0.9629956885725944,,0.8203125,0.8203125,1.0,1.0
+H,Multimodal FoG,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",3.9077612230666174,,0.33984375,0.33984375,1.0,1.0
+H,DAPHNET,H1 HGB vs chance,HGB vs R-STRAT (one-sided),18.220338983050848,6.369915254237287,0.000999000999000999,9.999000099990003e-05,0.017982017982017984,0.0017998200179982005
+H,DAPHNET,H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",-0.743855895068614,,0.8984375,0.8984375,1.0,1.0
+H,DAPHNET,H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",2.0515011928658367,,0.484375,0.484375,1.0,1.0
+H,defog (home),H1 HGB vs chance,HGB vs R-STRAT (one-sided),10.064935064935067,11.805086580086579,0.9690309690309692,0.9684031596840316,1.0,1.0
+H,defog (home),H2 HGB vs detection model,"HGB anticipation controller - D* detection model, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",-0.19295741845581207,,0.89226,0.89226,1.0,1.0
+H,defog (home),H3 HGB vs A,"HGB anticipation controller - A anticipation controller, timely lead >= 1 s (pp), at equal realised held-out cue-on, two-sided",-3.077623265624652,,0.07787000000000001,0.07787000000000001,1.0,1.0

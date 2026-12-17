@@ -1,0 +1,30 @@
+,0
+participants,60.0
+Q obs,556.2984053547096
+Q null median,14.649580436037983
+Q null 95th,20.320961460666638
+p,0.000999000999000999
+SD pp obs,10.812047409827803
+SD pp null median,2.0278163276686274
+SD null 95th,2.3599918104307878
+SD null 2.5,1.6795492896105069
+share positive obs,0.6333333333333333
+share positive null median,0.48333333333333334
+share null 2.5,0.36666666666666664
+share null 97.5,0.6
+p share (one-sided),0.00999000999000999
+tdcsfog n,41.0
+tdcsfog share positive,0.6097560975609756
+tdcsfog p_het,0.000999000999000999
+tdcsfog SD obs,8.606524020940041
+tdcsfog SD null median,2.0747888778896
+daphnet n,8.0
+daphnet share positive,1.0
+daphnet p_het,0.000999000999000999
+daphnet SD obs,14.673452191530371
+daphnet SD null median,1.4289669050055318
+multimodal n,11.0
+multimodal share positive,0.45454545454545453
+multimodal p_het,0.000999000999000999
+multimodal SD obs,13.168140227635567
+multimodal SD null median,2.132627338589904

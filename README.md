@@ -160,6 +160,22 @@ python devcheck_ssl.py eval
 python paper_figures.py 1 2 3 4
 ```
 
+Robustness analyses added in version 1.0.2: p values of the tests against chance from 10,000 surrogates and the Holm families recomputed with them (Table 3), and the Table 4 rows "Five cohorts", "Cohort weighting", "Learner without defog", "Start lead", "Between-participant variation" and "Personal calibration". `devcheck_eqterms.py` is a module read by `devcheck_fivecohort.py` and `devcheck_cueon_range.py`. `devcheck_het.py` uses the conservative null (deviations of each seed pooled); with `set NULL=indep` it uses a null with independent seeds instead and writes `participant_variation_indep.csv`. `devcheck_personal.py` reads the scores of controller A written by `devcheck_target.py`.
+
+```bat
+python devcheck_surr10k.py
+python devcheck_surr10k_holm.py
+python devcheck_surr10k_mde.py
+python devcheck_fivecohort.py
+python devcheck_cueon_range.py
+python devcheck_lead.py tdcsfog,daphnet,multimodal 42,1,2,3,4
+python devcheck_lead_summary.py
+python devcheck_het.py
+for %c in (twente tdcsfog) do python devcheck_target.py %c
+for %c in (twente tdcsfog) do python devcheck_personal.py %c
+python devcheck_personal_eval.py
+```
+
 `devcheck_episodes.py` reads the coverage references in `reference_selection/<cohort>/refs_primary.json`, chosen in a first pass before the merged timely rule and the defog label rebuild. They set only the per-episode chance columns of its outputs (`null_det`, `null_tim`), not the FoG types used in Table 1.
 
 ## Where each table and figure comes from
@@ -170,7 +186,7 @@ python paper_figures.py 1 2 3 4
 | Table 2, conventional performance | `devcheck_anchor.py` | `results_devcheck/controllers/conventional_anchor_seed42.csv` |
 | Table 3, upper part | `devcheck_chancecorr.py run`, then `devcheck_table3.py`; four-cohort column: `devcheck_fig3data.py`, `devcheck_seeds.py` | `results_devcheck/controllers/equal_cueon_chance_corrected_pooled3_table.csv`, `equal_cueon_by_cohort_seed.csv`, `seed_aggregated_decomposition_merged.csv`; per-participant terms: `results_devcheck/chancecorr/` is not shipped (binary); rerun `devcheck_chancecorr.py run` |
 | Table 3, per cohort | `devcheck_chancecorr.py cohort`, `devcheck_fig3data.py` | `results_devcheck/controllers/equal_cueon_chance_corrected_by_cohort.csv`, `equal_cueon_by_cohort_seed.csv` |
-| Table 3, Holm p values | `mx4_reeval.py` (stages `kmerged` and `final`), `mx5_anticipation.py` (stage `final`) | columns on D: `results_mx4/hypotheses_all_cohorts_seed42.csv` (from `results_mx4/<cohort>/hypotheses_seed42_k.csv`); columns on A and H: `results_mx5/hypotheses_all_cohorts_seed42.csv`, `results_mx5/hypotheses_hgb_all_cohorts_seed42.csv` |
+| Table 3, Holm p values | `mx4_reeval.py` (stages `kmerged` and `final`) and `mx5_anticipation.py` (stage `final`) with 1000 surrogates, then `devcheck_surr10k.py` and `devcheck_surr10k_holm.py` (p values of the tests against chance from 10,000 surrogates; expected counts from 1000) | `results_devcheck/surr10k/holm_families_seed42_10000.csv` (column `p_holm_10000`; per cohort: `results_devcheck/surr10k/<cohort>_seed42.csv`); 1000-surrogate files: columns on D `results_mx4/hypotheses_all_cohorts_seed42.csv` (from `results_mx4/<cohort>/hypotheses_seed42_k.csv`), columns on A and H `results_mx5/hypotheses_all_cohorts_seed42.csv`, `results_mx5/hypotheses_hgb_all_cohorts_seed42.csv` |
 | Table 4, seeds | `devcheck_chancecorr.py`, `devcheck_fig3data.py` | `results_devcheck/controllers/equal_cueon_chance_corrected.csv`, `equal_cueon_by_cohort_seed.csv` |
 | Table 4, leave one participant out | `devcheck_lopo_main.py` | `results_devcheck/controllers/lopo_main_claim_pooled3.csv` |
 | Table 4, onset annotation | `devcheck_onset.py`, `devcheck_onsetchance.py` | `results_devcheck/controllers/onset_shift_contrasts_seed42.csv`, `onset_shift_chance_corrected_pooled3.csv` |
@@ -183,15 +199,21 @@ python paper_figures.py 1 2 3 4
 | Table 4, reproducibility | `devcheck_n15.py` | printed comparison of one refitted fold with its saved checkpoint |
 | Table 4, computation | stages 3 to 5 | `results/runtime_summary.csv` |
 | Table 4, hybrid, soft targets, stacking | `devcheck_hybrid2.py`, `devcheck_hybrid2_eval.py`, `devcheck_soft.py`, `devcheck_soft_eval.py`, `devcheck_stack.py`, `devcheck_stack_eval.py` | `results_devcheck/controllers/hybrid2_contrasts_seeds5.csv`, `soft_contrasts_seed42.csv`, `stack_contrasts_dev.csv` |
+| Table 4, five cohorts, cohort weighting, learner without defog | `devcheck_fivecohort.py` | `results_devcheck/robustness/five_cohorts_and_weighting.csv`, `learner_without_defog.csv` |
+| Table 4, start lead | `devcheck_lead.py`, `devcheck_lead_summary.py` | `results_devcheck/robustness/lead_split.csv` |
+| Table 4, between-participant variation | `devcheck_het.py` | `results_devcheck/robustness/participant_variation_corr.csv` (null with independent seeds: `participant_variation_indep.csv`) |
+| Table 4, personal calibration | `devcheck_target.py`, `devcheck_personal.py`, `devcheck_personal_eval.py` | `results_devcheck/twente__personal_inclusion.csv`, `tdcsfog__personal_inclusion.csv`, `results_devcheck/robustness/personal_calibration.csv` |
 | Figure 1 | `paper_figures.py 1` | schematic, no data |
 | Figure 2 | `devcheck_inflation.py`, `devcheck_bca.py`, `paper_figures.py 2` | `results_devcheck/controllers/inflation_seed42.csv`, `bca_intervals.csv` |
 | Figure 3 | `devcheck_fig3data.py`, `devcheck_chancecorr.py`, `devcheck_learnerfd.py`, `devcheck_learnerchance.py`, `devcheck_bca.py`, `paper_figures.py 3` | `results_devcheck/controllers/equal_cueon_by_cohort_seed.csv`, `equal_cueon_chance_corrected_by_cohort.csv`, `equal_cueon_chance_corrected.csv`, `learner_equal_cueon_5seeds.csv`, `learner_above_chance_by_cohort.csv`, `bca_intervals.csv` |
 | Figure 4 | `devcheck_info.py`, `devcheck_bound_all.py`, `devcheck_stride.py`, `devcheck_turn.py`, `devcheck_physio.py`, `devcheck_ssl.py` (MiniRocket and the encoder, panel c), `paper_figures.py 4` | `results_devcheck/<cohort>__bound_all.csv`, `<cohort>__info_bound.csv`, `<cohort>__stride_bound.csv`, `multimodal__turn_bound.csv`, `multimodal__info_bound_physio.csv`, `results_devcheck/ssl/ssl_probe_results.csv` |
 | Results text, learner comparison | `devcheck_learnerfd.py`, `devcheck_bca.py`, `devcheck_learnerchance.py` | `results_devcheck/controllers/learner_equal_cueon_5seeds.csv`, `bca_intervals.csv`, `learner_above_chance_by_cohort.csv` |
+| Results text, minimum detectable difference in FoG-STAR | `devcheck_surr10k_mde.py` | `results_devcheck/surr10k/fogstar_k1_mde_10000.csv` |
+| Discussion, false-delivery rates at a cue-on target of 10% | `devcheck_cueon_range.py` | `results_devcheck/robustness/cueon_target_range.csv` |
 
 ## What can be regenerated
 
-- From the result files in this release alone, without data or checkpoints: Figures 1 to 4 (`paper_figures.py`; PNG and TIFF byte-identical to the submitted figures, PDF identical apart from its creation date), the Holm tables (`mx4_reeval.py final`, `mx5_anticipation.py final`), `devcheck_inflation.py summary`, `devcheck_d_secondary.py` and `devcheck_matchedchance.py`. The numbers in Tables 1 to 4 are taken from the result files listed above; the reproducibility row of Table 4 is a printed comparison.
+- From the result files in this release alone, without data or checkpoints: Figures 1 to 4 (`paper_figures.py`; PNG and TIFF byte-identical to the submitted figures, PDF identical apart from its creation date), the Holm tables (`mx4_reeval.py final`, `mx5_anticipation.py final`, `devcheck_surr10k_holm.py`), `devcheck_inflation.py summary`, `devcheck_d_secondary.py` and `devcheck_matchedchance.py`. The numbers in Tables 1 to 4 are taken from the result files listed above; the reproducibility row of Table 4 is a printed comparison.
 - Everything else needs the six public datasets (DOIs above) and the checkpoints of stages 3 to 5: fitted folds, held-out scores and cues, about 12 GB. The checkpoints are not included because of their size; they are rebuilt by running the commands above. With the checkpoints in place, the stage 6 commands, the `primary`, `secondary`, `kmerged` and `final` stages of `mx4_reeval.py`, the `primary` and `seeds` stages of `mx3_twente.py` and `mx5_anticipation.py final` were rerun for this release, and every table and figure file listed above was regenerated byte-identically, apart from the cases below. No model was refitted for this check, except the single fold of `devcheck_n15.py`; the chance references (stage 3) were not recomputed.
 - Approximate computing time on the Intel Core i7-8750H laptop (12 threads):
 
@@ -207,6 +229,7 @@ python paper_figures.py 1 2 3 4
 
   A full refit therefore takes several days on one laptop of this kind; the seeds were divided between two laptops (see "Computers").
 - Numbers that depend on run time and cannot be reproduced exactly: `results/runtime_summary.csv` and the `runtime_seed*.json` files (Table 4, computation), and the rows "ms per window" in `twente__stride_bound.csv`, `tdcsfog__stride_bound.csv` and `multimodal__turn_bound.csv`.
+- The scripts added in version 1.0.2 were rerun in a separate working folder from the checkpoints, and every result file they write was regenerated byte-identically. `devcheck_target.py` and `devcheck_personal.py` were not rerun; `devcheck_personal_eval.py` was rerun from their saved scores. The score and surrogate files of `devcheck_lead.py`, `devcheck_het.py` and `devcheck_personal.py` (`.npz`, `.npy`) are not shipped (binary).
 - The `runtime_seed*.json` files written by stages 3 to 5 are not included because they record machine details; the run times are summarised in the manuscript (Table 4).
 - `devcheck_screen_defog.py` repeats the screening bound that set the cohorts of the pooled tests for defog with the rebuilt labels (`results_precheck_chance/B1_bounds_defog_rebuilt_labels.csv`, and `B1_bounds_defog_rebuilt_labels_patientboot.csv` with a participant bootstrap). It reads the window features of the original screening from `results_mx2_external/cache_defog/cache_Trunk.pkl` when that file is present (not shipped) and otherwise extracts them from the converted files. Extracted again, the features differ in about 2% of windows (minimum, maximum and harmonic mean), and the 1–2 s rows change slightly; the lower 95% limit of D stays 0 in both files.
 - Differences below the printed precision when rerun: six files (`equal_cueon_by_cohort_seed.csv`, `seed_aggregated_decomposition_merged.csv`, `equal_cueon_chance_corrected_by_cohort.csv`, `hybrid2_contrasts_seeds5.csv`, `soft_contrasts_seed42.csv`, `stack_contrasts_dev.csv`) differ by about 1e-14; `ssl_probe_results.csv` (PyTorch) by at most 8e-5; `tdcsfog__info_bound.csv`, computed with NumPy 1.19.2, shifts in the bootstrap limits and in the shuffled-null rows, while the net gain shown in Figure 4b is unchanged (0.02 [-0.12, 0.16]). Figure 4 drawn from rerun files therefore differs slightly from the submitted figure; drawn from the shipped files it is identical.
