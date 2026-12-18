@@ -7,10 +7,10 @@ authors:
     given-names: "Doaa Y."
     affiliation: "Biomedical Engineering Department, Capital University (Formerly Helwan University), Cairo, Egypt"
 license: MIT
-version: "1.0.2"
+version: "1.0.3"
 doi: "10.5281/zenodo.25301688"
 repository-code: "https://github.com/Gameel2026/fog-anticipatory-cueing-evaluation"
-date-released: "2026-12-17"
+date-released: "2026-12-18"
 keywords:
   - "freezing of gait"
   - "Parkinson's disease"
