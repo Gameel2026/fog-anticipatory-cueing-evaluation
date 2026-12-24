@@ -4,8 +4,8 @@ import numpy as np
 import pandas as pd
 from scipy.signal import resample_poly
 
-ROOT = r"D:\New research fog work\kaggle_fog\Competition Dataset"
-OUT = r"D:\New research fog work\kaggle_fog\daphnet_format"     
+ROOT = os.path.join(os.environ.get("FOG_KAGGLE", "kaggle_fog"), "Competition Dataset")
+OUT = os.path.join(os.environ.get("FOG_KAGGLE", "kaggle_fog"), "daphnet_format")     
 DRY_RUN = False
 INCLUDE_NOTYPE = True          
 FS_OUT, PRE_SEC = 64, 4.0

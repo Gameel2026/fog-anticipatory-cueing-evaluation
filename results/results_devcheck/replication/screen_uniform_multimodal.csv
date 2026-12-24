@@ -1,0 +1,2 @@
+cohort,participants,pairs,pairs before cap,D,subsample_lo,subsample_hi,bootstrap_lo,bootstrap_hi,null95,rule subsample,rule bootstrap
+multimodal,11,726,726,0.16115702479338845,0.12605042016806722,0.1918063314711359,0.09388062871707736,0.2447468867209254,0.03174931129476586,True,True

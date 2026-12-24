@@ -1,0 +1,5 @@
+cohort,sensor,pairs,patients,D,D_sub_low,D_sub_high,null_D_mean,null_D_95th,p_perm,best_bacc_lower,best_bacc_upper,loso_bacc_logistic,loso_bacc_rf,window_set,features,lower limit above null 95th
+ABC turning in place,,138,23,0.0217,0.0,0.1578,0.0236,0.0873,0.373134328358209,0.511,0.574,0.594,0.587,lead 0.5 s,72,False
+ABC turning in place,,378,23,0.082,0.0,0.15,0.0143,0.0661,0.01990049751243781,0.541,0.643,0.554,0.569,lead 1-2 s,72,False
+ABC turning in place,,417,23,0.0,0.0,0.0412,0.0122,0.0554,1.0,0.5,0.5,0.458,0.483,lead 2.5-4 s,72,False
+ABC turning in place,,1200,23,0.1475,0.0736,0.2133,0.0064,0.0284,0.004975124378109453,0.574,0.692,0.616,0.567,FoG (positive control),72,True

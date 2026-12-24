@@ -1,0 +1,4 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+tdcsfog,"matched, 1-4 s pairs",D [A],0.16687422166874222,0.02660948591606671,0.3071389574214177,0.583-0.704,41,803
+tdcsfog,"unmatched, same participant, 1-4 s pairs",D [A],0.17559153175591527,0.07381101232536708,0.27737205118646346,0.588-0.710,41,803
+tdcsfog,"unmatched, any participant, 1-4 s pairs",D [A],0.186799501867995,0.043478691613719284,0.33012031212227066,0.593-0.716,41,803

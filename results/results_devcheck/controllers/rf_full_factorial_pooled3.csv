@@ -1,0 +1,81 @@
+target,seeds,cohorts,step,measure,est,lo,hi,FD per h,FoG time %
+detection,42,tdcsfog+daphnet+multimodal,level: rf23,"above chance, %",4.174608974937939,1.5037037973114848,6.843025013510278,74.9590026432052,84.48848274958789
+detection,42,tdcsfog+daphnet+multimodal,level: rffull,"above chance, %",4.470780267952985,2.044142585027648,6.920716497571599,61.05480092939327,88.27028608493804
+detection,42,tdcsfog+daphnet+multimodal,level: gb23,"above chance, %",3.9044904365863435,1.5061503165663745,6.409910051590774,74.42161330584686,84.99658254746466
+detection,42,tdcsfog+daphnet+multimodal,level: gbfull,"above chance, %",5.932110119186082,3.4910915935557387,8.372586426904777,60.1634232303735,88.36394715251812
+detection,42,tdcsfog+daphnet+multimodal,"feature set, random forest",false-delivery ratio (BCa),0.8145092487423554,0.7120336671790538,0.8931071788343873,,
+detection,42,tdcsfog+daphnet+multimodal,"feature set, random forest","FoG time under the cue, pp",3.781803335350156,1.7763542227504898,5.787697499144299,,
+detection,42,tdcsfog+daphnet+multimodal,"feature set, random forest","timely starts above chance, pp",0.29617129301504425,-1.8569151973139957,2.4251344416168283,,
+detection,42,tdcsfog+daphnet+multimodal,"feature set, gradient boosting",false-delivery ratio (BCa),0.8084133164800239,0.7195098503854566,0.8783072695346804,,
+detection,42,tdcsfog+daphnet+multimodal,"feature set, gradient boosting","FoG time under the cue, pp",3.367364605053482,1.6459444624569546,4.529486513423842,,
+detection,42,tdcsfog+daphnet+multimodal,"feature set, gradient boosting","timely starts above chance, pp",2.027619682599738,-0.14018920025741125,4.0754408714821935,,
+detection,42,tdcsfog+daphnet+multimodal,"learner, 23 features",false-delivery ratio (BCa),0.9928308899744008,0.9388527951188437,1.049185440684572,,
+detection,42,tdcsfog+daphnet+multimodal,"learner, 23 features","FoG time under the cue, pp",0.5080997978767855,-0.4644615135682566,1.027371007027028,,
+detection,42,tdcsfog+daphnet+multimodal,"learner, 23 features","timely starts above chance, pp",-0.27011853835159594,-1.4802371325724213,1.0491626223409665,,
+detection,42,tdcsfog+daphnet+multimodal,"learner, full feature set",false-delivery ratio (BCa),0.9854003667942415,0.9125361877512389,1.0523714106278361,,
+detection,42,tdcsfog+daphnet+multimodal,"learner, full feature set","FoG time under the cue, pp",0.09366106758011083,-1.7708833395071442,1.0642078972549869,,
+detection,42,tdcsfog+daphnet+multimodal,"learner, full feature set","timely starts above chance, pp",1.4613298512330977,-0.1993481906944962,3.1625528588778358,,
+detection,42,tdcsfog+daphnet+multimodal,"main effect, feature set",false-delivery ratio (BCa),0.8114555582898303,0.7217214278243588,0.8754433706029934,,
+detection,42,tdcsfog+daphnet+multimodal,"main effect, feature set","FoG time under the cue, pp",3.5745839702018185,1.8708864356182366,4.972487220399197,,
+detection,42,tdcsfog+daphnet+multimodal,"main effect, feature set","timely starts above chance, pp",1.161895487807391,-0.7122282690764683,2.966076249095803,,
+detection,42,tdcsfog+daphnet+multimodal,"main effect, learner",false-delivery ratio (BCa),0.9891086508293352,0.9362600155871326,1.0313103807936923,,
+detection,42,tdcsfog+daphnet+multimodal,"main effect, learner","FoG time under the cue, pp",0.30088043272844806,-0.790966013812826,0.8360959518050877,,
+detection,42,tdcsfog+daphnet+multimodal,"main effect, learner","timely starts above chance, pp",0.5956056564407509,-0.4191571975277172,1.6819268286772855,,
+detection,42,tdcsfog+daphnet+multimodal,interaction,false-delivery ratio (BCa),0.9925158219237609,0.9079501907110282,1.070903518790864,,
+detection,42,tdcsfog+daphnet+multimodal,interaction,"FoG time under the cue, pp",-0.41443873029667483,-2.290817413752929,0.8472732174744354,,
+detection,42,tdcsfog+daphnet+multimodal,interaction,"timely starts above chance, pp",1.731448389584694,-0.4253842623321738,3.801125683006657,,
+detection,42,tdcsfog+daphnet+multimodal,"configuration, total",false-delivery ratio (BCa),0.802617712468019,0.6978445071739535,0.8836269531813921,,
+detection,42,tdcsfog+daphnet+multimodal,"configuration, total","FoG time under the cue, pp",3.8754644029302674,1.8365839562679895,5.019231646797718,,
+detection,42,tdcsfog+daphnet+multimodal,"configuration, total","timely starts above chance, pp",1.757501144248142,-0.33933361403509765,3.8529490945325824,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,level: rf23,"above chance, %",3.527662365959065,1.1516868163005536,5.889966716267348,135.87341842817222,68.2346493039161
+pre-FoG,42,tdcsfog+daphnet+multimodal,level: rffull,"above chance, %",3.300611528202208,1.161153180637612,5.4428082911485856,111.24270689949384,67.02078779019446
+pre-FoG,42,tdcsfog+daphnet+multimodal,level: gb23,"above chance, %",3.067988511217667,0.5761566273869054,5.5005225583110136,102.1279223566985,68.9568843744774
+pre-FoG,42,tdcsfog+daphnet+multimodal,level: gbfull,"above chance, %",6.5680488395587995,3.858457239403438,9.238539178352838,83.1612590859885,72.72176074165104
+pre-FoG,42,tdcsfog+daphnet+multimodal,"feature set, random forest",false-delivery ratio (BCa),0.8187231040948671,0.7715684269727597,0.8685100702163944,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"feature set, random forest","FoG time under the cue, pp",-1.213861513721642,-5.424776639047661,3.1864979136616194,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"feature set, random forest","timely starts above chance, pp",-0.22705083775685683,-2.250523147522942,1.8071281059123707,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"feature set, gradient boosting",false-delivery ratio (BCa),0.8142852333325076,0.76290286376965,0.8693407848319886,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"feature set, gradient boosting","FoG time under the cue, pp",3.7648763671736556,-3.234441761783182,7.916053610351855,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"feature set, gradient boosting","timely starts above chance, pp",3.500060328341132,0.44019428975904845,6.567504917190082,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"learner, 23 features",false-delivery ratio (BCa),0.7516401923065418,0.706253819175121,0.7918365142247606,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"learner, 23 features","FoG time under the cue, pp",0.7222350705612884,-2.3049778803723946,2.5143430548467736,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"learner, 23 features","timely starts above chance, pp",-0.4596738547413978,-2.0972467788775777,1.106245877231379,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"learner, full feature set",false-delivery ratio (BCa),0.7475659430071535,0.6892606731858202,0.815378168066457,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"learner, full feature set","FoG time under the cue, pp",5.700972951456585,0.3472717990626876,8.498337731892644,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"learner, full feature set","timely starts above chance, pp",3.267437311356591,1.029534607200918,5.45850342426973,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"main effect, feature set",false-delivery ratio (BCa),0.8165011536137617,0.7747849483094781,0.8545539888101139,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"main effect, feature set","FoG time under the cue, pp",1.275507426726006,-4.0841069302993445,5.111321386070946,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"main effect, feature set","timely starts above chance, pp",1.6365047452921377,-0.5031845929155555,3.77357157673653,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"main effect, learner",false-delivery ratio (BCa),0.7496002996022068,0.7059485672720155,0.7947022452165975,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"main effect, learner","FoG time under the cue, pp",3.211604011008936,-0.41365294378063,5.252961369358417,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"main effect, learner","timely starts above chance, pp",1.4038817283075964,0.14796653781474448,2.6032308860292535,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,interaction,false-delivery ratio (BCa),0.994579521769737,0.9186832120399457,1.0735303649296668,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,interaction,"FoG time under the cue, pp",4.978737880895297,0.005849261388423826,7.282403711864263,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,interaction,"timely starts above chance, pp",3.7271111660979876,0.7734468330595206,6.706944386461374,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"configuration, total",false-delivery ratio (BCa),0.6120495093744233,0.564427872316358,0.6636421460406112,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"configuration, total","FoG time under the cue, pp",4.487111437734944,-3.605409124450995,9.221737182109347,,
+pre-FoG,42,tdcsfog+daphnet+multimodal,"configuration, total","timely starts above chance, pp",3.0403864735997335,0.2815527248723876,5.72922253323707,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,level: rf23,"above chance, %",3.4421273968775323,1.0859206935037629,5.817318147148948,74.67572274236309,84.90032779881113
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,level: gb23,"above chance, %",3.9864323645934148,1.7021902222527798,6.35131911084206,72.86937868424998,85.15473227343423
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,level: gbfull,"above chance, %",6.211569947116689,3.8950405177198646,8.561074872673705,61.38546886507541,88.24298163891653
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"feature set, gradient boosting",false-delivery ratio (BCa),0.8424041754364966,0.7728691888789633,0.8994447443098521,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"feature set, gradient boosting","FoG time under the cue, pp",3.088249365482288,1.5523225259332951,4.382477203690807,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"feature set, gradient boosting","timely starts above chance, pp",2.2251375825232733,0.5504428328280495,3.854643307403652,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"learner, 23 features",false-delivery ratio (BCa),0.9758108259046228,0.9222538306862591,1.0123227380665845,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"learner, 23 features","FoG time under the cue, pp",0.2544044746231233,-0.47722546574773395,0.6753490500527585,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"learner, 23 features","timely starts above chance, pp",0.5443049677158823,-0.27432673506614036,1.4381345834583197,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"configuration, total",false-delivery ratio (BCa),0.8220271141781904,0.7234241420060289,0.8884161889391212,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"configuration, total","FoG time under the cue, pp",3.3426538401054113,1.5535729710499282,4.485489762371229,,
+detection,42+1+2+3+4,tdcsfog+daphnet+multimodal,"configuration, total","timely starts above chance, pp",2.7694425502391553,1.1409897376981555,4.438189655830817,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,level: rf23,"above chance, %",2.951487870172586,0.7729605269675999,5.0680817978023,140.0871191857242,67.8109449526547
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,level: gb23,"above chance, %",2.7707526913746103,0.7102690639292234,4.762353638350787,105.08869166249842,68.96716237544979
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,level: gbfull,"above chance, %",5.8585405891071085,3.2144555207878738,8.469290643587376,83.32185949508518,72.34360598058994
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"feature set, gradient boosting",false-delivery ratio (BCa),0.792871794071627,0.7475326838032416,0.8410857355868063,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"feature set, gradient boosting","FoG time under the cue, pp",3.3764436051401567,-2.057228209493024,7.038287860895388,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"feature set, gradient boosting","timely starts above chance, pp",3.0877878977324973,0.9291661177046254,5.26020224928034,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"learner, 23 features",false-delivery ratio (BCa),0.7501666982185164,0.7153496810198295,0.7854459684117029,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"learner, 23 features","FoG time under the cue, pp",1.1562174227950979,-1.7571480224299936,2.8050778496060627,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"learner, 23 features","timely starts above chance, pp",-0.18073517879797565,-1.3390010121702132,0.9865084811623022,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"configuration, total",false-delivery ratio (BCa),0.5947860158693039,0.5526806344100863,0.642604348762007,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"configuration, total","FoG time under the cue, pp",4.532661027935256,-1.7870493499764837,8.267986628799592,,
+pre-FoG,42+1+2+3+4,tdcsfog+daphnet+multimodal,"configuration, total","timely starts above chance, pp",2.907052718934521,0.6841123381071479,5.153794349540213,,

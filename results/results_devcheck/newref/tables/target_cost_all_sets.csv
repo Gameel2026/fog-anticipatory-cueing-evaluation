@@ -1,0 +1,136 @@
+set,contrast,unnecessary cues/h,FoG time pp
+four laboratory,H - HGB-D,"19.9 [14.7, 26.0]","-17.4 [-23.6, -9.3]"
+four laboratory,A - D*,"41.6 [33.3, 50.9]","-19.3 [-23.8, -13.1]"
+four laboratory,target,"30.7 [24.6, 37.3]","-18.3 [-23.5, -11.4]"
+four laboratory,HGB-D - D*,"-10.4 [-14.6, -6.0]","5.0 [3.4, 8.0]"
+four laboratory,H - A,"-32.1 [-40.3, -24.9]","6.8 [2.9, 9.7]"
+four laboratory,learner,"-21.2 [-25.9, -16.2]","5.9 [3.5, 8.3]"
+four laboratory,ratio of false deliveries HGB-D/D*,"0.85 [0.79, 0.91]",
+four laboratory,ratio of false deliveries H/A,"0.71 [0.66, 0.78]",
+four laboratory,ratio of false deliveries H/HGB-D,"1.34 [1.25, 1.44]",
+original six,H - HGB-D,"19.8 [15.8, 24.5]","-16.1 [-21.7, -10.2]"
+original six,A - D*,"42.7 [36.0, 49.9]","-17.8 [-21.6, -13.2]"
+original six,target,"31.3 [26.3, 36.3]","-16.9 [-21.5, -11.8]"
+original six,HGB-D - D*,"-17.7 [-22.1, -13.0]","5.9 [4.4, 8.3]"
+original six,H - A,"-40.5 [-48.4, -32.7]","7.6 [4.3, 10.1]"
+original six,learner,"-29.1 [-34.2, -23.4]","6.8 [4.8, 9.0]"
+original six,ratio of false deliveries HGB-D/D*,"0.77 [0.72, 0.82]",
+original six,ratio of false deliveries H/A,"0.66 [0.62, 0.72]",
+original six,ratio of false deliveries H/HGB-D,"1.34 [1.27, 1.41]",
+two further,H - HGB-D,"12.1 [-6.4, 31.7]","-15.9 [-33.1, -6.2]"
+two further,A - D*,"26.4 [6.5, 58.5]","-8.8 [-17.4, -1.2]"
+two further,target,"19.2 [2.7, 38.3]","-12.4 [-25.4, -4.7]"
+two further,HGB-D - D*,"-11.1 [-23.3, 7.7]","9.4 [2.9, 18.5]"
+two further,H - A,"-25.4 [-51.0, -7.1]","2.2 [-8.6, 17.3]"
+two further,learner,"-18.2 [-31.4, -6.3]","5.8 [-2.2, 17.9]"
+two further,ratio of false deliveries HGB-D/D*,"0.91 [0.80, 1.07]",
+two further,ratio of false deliveries H/A,"0.83 [0.69, 0.96]",
+two further,ratio of false deliveries H/HGB-D,"1.11 [0.93, 1.30]",
+eight,H - HGB-D,"19.6 [15.4, 24.3]","-16.1 [-21.0, -10.3]"
+eight,A - D*,"42.1 [34.9, 49.5]","-17.2 [-20.5, -12.7]"
+eight,target,"30.8 [25.8, 35.8]","-16.7 [-20.6, -11.6]"
+eight,HGB-D - D*,"-17.4 [-21.8, -12.9]","6.1 [4.5, 8.6]"
+eight,H - A,"-40.0 [-47.5, -32.4]","7.3 [4.1, 9.9]"
+eight,learner,"-28.7 [-33.8, -23.2]","6.7 [4.7, 8.9]"
+eight,ratio of false deliveries HGB-D/D*,"0.77 [0.73, 0.83]",
+eight,ratio of false deliveries H/A,"0.66 [0.63, 0.72]",
+eight,ratio of false deliveries H/HGB-D,"1.33 [1.26, 1.40]",
+three laboratory,H - HGB-D,"21.9 [13.8, 29.3]","-15.9 [-27.2, -6.5]"
+three laboratory,A - D*,"65.4 [44.2, 81.7]","-17.1 [-24.7, -10.5]"
+three laboratory,target,"43.7 [29.7, 54.7]","-16.5 [-25.7, -8.5]"
+three laboratory,HGB-D - D*,"-13.3 [-23.2, -7.4]","3.3 [2.0, 4.6]"
+three laboratory,H - A,"-56.8 [-70.4, -39.0]","4.5 [-0.7, 8.3]"
+three laboratory,learner,"-35.0 [-43.5, -23.6]","3.9 [1.1, 6.3]"
+three laboratory,ratio of false deliveries HGB-D/D*,"0.82 [0.72, 0.89]",
+three laboratory,ratio of false deliveries H/A,"0.59 [0.55, 0.64]",
+three laboratory,ratio of false deliveries H/HGB-D,"1.36 [1.25, 1.49]",
+original five,H - HGB-D,"20.8 [16.1, 25.8]","-14.5 [-22.3, -8.3]"
+original five,A - D*,"56.4 [46.7, 65.3]","-15.6 [-21.0, -11.3]"
+original five,target,"38.6 [32.0, 44.4]","-15.1 [-21.6, -9.9]"
+original five,HGB-D - D*,"-28.7 [-34.4, -22.5]","5.1 [3.7, 8.1]"
+original five,H - A,"-64.3 [-72.8, -53.3]","6.3 [2.3, 9.5]"
+original five,learner,"-46.5 [-52.2, -38.2]","5.7 [3.5, 8.4]"
+original five,ratio of false deliveries HGB-D/D*,"0.68 [0.63, 0.72]",
+original five,ratio of false deliveries H/A,"0.56 [0.53, 0.59]",
+original five,ratio of false deliveries H/HGB-D,"1.35 [1.27, 1.43]",
+seven,H - HGB-D,"20.1 [15.4, 24.7]","-14.6 [-22.2, -8.4]"
+seven,A - D*,"54.1 [44.3, 62.8]","-15.1 [-20.5, -11.2]"
+seven,target,"37.1 [30.8, 42.8]","-14.8 [-21.2, -9.9]"
+seven,HGB-D - D*,"-27.3 [-32.8, -22.0]","5.5 [4.0, 8.4]"
+seven,H - A,"-61.3 [-69.0, -50.6]","6.0 [1.8, 9.2]"
+seven,learner,"-44.3 [-49.9, -36.9]","5.7 [3.2, 8.5]"
+seven,ratio of false deliveries HGB-D/D*,"0.70 [0.65, 0.75]",
+seven,ratio of false deliveries H/A,"0.58 [0.55, 0.61]",
+seven,ratio of false deliveries H/HGB-D,"1.32 [1.24, 1.39]",
+home,H - HGB-D,"18.2 [12.6, 24.3]","-7.8 [-11.7, -4.2]"
+home,A - D*,"48.3 [41.8, 55.1]","-9.6 [-12.6, -6.5]"
+home,target,"33.2 [29.3, 37.6]","-8.7 [-11.7, -5.6]"
+home,HGB-D - D*,"-43.3 [-51.4, -37.1]","9.4 [4.5, 15.9]"
+home,H - A,"-73.4 [-83.6, -63.7]","11.2 [4.8, 18.1]"
+home,learner,"-58.3 [-66.3, -51.8]","10.3 [4.9, 17.0]"
+home,ratio of false deliveries HGB-D/D*,"0.57 [0.51, 0.62]",
+home,ratio of false deliveries H/A,"0.50 [0.45, 0.57]",
+home,ratio of false deliveries H/HGB-D,"1.32 [1.22, 1.42]",
+twente,H - HGB-D,"19.1 [12.5, 27.2]","-20.1 [-26.0, -14.0]"
+twente,A - D*,"32.3 [23.4, 42.6]","-23.1 [-26.4, -18.7]"
+twente,target,"25.7 [18.8, 33.3]","-21.6 [-25.7, -17.3]"
+twente,HGB-D - D*,"-9.3 [-14.1, -4.2]","7.9 [4.4, 13.4]"
+twente,H - A,"-22.5 [-31.5, -14.8]","10.8 [6.4, 15.6]"
+twente,learner,"-15.9 [-20.8, -10.0]","9.3 [5.8, 13.1]"
+twente,ratio of false deliveries HGB-D/D*,"0.86 [0.79, 0.94]",
+twente,ratio of false deliveries H/A,"0.77 [0.70, 0.86]",
+twente,ratio of false deliveries H/HGB-D,"1.34 [1.22, 1.46]",
+tdcsfog,H - HGB-D,"24.9 [14.5, 33.5]","-13.7 [-28.2, -4.9]"
+tdcsfog,A - D*,"94.0 [54.2, 116.4]","-15.7 [-26.0, -9.4]"
+tdcsfog,target,"59.4 [35.5, 74.6]","-14.7 [-27.2, -7.1]"
+tdcsfog,HGB-D - D*,"-9.1 [-15.4, -4.0]","2.7 [0.7, 4.0]"
+tdcsfog,H - A,"-78.2 [-97.0, -44.8]","4.6 [-0.3, 8.4]"
+tdcsfog,learner,"-43.6 [-55.2, -25.4]","3.7 [0.6, 6.0]"
+tdcsfog,ratio of false deliveries HGB-D/D*,"0.88 [0.81, 0.93]",
+tdcsfog,ratio of false deliveries H/A,"0.54 [0.50, 0.57]",
+tdcsfog,ratio of false deliveries H/HGB-D,"1.38 [1.29, 1.50]",
+daphnet,H - HGB-D,"27.8 [11.9, 44.9]","-10.3 [-22.8, -0.1]"
+daphnet,A - D*,"19.3 [0.0, 41.6]","-9.3 [-15.3, -1.1]"
+daphnet,target,"23.6 [8.1, 43.3]","-9.8 [-16.8, -1.2]"
+daphnet,HGB-D - D*,"-30.5 [-69.5, -13.8]","5.0 [-0.2, 12.6]"
+daphnet,H - A,"-22.0 [-44.2, -5.2]","4.0 [-12.7, 15.4]"
+daphnet,learner,"-26.2 [-54.7, -11.2]","4.5 [-5.8, 12.5]"
+daphnet,ratio of false deliveries HGB-D/D*,"0.60 [0.35, 0.78]",
+daphnet,ratio of false deliveries H/A,"0.77 [0.60, 0.94]",
+daphnet,ratio of false deliveries H/HGB-D,"1.62 [1.18, 2.24]",
+multimodal,H - HGB-D,"-2.0 [-21.5, 22.0]","-27.2 [-48.3, -12.4]"
+multimodal,A - D*,"-1.8 [-25.2, 19.6]","-26.2 [-34.7, -14.3]"
+multimodal,target,"-1.9 [-17.5, 17.9]","-26.7 [-39.1, -14.0]"
+multimodal,HGB-D - D*,"-6.7 [-20.6, 11.5]","5.4 [3.6, 10.9]"
+multimodal,H - A,"-6.9 [-26.7, 14.3]","4.4 [-17.7, 15.0]"
+multimodal,learner,"-6.8 [-20.3, 3.9]","4.9 [-6.0, 11.0]"
+multimodal,ratio of false deliveries HGB-D/D*,"0.91 [0.76, 1.18]",
+multimodal,ratio of false deliveries H/A,"0.91 [0.72, 1.29]",
+multimodal,ratio of false deliveries H/HGB-D,"0.97 [0.69, 1.33]",
+fogstar,H - HGB-D,"39.1 [13.7, 72.8]","-34.8 [-44.4, -24.7]"
+fogstar,A - D*,"27.6 [-7.0, 59.2]","-31.0 [-45.9, -20.6]"
+fogstar,target,"33.4 [11.5, 59.8]","-32.9 [-44.0, -23.7]"
+fogstar,HGB-D - D*,"-66.9 [-92.7, -39.8]","11.0 [4.6, 18.0]"
+fogstar,H - A,"-55.4 [-84.7, -26.9]","7.1 [-3.5, 17.2]"
+fogstar,learner,"-61.1 [-82.8, -43.6]","9.1 [2.2, 17.1]"
+fogstar,ratio of false deliveries HGB-D/D*,"0.58 [0.47, 0.71]",
+fogstar,ratio of false deliveries H/A,"0.70 [0.58, 0.86]",
+fogstar,ratio of false deliveries H/HGB-D,"1.42 [1.14, 1.85]",
+stanford,H - HGB-D,"-7.3 [-39.2, 13.0]","-5.5 [-18.5, 0.8]"
+stanford,A - D*,"34.7 [-2.3, 106.4]","-5.4 [-14.3, 9.3]"
+stanford,target,"13.7 [-13.6, 60.4]","-5.4 [-15.6, 3.3]"
+stanford,HGB-D - D*,"-8.3 [-20.8, 12.1]","11.9 [-1.3, 25.0]"
+stanford,H - A,"-50.3 [-102.5, -17.5]","11.8 [-6.0, 29.2]"
+stanford,learner,"-29.3 [-55.4, -8.3]","11.8 [-2.8, 27.0]"
+stanford,ratio of false deliveries HGB-D/D*,"0.91 [0.70, 1.09]",
+stanford,ratio of false deliveries H/A,"0.62 [0.47, 0.84]",
+stanford,ratio of false deliveries H/HGB-D,"0.92 [0.73, 1.26]",
+abc,H - HGB-D,"23.8 [-1.3, 45.1]","-24.5 [-45.4, -10.8]"
+abc,A - D*,"21.3 [0.2, 56.0]","-11.5 [-23.8, -2.6]"
+abc,target,"22.6 [4.0, 41.7]","-18.0 [-34.7, -7.3]"
+abc,HGB-D - D*,"-12.8 [-29.7, 14.3]","7.4 [1.9, 14.8]"
+abc,H - A,"-10.4 [-30.9, 10.0]","-5.6 [-18.1, 3.5]"
+abc,learner,"-11.6 [-25.2, 2.1]","0.9 [-7.9, 8.1]"
+abc,ratio of false deliveries HGB-D/D*,"0.90 [0.79, 1.13]",
+abc,ratio of false deliveries H/A,"0.93 [0.81, 1.07]",
+abc,ratio of false deliveries H/HGB-D,"1.19 [0.98, 1.38]",

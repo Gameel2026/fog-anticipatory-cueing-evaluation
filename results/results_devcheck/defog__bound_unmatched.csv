@@ -1,0 +1,4 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+defog,"matched, 1-4 s pairs",D [A],0.07397260273972603,-0.0750530358378505,0.22299824131730256,0.537-0.636,42,730
+defog,"unmatched, same participant, 1-4 s pairs",D [A],0.2219178082191781,0.05435014497503124,0.3894854714633249,0.611-0.736,42,730
+defog,"unmatched, any participant, 1-4 s pairs",D [A],0.3095890410958904,0.17439678890801244,0.44478129328376836,0.655-0.778,42,730

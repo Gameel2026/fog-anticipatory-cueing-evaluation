@@ -17,7 +17,7 @@ except Exception:
     pass
 OUTD = os.path.join(ROOT, "results_devcheck"); os.makedirs(OUTD, exist_ok=True)
 cohort = sys.argv[1]; SEED = 42; H = 16
-DAPHNET_RAW = os.environ.get("FOG_DAPHNET_RAW", r"D:\Daphnet dataset\dataset")
+DAPHNET_RAW = os.environ.get("FOG_DAPHNET_RAW", os.path.join("daphnet", "dataset"))
 t0 = time.time()
 log = lambda *a: print(f"[{cohort} {time.time() - t0:6.0f}s]", *a, flush=True)
 ORIG_OUT = m4.OUT

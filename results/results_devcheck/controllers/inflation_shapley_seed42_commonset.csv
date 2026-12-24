@@ -1,0 +1,101 @@
+quantity,choice,shapley_pp,share_%,conventional_pp,ours_pp,inflation_pp,cohorts,value_pp
+H - D*,restart rule,1.3101335170679185,21.20006744141973,6.0418648905804,-0.1379905305784919,6.179855421158892,tdcsfog defog daphnet,
+H - D*,timely rule,0.4784607616112242,7.74226464866875,6.0418648905804,-0.1379905305784919,6.179855421158892,tdcsfog defog daphnet,
+H - D*,operating point,1.355860801835182,21.940008453804914,6.0418648905804,-0.1379905305784919,6.179855421158892,tdcsfog defog daphnet,
+H - D*,chance reference,3.0354003406445673,49.11765945610661,6.0418648905804,-0.1379905305784919,6.179855421158892,tdcsfog defog daphnet,
+H - D*,subset: none,,,,,,,6.0418648905804
+H - D*,subset: restart rule,,,,,,,4.424357754519505
+H - D*,subset: timely rule,,,,,,,6.0418648905804
+H - D*,subset: operating point,,,,,,,2.618945673042605
+H - D*,subset: chance reference,,,,,,,1.3572787821122738
+H - D*,"subset: restart rule, timely rule",,,,,,,1.0466222645099905
+H - D*,"subset: restart rule, operating point",,,,,,,2.5620400425994436
+H - D*,"subset: restart rule, chance reference",,,,,,,0.7226450999048529
+H - D*,"subset: timely rule, operating point",,,,,,,2.618945673042605
+H - D*,"subset: timely rule, chance reference",,,,,,,1.2202664129400569
+H - D*,"subset: operating point, chance reference",,,,,,,0.6748760324204126
+H - D*,"subset: restart rule, timely rule, operating point",,,,,,,1.8805597240041072
+H - D*,"subset: restart rule, timely rule, chance reference",,,,,,,-0.27735490009514724
+H - D*,"subset: restart rule, operating point, chance reference",,,,,,,0.028350497985870325
+H - D*,"subset: timely rule, operating point, chance reference",,,,,,,0.628598156555876
+H - D*,"subset: restart rule, timely rule, operating point, chance reference",,,,,,,-0.1379905305784919
+H,restart rule,8.452669307733283,23.610227790891226,37.868696479543296,2.067816527871239,35.80087995167206,tdcsfog defog daphnet,
+H,timely rule,1.0350507202504793,2.891132066160675,37.868696479543296,2.067816527871239,35.80087995167206,tdcsfog defog daphnet,
+H,operating point,6.497920131358631,18.150168767165038,37.868696479543296,2.067816527871239,35.80087995167206,tdcsfog defog daphnet,
+H,chance reference,19.81523979232966,55.34847137578304,37.868696479543296,2.067816527871239,35.80087995167206,tdcsfog defog daphnet,
+H,subset: none,,,,,,,37.868696479543296
+H,subset: restart rule,,,,,,,20.647002854424358
+H,subset: timely rule,,,,,,,37.868696479543296
+H,subset: operating point,,,,,,,20.39766225903489
+H,subset: chance reference,,,,,,,5.8482397716460515
+H,"subset: restart rule, timely rule",,,,,,,13.510941960038059
+H,"subset: restart rule, operating point",,,,,,,15.82451876515479
+H,"subset: restart rule, chance reference",,,,,,,3.661274976213131
+H,"subset: timely rule, operating point",,,,,,,20.39766225903489
+H,"subset: timely rule, chance reference",,,,,,,5.851094196003805
+H,"subset: operating point, chance reference",,,,,,,4.23821947222784
+H,"subset: restart rule, timely rule, operating point",,,,,,,13.904433614257197
+H,"subset: restart rule, timely rule, chance reference",,,,,,,1.856803044719315
+H,"subset: restart rule, operating point, chance reference",,,,,,,2.5888779912328808
+H,"subset: timely rule, operating point, chance reference",,,,,,,4.238558771726969
+H,"subset: restart rule, timely rule, operating point, chance reference",,,,,,,2.067816527871239
+A,restart rule,4.196032490210232,13.61396559492102,33.5394862036156,2.7179562022789483,30.821530001336654,tdcsfog defog daphnet,
+A,timely rule,1.072876860690462,3.480933167963868,33.5394862036156,2.7179562022789483,30.821530001336654,tdcsfog defog daphnet,
+A,operating point,8.281669795349002,26.869755638314665,33.5394862036156,2.7179562022789483,30.821530001336654,tdcsfog defog daphnet,
+A,chance reference,17.27095085508696,56.03534559880045,33.5394862036156,2.7179562022789483,30.821530001336654,tdcsfog defog daphnet,
+A,subset: none,,,,,,,33.5394862036156
+A,subset: restart rule,,,,,,,23.120837297811608
+A,subset: timely rule,,,,,,,33.5394862036156
+A,subset: operating point,,,,,,,13.342130975115099
+A,subset: chance reference,,,,,,,5.490485252140817
+A,"subset: restart rule, timely rule",,,,,,,14.795432921027592
+A,"subset: restart rule, operating point",,,,,,,13.958295392929218
+A,"subset: restart rule, chance reference",,,,,,,5.165080875356803
+A,"subset: timely rule, operating point",,,,,,,13.342130975115099
+A,"subset: timely rule, chance reference",,,,,,,5.629876308277829
+A,"subset: operating point, chance reference",,,,,,,1.9793727228439153
+A,"subset: restart rule, timely rule, operating point",,,,,,,13.067554205614204
+A,"subset: restart rule, timely rule, chance reference",,,,,,,2.2040913415794487
+A,"subset: restart rule, operating point, chance reference",,,,,,,3.0188883228704824
+A,"subset: timely rule, operating point, chance reference",,,,,,,2.0453907980723467
+A,"subset: restart rule, timely rule, operating point, chance reference",,,,,,,2.7179562022789483
+HGB-D,restart rule,9.948395696360366,29.51364189018815,36.01332064700286,2.3055331317395367,33.70778751526332,tdcsfog defog daphnet,
+HGB-D,timely rule,0.5495170998311176,1.6302378184337647,36.01332064700286,2.3055331317395367,33.70778751526332,tdcsfog defog daphnet,
+HGB-D,operating point,5.696006546980447,16.8981916846403,36.01332064700286,2.3055331317395367,33.70778751526332,tdcsfog defog daphnet,
+HGB-D,chance reference,17.51386817209139,51.95792860673779,36.01332064700286,2.3055331317395367,33.70778751526332,tdcsfog defog daphnet,
+HGB-D,subset: none,,,,,,,36.01332064700286
+HGB-D,subset: restart rule,,,,,,,15.176022835394862
+HGB-D,subset: timely rule,,,,,,,36.01332064700286
+HGB-D,subset: operating point,,,,,,,21.357734873505553
+HGB-D,subset: chance reference,,,,,,,7.034728829686015
+HGB-D,"subset: restart rule, timely rule",,,,,,,12.131303520456708
+HGB-D,"subset: restart rule, operating point",,,,,,,13.819322357598013
+HGB-D,"subset: restart rule, chance reference",,,,,,,3.2797335870599436
+HGB-D,"subset: timely rule, operating point",,,,,,,21.357734873505553
+HGB-D,"subset: timely rule, chance reference",,,,,,,7.039961941008564
+HGB-D,"subset: operating point, chance reference",,,,,,,4.315459704647123
+HGB-D,"subset: restart rule, timely rule, operating point",,,,,,,11.573924621289757
+HGB-D,"subset: restart rule, timely rule, chance reference",,,,,,,2.872026641294006
+HGB-D,"subset: restart rule, operating point, chance reference",,,,,,,2.6063857729533866
+HGB-D,"subset: timely rule, operating point, chance reference",,,,,,,4.316403316005059
+HGB-D,"subset: restart rule, timely rule, operating point, chance reference",,,,,,,2.3055331317395367
+D*,restart rule,7.142535790665365,24.11306125926775,31.826831588962893,2.2058070584497305,29.62102453051316,tdcsfog defog daphnet,
+D*,timely rule,0.556589958639255,1.879036824218897,31.826831588962893,2.2058070584497305,29.62102453051316,tdcsfog defog daphnet,
+D*,operating point,5.142059329523447,17.35949181712644,31.826831588962893,2.2058070584497305,29.62102453051316,tdcsfog defog daphnet,
+D*,chance reference,16.779839451685095,56.64841009938692,31.826831588962893,2.2058070584497305,29.62102453051316,tdcsfog defog daphnet,
+D*,subset: none,,,,,,,31.826831588962893
+D*,subset: restart rule,,,,,,,16.222645099904852
+D*,subset: timely rule,,,,,,,31.826831588962893
+D*,subset: operating point,,,,,,,17.77871658599229
+D*,subset: chance reference,,,,,,,4.490960989533777
+D*,"subset: restart rule, timely rule",,,,,,,12.464319695528069
+D*,"subset: restart rule, operating point",,,,,,,13.262478722555345
+D*,"subset: restart rule, chance reference",,,,,,,2.9386298763082777
+D*,"subset: timely rule, operating point",,,,,,,17.77871658599229
+D*,"subset: timely rule, chance reference",,,,,,,4.630827783063748
+D*,"subset: operating point, chance reference",,,,,,,3.5633434398074275
+D*,"subset: restart rule, timely rule, operating point",,,,,,,12.023873890253089
+D*,"subset: restart rule, timely rule, chance reference",,,,,,,2.1341579448144627
+D*,"subset: restart rule, operating point, chance reference",,,,,,,2.5605274932470112
+D*,"subset: timely rule, operating point, chance reference",,,,,,,3.6099606151710932
+D*,"subset: restart rule, timely rule, operating point, chance reference",,,,,,,2.2058070584497305

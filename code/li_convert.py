@@ -6,8 +6,8 @@ from scipy.signal import resample_poly
 from li_io import read_task, subject_from_folder, EXPECTED_COLS, LI_IO_VERSION
 print("li_io version:", LI_IO_VERSION)
 
-LI_ROOT = r"D:\New research fog work\Multimodal dataset 2021\r8gmbtv7w2-3\Filtered Data"          
-OUT_ROOT = r"D:\Li2021\daphnet_format"   
+LI_ROOT = os.environ.get("FOG_LI_RAW", os.path.join("multimodal", "Filtered Data"))          
+OUT_ROOT = os.path.join("multimodal", "daphnet_format")   
 
 REQUIRE = {"shank": ("ank",), "trunk": ("tr",), "shankwaist": ("ank", "tr")}
 

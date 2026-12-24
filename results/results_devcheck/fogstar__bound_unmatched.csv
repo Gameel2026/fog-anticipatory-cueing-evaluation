@@ -1,0 +1,4 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+fogstar,"matched, 1-4 s pairs",D [A],0.05454545454545453,-0.1579626726612987,0.2670535817522078,0.527-0.617,14,55
+fogstar,"unmatched, same participant, 1-4 s pairs",D [A],0.14545454545454545,-0.0664830247979116,0.35739211570700247,0.573-0.691,14,55
+fogstar,"unmatched, any participant, 1-4 s pairs",D [A],0.23636363636363633,-0.10291464429436964,0.5756419170216422,0.618-0.743,14,55

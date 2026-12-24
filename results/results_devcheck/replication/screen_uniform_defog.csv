@@ -1,0 +1,2 @@
+cohort,participants,pairs,pairs before cap,D,subsample_lo,subsample_hi,bootstrap_lo,bootstrap_hi,null95,rule subsample,rule bootstrap
+defog,43,1200,1845,0.007499999999999951,0.0,0.036577570410587054,0.0,0.05679381478879822,0.02924999999999998,False,False

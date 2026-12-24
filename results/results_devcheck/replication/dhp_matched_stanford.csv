@@ -1,0 +1,2 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs,"pair AUC, two halves"
+stanford,"bound, 1-4 s pairs",D [A],0.13661202185792348,-0.024921110143138747,0.2981451538589857,0.568-0.685,7,183,0.535017984358028

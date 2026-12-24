@@ -1,0 +1,2 @@
+cohort,participants,pairs,pairs before cap,D,subsample_lo,subsample_hi,bootstrap_lo,bootstrap_hi,null95,rule subsample,rule bootstrap
+abc,23,378,378,0.08201058201058198,0.0,0.1424957303596544,0.0,0.1979193280722072,0.053042328042327995,False,False

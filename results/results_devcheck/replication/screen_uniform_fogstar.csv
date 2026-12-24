@@ -1,0 +1,2 @@
+cohort,participants,pairs,pairs before cap,D,subsample_lo,subsample_hi,bootstrap_lo,bootstrap_hi,null95,rule subsample,rule bootstrap
+fogstar,16,274,274,0.06934306569343063,0.03584388185654007,0.14220183486238536,0.0,0.19416456447544148,0.06587591240875909,False,False

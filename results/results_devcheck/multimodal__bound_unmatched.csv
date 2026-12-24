@@ -1,0 +1,4 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+multimodal,"matched, 1-4 s pairs",D [A],0.16600790513834,-0.04053053044017657,0.37254634071685655,0.583-0.704,11,253
+multimodal,"unmatched, same participant, 1-4 s pairs",D [A],0.16600790513833993,-0.01021943235952083,0.3422352426362007,0.583-0.704,11,253
+multimodal,"unmatched, any participant, 1-4 s pairs",D [A],0.30039525691699603,0.12350377152470329,0.4772867423092888,0.650-0.774,11,253

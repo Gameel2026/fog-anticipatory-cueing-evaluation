@@ -7,22 +7,22 @@
       "affiliation": "Biomedical Engineering Department, Capital University (Formerly Helwan University), Cairo, Egypt"
     }
   ],
-  "description": "Analysis code and result tables for the manuscript \"Most apparent anticipation of freezing of gait by wearable cue controllers arises from evaluation choices: a six-cohort study with validated chance references\". Code is licensed under MIT; the result tables under results/ are licensed under CC BY 4.0 (see LICENSE-data). No participant data are included.",
+  "description": "Analysis code and result tables for the manuscript \"Published scoring rules for freezing of gait prediction mostly reward cueing time and provoking situations rather than the approach of an episode: a multi-cohort study\". Code is licensed under MIT; the result tables under results/ are licensed under CC BY 4.0 (see LICENSE-data). No participant data are included.",
   "license": "MIT",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "keywords": [
     "freezing of gait",
     "Parkinson's disease",
     "on-demand cueing",
     "wearable sensors",
     "prediction",
-    "surrogate testing",
+    "matched control times",
     "machine learning",
     "evaluation methodology"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/Gameel2026/fog-anticipatory-cueing-evaluation/tree/v1.0.3",
+      "identifier": "https://github.com/Gameel2026/fog-anticipatory-cueing-evaluation/tree/v1.0.4",
       "relation": "isSupplementTo",
       "scheme": "url"
     }

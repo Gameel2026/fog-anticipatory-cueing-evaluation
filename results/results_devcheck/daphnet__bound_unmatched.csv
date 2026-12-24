@@ -1,0 +1,4 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs
+daphnet,"matched, 1-4 s pairs",D [A],0.2542372881355932,0.012521193582877177,0.49595338268830924,0.627-0.752,8,236
+daphnet,"unmatched, same participant, 1-4 s pairs",D [A],0.2966101694915254,0.11873190268711262,0.4744884362959382,0.648-0.772,8,236
+daphnet,"unmatched, any participant, 1-4 s pairs",D [A],0.4025423728813559,0.23398719336612578,0.571097552396586,0.701-0.817,8,236

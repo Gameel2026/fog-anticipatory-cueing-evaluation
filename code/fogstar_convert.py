@@ -4,8 +4,8 @@ import numpy as np
 import pandas as pd
 from scipy.signal import resample_poly
 
-CSV = r"D:\New research fog work\FoG STAR\sensor_data.csv"          
-FOGSTAR_OUT = r"D:\FoG-STAR\daphnet_format"     
+CSV = os.path.join("FoG STAR", "sensor_data.csv")          
+FOGSTAR_OUT = os.path.join("FoG STAR", "daphnet_format")     
 DRY_RUN = False
 FS_IN, FS_OUT, UP, DOWN = 60, 64, 16, 15
 GUARD = 10                                     

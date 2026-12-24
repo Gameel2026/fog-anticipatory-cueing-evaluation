@@ -1,0 +1,2 @@
+cohort,analysis,quantity,estimate,lo,hi,bacc bound,patients,pairs,"pair AUC, two halves"
+abc,"bound, 1-4 s pairs",D [A],0.10563380281690143,-0.15525117109722425,0.3665187767310271,0.553-0.663,23,142,0.465739224952741

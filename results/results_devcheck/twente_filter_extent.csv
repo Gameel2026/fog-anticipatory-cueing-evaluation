@@ -1,0 +1,15 @@
+filter,quantity,seconds,share
+"3rd-order Butterworth 0.3-15 Hz, causal",past extent holding 90% of |h|,1.6833333333333333,
+"3rd-order Butterworth 0.3-15 Hz, causal",past extent holding 90% of h^2,0.06666666666666667,
+"3rd-order Butterworth 0.3-15 Hz, causal",past extent holding 95% of |h|,2.316666666666667,
+"3rd-order Butterworth 0.3-15 Hz, causal",past extent holding 95% of h^2,0.18333333333333332,
+"3rd-order Butterworth 0.3-15 Hz, causal",past extent holding 99% of |h|,4.033333333333333,
+"3rd-order Butterworth 0.3-15 Hz, causal",past extent holding 99% of h^2,0.48333333333333334,
+"same filter, forward-backward (zero-phase)",future extent holding 90% of the future |kernel|,1.3333333333333333,
+"same filter, forward-backward (zero-phase)",future extent holding 95% of the future |kernel|,2.4,
+"same filter, forward-backward (zero-phase)",future extent holding 99% of the future |kernel|,4.183333333333334,
+"same filter, forward-backward (zero-phase)",share of |kernel| at future lags beyond 0.5 s,,0.14137394621263075
+"same filter, forward-backward (zero-phase)",share of |kernel| at future lags beyond 1.0 s,,0.0642522173177566
+"same filter, forward-backward (zero-phase)",share of |kernel| at future lags beyond 2.0 s,,0.02988736134904953
+"same filter, forward-backward (zero-phase)",share of |kernel| at future lags beyond 4.0 s,,0.004955359991339204
+"same filter, forward-backward (zero-phase)",share of |kernel| at future lags,,0.40240778742137245

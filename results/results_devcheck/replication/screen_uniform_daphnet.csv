@@ -1,0 +1,2 @@
+cohort,participants,pairs,pairs before cap,D,subsample_lo,subsample_hi,bootstrap_lo,bootstrap_hi,null95,rule subsample,rule bootstrap
+daphnet,8,560,560,0.37857142857142856,0.2827763496143959,0.4365079365079365,0.24695519850844486,0.5021560123045272,0.051875000000000004,True,True

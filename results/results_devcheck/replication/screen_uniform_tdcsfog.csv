@@ -1,0 +1,2 @@
+cohort,participants,pairs,pairs before cap,D,subsample_lo,subsample_hi,bootstrap_lo,bootstrap_hi,null95,rule subsample,rule bootstrap
+tdcsfog,41,1200,2276,0.1283333333333333,0.09693609544067322,0.17347336369313054,0.09305873450820255,0.19896414448719832,0.03179166666666658,True,True

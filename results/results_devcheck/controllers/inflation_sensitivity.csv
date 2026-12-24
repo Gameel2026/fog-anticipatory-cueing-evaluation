@@ -1,0 +1,41 @@
+seeds,match within common range,cohort set,cohorts,stage,controller,est,lo,hi
+seed 42,range,cohorts entering every seed,tdcsfog defog multimodal daphnet,Matched FD,H,13.822743903560934,12.07332190147915,15.857144721048053
+seed 42,range,cohorts entering every seed,tdcsfog defog multimodal daphnet,Matched FD,H - D*,1.943068938296214,-0.33584809274301086,4.510880706272256
+seed 42,range,cohorts entering every seed,tdcsfog defog multimodal daphnet,Validated chance reference subtracted (ours),H,2.135759566106542,0.44504189098064173,3.969123080753319
+seed 42,range,cohorts entering every seed,tdcsfog defog multimodal daphnet,Validated chance reference subtracted (ours),H - D*,0.25378130025276174,-1.771446301772738,2.5556195112686453
+seed 42,range,without tdcsfog,defog multimodal daphnet,Matched FD,H,11.493854529791399,9.781134580197492,14.247160035384221
+seed 42,range,without tdcsfog,defog multimodal daphnet,Matched FD,H - D*,0.4793530537812074,-1.8828576566557165,3.126603780932766
+seed 42,range,without tdcsfog,defog multimodal daphnet,Validated chance reference subtracted (ours),H,1.0190720095406989,-0.9751465339550324,4.001605597230465
+seed 42,range,without tdcsfog,defog multimodal daphnet,Validated chance reference subtracted (ours),H - D*,0.0304691191437664,-2.235042430632574,2.7194679298387117
+seed 42,low end,cohorts entering every seed,tdcsfog defog multimodal daphnet,Matched FD,H,13.510438211582764,11.844881462491472,15.433099078930763
+seed 42,low end,cohorts entering every seed,tdcsfog defog multimodal daphnet,Matched FD,H - D*,2.5909839980109033,0.3949286211204209,5.022098534799886
+seed 42,low end,cohorts entering every seed,tdcsfog defog multimodal daphnet,Validated chance reference subtracted (ours),H,2.1343700134289363,0.5312777986540221,3.8599869036039016
+seed 42,low end,cohorts entering every seed,tdcsfog defog multimodal daphnet,Validated chance reference subtracted (ours),H - D*,0.6666113017486561,-1.3334755252039032,2.7555381881678302
+seed 42,midpoint,cohorts entering every seed,tdcsfog defog multimodal daphnet,Matched FD,H,13.781101743377546,12.064254948972065,15.820593710630872
+seed 42,midpoint,cohorts entering every seed,tdcsfog defog multimodal daphnet,Matched FD,H - D*,1.8836501316402212,-0.38690104521469965,4.481716491740097
+seed 42,midpoint,cohorts entering every seed,tdcsfog defog multimodal daphnet,Validated chance reference subtracted (ours),H,2.0684269940136315,0.42115548348940285,3.9780343250946553
+seed 42,midpoint,cohorts entering every seed,tdcsfog defog multimodal daphnet,Validated chance reference subtracted (ours),H - D*,0.2132184626146241,-1.8354158327186954,2.409026157244056
+seed 42,high end,cohorts entering every seed,tdcsfog defog multimodal daphnet,Matched FD,H,14.255881251888491,12.445294854598417,16.598886738204037
+seed 42,high end,cohorts entering every seed,tdcsfog defog multimodal daphnet,Matched FD,H - D*,1.470212773878591,-0.9618200766222303,4.443872654962779
+seed 42,high end,cohorts entering every seed,tdcsfog defog multimodal daphnet,Validated chance reference subtracted (ours),H,2.3250077277651378,0.5412301619105526,4.5190779938779
+seed 42,high end,cohorts entering every seed,tdcsfog defog multimodal daphnet,Validated chance reference subtracted (ours),H - D*,-0.07833888150526493,-2.212907019861728,2.6322947182709324
+five seeds,range,cohorts entering every seed,tdcsfog defog daphnet,Matched FD,H,14.326181478816503,12.850166920650013,16.14941441927141
+five seeds,range,cohorts entering every seed,tdcsfog defog daphnet,Matched FD,H - D*,2.5931739715283912,0.7072690901801287,4.8649952266408905
+five seeds,range,cohorts entering every seed,tdcsfog defog daphnet,Validated chance reference subtracted (ours),H,2.4902945227519244,0.9442645427745895,4.192156500883946
+five seeds,range,cohorts entering every seed,tdcsfog defog daphnet,Validated chance reference subtracted (ours),H - D*,0.6244564316273762,-1.0232842377876645,2.3986717772301853
+five seeds,range,without tdcsfog,defog daphnet,Matched FD,H,11.280884711176085,9.774299811846532,13.132708117557206
+five seeds,range,without tdcsfog,defog daphnet,Matched FD,H - D*,0.11901398892514864,-1.6616860384141723,2.2605711433884856
+five seeds,range,without tdcsfog,defog daphnet,Validated chance reference subtracted (ours),H,0.9082774250473359,-1.1303302888461308,3.200415769400445
+five seeds,range,without tdcsfog,defog daphnet,Validated chance reference subtracted (ours),H - D*,-0.38512177110502865,-2.0221918513119013,1.5319559867116668
+five seeds,low end,cohorts entering every seed,tdcsfog defog daphnet,Matched FD,H,13.937177786119191,12.445610564025243,15.875843037966058
+five seeds,low end,cohorts entering every seed,tdcsfog defog daphnet,Matched FD,H - D*,2.8363500211197477,0.9495633189195204,5.096114880471875
+five seeds,low end,cohorts entering every seed,tdcsfog defog daphnet,Validated chance reference subtracted (ours),H,2.375914637997326,0.8771824418599157,4.013603903971092
+five seeds,low end,cohorts entering every seed,tdcsfog defog daphnet,Validated chance reference subtracted (ours),H - D*,0.7587575492799326,-0.9114338977156843,2.493301566013523
+five seeds,midpoint,cohorts entering every seed,tdcsfog defog daphnet,Matched FD,H,14.354690419531384,12.878567411620072,16.186400600823372
+five seeds,midpoint,cohorts entering every seed,tdcsfog defog daphnet,Matched FD,H - D*,2.585811883397557,0.6849958712644175,4.883591479892397
+five seeds,midpoint,cohorts entering every seed,tdcsfog defog daphnet,Validated chance reference subtracted (ours),H,2.5075933286909255,0.9626312141650564,4.23045734740165
+five seeds,midpoint,cohorts entering every seed,tdcsfog defog daphnet,Validated chance reference subtracted (ours),H - D*,0.6407775487505298,-1.0201940812114603,2.4276960227441267
+five seeds,high end,cohorts entering every seed,tdcsfog defog daphnet,Matched FD,H,14.579895264964735,13.070856238193747,16.371544727603386
+five seeds,high end,cohorts entering every seed,tdcsfog defog daphnet,Matched FD,H - D*,2.3206022352631583,0.432983174528545,4.661750170729341
+five seeds,high end,cohorts entering every seed,tdcsfog defog daphnet,Validated chance reference subtracted (ours),H,2.525507411944395,0.9869073598290264,4.32358824720836
+five seeds,high end,cohorts entering every seed,tdcsfog defog daphnet,Validated chance reference subtracted (ours),H - D*,0.4043445914149432,-1.252883405479018,2.219951256124216

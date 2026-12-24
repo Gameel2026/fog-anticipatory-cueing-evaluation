@@ -1,0 +1,89 @@
+set,decrease,quantity,est,lo,hi
+"original, all that enter",single cue runs to merged deliveries,H,8.108539505187549,6.92793780347574,9.58938966771901
+"original, all that enter",single cue runs to merged deliveries,H - D*,4.429369513168396,3.0566500331730038,5.873832046764526
+"original, all that enter",single cue runs to chance subtracted,H,17.740981120869872,16.28017079792613,19.412200495080754
+"original, all that enter",single cue runs to chance subtracted,H - D*,3.10784492686937,0.5914966614071311,5.348587814816712
+"original, all that enter",merged deliveries to matched false deliveries,H,-0.2601864911549657,-1.6301469272956302,1.109842406697394
+"original, all that enter",merged deliveries to matched false deliveries,H - D*,-2.1360523625336305,-3.5737457442456213,-0.7378250333368725
+"original, all that enter",matched false deliveries to chance subtracted,H,9.892628106837288,8.850555907352202,11.059673409826345
+"original, all that enter",matched false deliveries to chance subtracted,H - D*,0.814527776234605,-0.7747234226690948,2.145322400456921
+"original five, to merged",single cue runs to merged deliveries,H,8.108539505187549,6.92793780347574,9.58938966771901
+"original five, to merged",single cue runs to merged deliveries,H - D*,4.429369513168396,3.0566500331730038,5.873832046764526
+"original five, to merged",single cue runs to chance subtracted,H,17.740981120869872,16.28017079792613,19.412200495080754
+"original five, to merged",single cue runs to chance subtracted,H - D*,3.10784492686937,0.5914966614071311,5.348587814816712
+"original five, to merged",merged deliveries to matched false deliveries,H,-0.2601864911549657,-1.6301469272956302,1.109842406697394
+"original five, to merged",merged deliveries to matched false deliveries,H - D*,-2.1360523625336305,-3.5737457442456213,-0.7378250333368725
+"original five, to merged",matched false deliveries to chance subtracted,H,9.892628106837288,8.850555907352202,11.059673409826345
+"original five, to merged",matched false deliveries to chance subtracted,H - D*,0.814527776234605,-0.7747234226690948,2.145322400456921
+"two further, to merged",single cue runs to merged deliveries,H,8.310249307479225,4.316571014159238,12.625560782100315
+"two further, to merged",single cue runs to merged deliveries,H - D*,3.2132963988919663,-1.8219672858178897,7.127034996497177
+"two further, to merged",single cue runs to chance subtracted,H,21.083898368164373,13.416192228513443,29.199139724424757
+"two further, to merged",single cue runs to chance subtracted,H - D*,6.019897838086167,-2.1424538827036175,12.726706352876667
+"two further, to merged",merged deliveries to matched false deliveries,H,4.012376266654939,0.6927235556857252,8.00322666444878
+"two further, to merged",merged deliveries to matched false deliveries,H - D*,0.93624701477381,-1.2740677096256743,3.689489328599318
+"two further, to merged",matched false deliveries to chance subtracted,H,8.761272794030207,6.739867486582943,13.345787667010951
+"two further, to merged",matched false deliveries to chance subtracted,H - D*,1.8703544244203902,-0.718877243734533,6.168124012138606
+"two further, that enter",single cue runs to merged deliveries,H,8.310249307479225,4.316571014159238,12.625560782100315
+"two further, that enter",single cue runs to merged deliveries,H - D*,3.2132963988919663,-1.8219672858178897,7.127034996497177
+"two further, that enter",single cue runs to chance subtracted,H,21.083898368164373,13.416192228513443,29.199139724424757
+"two further, that enter",single cue runs to chance subtracted,H - D*,6.019897838086167,-2.1424538827036175,12.726706352876667
+"two further, that enter",merged deliveries to matched false deliveries,H,4.012376266654939,0.6927235556857252,8.00322666444878
+"two further, that enter",merged deliveries to matched false deliveries,H - D*,0.93624701477381,-1.2740677096256743,3.689489328599318
+"two further, that enter",matched false deliveries to chance subtracted,H,8.761272794030207,6.739867486582943,13.345787667010951
+"two further, that enter",matched false deliveries to chance subtracted,H - D*,1.8703544244203902,-0.718877243734533,6.168124012138606
+tdcsfog,single cue runs to merged deliveries,H,9.341825902335456,7.010494994003954,11.92399492302984
+tdcsfog,single cue runs to merged deliveries,H - D*,6.900212314225053,4.626183415762286,9.376676725762165
+tdcsfog,single cue runs to chance subtracted,H,17.94135376901408,15.258330908896589,21.391364399341622
+tdcsfog,single cue runs to chance subtracted,H - D*,6.577057981275655,2.814668238486837,10.65454780425674
+tdcsfog,merged deliveries to matched false deliveries,H,-2.4911783755840022,-5.501728637833874,0.2913474975681656
+tdcsfog,merged deliveries to matched false deliveries,H - D*,-3.4744971154081017,-6.64053510558322,-0.10947976857336685
+tdcsfog,matched false deliveries to chance subtracted,H,11.09070624226262,9.05728808424842,13.430589259867478
+tdcsfog,matched false deliveries to chance subtracted,H - D*,3.151342782458704,1.1427513870982002,5.669921611474499
+daphnet,single cue runs to merged deliveries,H,6.610169491525425,3.765098951788105,11.234499209249458
+daphnet,single cue runs to merged deliveries,H - D*,2.2881355932203404,-1.101387825480196,5.654434641609273
+daphnet,single cue runs to chance subtracted,H,15.854048658613534,12.567648157953894,20.391258052311247
+daphnet,single cue runs to chance subtracted,H - D*,4.080786896942459,-0.24310961145401372,10.083803527081995
+daphnet,merged deliveries to matched false deliveries,H,5.339948703773833,1.347450420778142,9.101357438109115
+daphnet,merged deliveries to matched false deliveries,H - D*,1.6942849329248453,-0.0886654396957507,5.005675671577081
+daphnet,matched false deliveries to chance subtracted,H,3.903930463314276,2.767166578466865,5.1259337583597535
+daphnet,matched false deliveries to chance subtracted,H - D*,0.09836637079727312,-3.00286402341477,1.5059242679166815
+multimodal,single cue runs to merged deliveries,H,11.485148514851483,6.95879820886359,15.227422378307411
+multimodal,single cue runs to merged deliveries,H - D*,7.0627062706270625,2.5166990494102173,11.792060648536633
+multimodal,single cue runs to chance subtracted,H,21.61739202620617,16.049276803163494,27.142131504426732
+multimodal,single cue runs to chance subtracted,H - D*,2.3135514414474265,-6.469369390742787,8.26163882052998
+multimodal,merged deliveries to matched false deliveries,H,0.4154191235447294,-1.8934853995790542,4.303810827868124
+multimodal,merged deliveries to matched false deliveries,H - D*,-3.7227878955536564,-7.026132374094309,1.0067666913837283
+multimodal,matched false deliveries to chance subtracted,H,9.71682438780996,6.938252163637346,13.702439373351769
+multimodal,matched false deliveries to chance subtracted,H - D*,-1.0263669336259797,-5.500174473023124,2.980918653614902
+defog,single cue runs to merged deliveries,H,6.688311688311688,5.359523045498732,8.17772508692612
+defog,single cue runs to merged deliveries,H - D*,1.948051948051948,0.32180694315999175,3.4601462679170587
+defog,single cue runs to chance subtracted,H,16.81192692823315,15.103963680061945,18.80767169605586
+defog,single cue runs to chance subtracted,H - D*,-0.8672157662543875,-4.577525533241841,2.3963315413178603
+defog,merged deliveries to matched false deliveries,H,0.371686967909779,-0.6181643314231521,1.4267772353190449
+defog,merged deliveries to matched false deliveries,H - D*,-1.5615507238917299,-2.771311800861046,-0.11074542139814875
+defog,matched false deliveries to chance subtracted,H,9.751928272011684,8.676272567828805,10.939233641418808
+defog,matched false deliveries to chance subtracted,H - D*,-1.2537169904146057,-4.626263906627598,0.7032225353568486
+fogstar,single cue runs to merged deliveries,H,2.9702970297029703,0.8264462809917356,7.255343488750659
+fogstar,single cue runs to merged deliveries,H - D*,1.1881188118811874,-2.872475921662529,5.969819093974236
+fogstar,single cue runs to chance subtracted,H,17.15146227156374,12.602539528769112,22.3860617877907
+fogstar,single cue runs to chance subtracted,H - D*,7.226795464901368,-4.14169075954281,15.083841223061121
+fogstar,merged deliveries to matched false deliveries,H,-0.3453065733418585,-3.2654697339771723,2.21944691922565
+fogstar,merged deliveries to matched false deliveries,H - D*,0.9015388045901686,-2.177776273927132,3.91720401759572
+fogstar,matched false deliveries to chance subtracted,H,14.52647181520263,11.758616823967714,17.35140042588317
+fogstar,matched false deliveries to chance subtracted,H - D*,5.137137848430013,-3.046552747169854,10.11590960968447
+stanford,single cue runs to merged deliveries,H,7.575757575757576,2.185792349726776,16.180613126637795
+stanford,single cue runs to merged deliveries,H - D*,2.727272727272727,-4.903712830718424,9.793103448275861
+stanford,single cue runs to chance subtracted,H,17.57794199349858,8.459514905788028,31.530023175706788
+stanford,single cue runs to chance subtracted,H - D*,3.7056908112692626,-7.102776340469655,15.024011706959826
+stanford,merged deliveries to matched false deliveries,H,3.593171979535617,-0.1279144023824874,10.585977075273574
+stanford,merged deliveries to matched false deliveries,H - D*,1.4823757532256527,-0.9946285626783496,5.663083424661623
+stanford,matched false deliveries to chance subtracted,H,6.409012438205388,4.775991159716251,8.847092126698781
+stanford,matched false deliveries to chance subtracted,H - D*,-0.5039576692291168,-3.2258012951052466,2.3748314083501576
+abc,single cue runs to merged deliveries,H,9.202453987730063,5.958311428453739,12.561227828821682
+abc,single cue runs to merged deliveries,H - D*,3.803680981595092,0.8270658281730067,7.020192834252336
+abc,single cue runs to chance subtracted,H,25.34266746131668,19.33213979367544,31.767601906228297
+abc,single cue runs to chance subtracted,H - D*,8.831020484158236,3.066839897011209,17.08485574376576
+abc,merged deliveries to matched false deliveries,H,4.521593744260007,0.3528240462933426,9.741726405762195
+abc,merged deliveries to matched false deliveries,H - D*,0.2728513692924307,-3.3637942754656995,4.522019800080069
+abc,matched false deliveries to chance subtracted,H,11.618619729326614,8.176023478977305,19.91031349042983
+abc,matched false deliveries to chance subtracted,H - D*,4.754488133270711,1.5426786412450353,13.646047194242486

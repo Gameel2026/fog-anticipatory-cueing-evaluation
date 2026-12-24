@@ -1,0 +1,2 @@
+cohort,participants,pairs,pairs before cap,D,subsample_lo,subsample_hi,bootstrap_lo,bootstrap_hi,null95,rule subsample,rule bootstrap
+stanford,7,456,456,0.06798245614035092,0.013550135501354976,0.09756097560975607,0.0,0.1273047634769003,0.05493421052631575,False,False

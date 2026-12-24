@@ -1,0 +1,155 @@
+rule,set,quantity,credited,participant mean,episodes,participants,cohorts,chance,difference,"identified, episode included",p per seed
+three_windows_6s,tdcsfog,D*,"45.9 [39.1, 51.6]",48.2,942,41,tdcsfog,41.0,"4.9 [-0.5, 9.9]",76.9,nan nan nan nan nan
+three_windows_6s,tdcsfog,HGB-D,"47.5 [41.4, 52.6]",47.6,942,41,tdcsfog,41.5,"6.1 [1.1, 10.7]",79.0,nan nan nan nan nan
+three_windows_6s,tdcsfog,A,"63.0 [57.1, 68.7]",62.8,942,41,tdcsfog,51.5,"11.5 [6.7, 15.7]",83.9,nan nan nan nan nan
+three_windows_6s,tdcsfog,H,"73.1 [67.5, 77.8]",73.1,942,41,tdcsfog,57.3,"15.8 [11.2, 20.5]",88.6,nan nan nan nan nan
+three_windows_6s,tdcsfog,H - D*,"27.2 [22.3, 32.3]",25.0,942,41,tdcsfog,16.2,"11.0 [6.8, 16.2]",,
+three_windows_6s,tdcsfog,H - HGB-D,"25.6 [21.1, 30.0]",25.5,942,41,tdcsfog,15.8,"9.8 [6.6, 14.1]",,
+three_windows_6s,tdcsfog,pre-FoG - detection target,"21.3 [17.4, 25.1]",20.1,942,41,tdcsfog,13.1,"8.2 [5.5, 12.2]",,
+three_windows_6s,daphnet,D*,"43.8 [26.9, 66.7]",38.1,236,8,daphnet,30.9,"12.9 [5.6, 26.1]",81.9,nan nan nan nan nan
+three_windows_6s,daphnet,HGB-D,"46.7 [31.1, 69.4]",45.3,236,8,daphnet,29.4,"17.3 [10.8, 27.3]",82.5,nan nan nan nan nan
+three_windows_6s,daphnet,A,"43.1 [30.3, 60.3]",39.5,236,8,daphnet,28.8,"14.2 [7.9, 24.7]",78.2,nan nan nan nan nan
+three_windows_6s,daphnet,H,"53.2 [39.9, 72.7]",53.8,236,8,daphnet,29.1,"24.1 [18.4, 31.7]",86.3,nan nan nan nan nan
+three_windows_6s,daphnet,H - D*,"9.4 [2.1, 20.1]",15.8,236,8,daphnet,-1.8,"11.2 [5.6, 16.2]",,
+three_windows_6s,daphnet,H - HGB-D,"6.5 [2.3, 13.3]",8.5,236,8,daphnet,-0.2,"6.8 [4.8, 10.4]",,
+three_windows_6s,daphnet,pre-FoG - detection target,"2.9 [-1.7, 9.6]",5.0,236,8,daphnet,-1.2,"4.0 [1.7, 6.8]",,
+three_windows_6s,multimodal,D*,"43.8 [30.2, 59.3]",42.0,303,11,multimodal,46.5,"-2.8 [-6.4, 0.7]",88.1,nan nan nan nan nan
+three_windows_6s,multimodal,HGB-D,"42.0 [27.1, 55.6]",40.4,303,11,multimodal,40.5,"1.6 [-2.7, 13.2]",89.1,nan nan nan nan nan
+three_windows_6s,multimodal,A,"65.4 [45.2, 79.2]",66.8,303,11,multimodal,61.4,"4.0 [-1.4, 8.4]",88.5,nan nan nan nan nan
+three_windows_6s,multimodal,H,"75.5 [62.5, 85.4]",76.3,303,11,multimodal,65.5,"10.0 [3.2, 17.4]",94.9,nan nan nan nan nan
+three_windows_6s,multimodal,H - D*,"31.7 [19.3, 45.1]",34.4,303,11,multimodal,19.0,"12.8 [5.3, 18.8]",,
+three_windows_6s,multimodal,H - HGB-D,"33.5 [18.7, 47.8]",36.0,303,11,multimodal,25.0,"8.4 [-2.8, 16.8]",,
+three_windows_6s,multimodal,pre-FoG - detection target,"27.6 [18.3, 41.8]",30.4,303,11,multimodal,20.0,"7.6 [2.4, 11.7]",,
+three_windows_6s,defog,D*,"40.2 [34.9, 44.9]",34.1,924,43,defog,38.5,"1.7 [0.0, 3.8]",62.7,nan nan nan nan nan
+three_windows_6s,defog,HGB-D,"44.8 [37.7, 52.2]",37.9,924,43,defog,40.1,"4.7 [1.9, 7.9]",65.2,nan nan nan nan nan
+three_windows_6s,defog,A,"40.4 [36.7, 43.8]",35.7,924,43,defog,39.4,"1.0 [-1.5, 3.1]",64.4,nan nan nan nan nan
+three_windows_6s,defog,H,"51.6 [46.2, 57.9]",47.7,924,43,defog,46.7,"4.8 [2.1, 8.1]",72.0,nan nan nan nan nan
+three_windows_6s,defog,H - D*,"11.4 [6.2, 16.1]",13.6,924,43,defog,8.2,"3.1 [0.1, 6.6]",,
+three_windows_6s,defog,H - HGB-D,"6.8 [2.5, 10.5]",9.8,924,43,defog,6.6,"0.2 [-2.3, 2.5]",,
+three_windows_6s,defog,pre-FoG - detection target,"3.5 [0.1, 6.6]",5.7,924,43,defog,3.8,"-0.3 [-2.8, 1.9]",,
+three_windows_6s,fogstar,D*,"21.2 [9.9, 37.8]",17.8,101,16,fogstar,25.3,"-4.1 [-10.4, 1.6]",62.6,nan nan nan nan nan
+three_windows_6s,fogstar,HGB-D,"38.6 [22.7, 60.6]",40.2,101,16,fogstar,44.1,"-5.5 [-18.7, 10.6]",74.3,nan nan nan nan nan
+three_windows_6s,fogstar,A,"52.5 [38.3, 66.2]",48.7,101,16,fogstar,50.6,"1.9 [-3.1, 6.1]",72.5,nan nan nan nan nan
+three_windows_6s,fogstar,H,"79.2 [64.0, 89.3]",75.5,101,16,fogstar,70.2,"9.0 [2.6, 15.3]",89.1,nan nan nan nan nan
+three_windows_6s,fogstar,H - D*,"58.0 [39.8, 73.5]",57.6,101,16,fogstar,44.9,"13.1 [2.9, 21.4]",,
+three_windows_6s,fogstar,H - HGB-D,"40.6 [25.5, 59.1]",35.3,101,16,fogstar,26.1,"14.5 [1.1, 28.9]",,
+three_windows_6s,fogstar,pre-FoG - detection target,"35.9 [20.8, 51.9]",33.1,101,16,fogstar,25.7,"10.2 [1.4, 20.3]",,
+three_windows_6s,stanford,D*,"52.8 [32.7, 75.2]",59.2,198,7,stanford,49.4,"3.5 [0.5, 5.8]",73.4,nan nan nan nan nan
+three_windows_6s,stanford,HGB-D,"58.1 [35.0, 74.6]",55.8,198,7,stanford,55.5,"2.5 [-2.4, 8.5]",76.8,nan nan nan nan nan
+three_windows_6s,stanford,A,"64.0 [48.7, 77.1]",62.8,198,7,stanford,57.0,"7.0 [-1.5, 22.4]",85.1,nan nan nan nan nan
+three_windows_6s,stanford,H,"74.2 [49.4, 88.5]",73.8,198,7,stanford,73.8,"0.4 [-1.6, 2.9]",90.4,nan nan nan nan nan
+three_windows_6s,stanford,H - D*,"21.4 [6.7, 49.8]",14.6,198,7,stanford,24.4,"-3.0 [-6.6, 0.1]",,
+three_windows_6s,stanford,H - HGB-D,"16.2 [10.6, 23.8]",18.0,198,7,stanford,18.3,"-2.1 [-8.5, 4.6]",,
+three_windows_6s,stanford,pre-FoG - detection target,"13.7 [4.9, 22.4]",10.8,198,7,stanford,13.0,"0.7 [-5.7, 11.7]",,
+three_windows_6s,abc,D*,"47.0 [33.8, 58.4]",40.8,163,26,abc,41.4,"5.6 [-3.2, 14.6]",73.5,nan nan nan nan nan
+three_windows_6s,abc,HGB-D,"53.7 [44.0, 63.4]",49.3,163,26,abc,47.0,"6.7 [2.1, 14.3]",79.5,nan nan nan nan nan
+three_windows_6s,abc,A,"49.6 [37.8, 60.1]",47.0,163,26,abc,45.5,"4.1 [-2.0, 11.5]",77.3,nan nan nan nan nan
+three_windows_6s,abc,H,"68.8 [56.1, 78.0]",60.3,163,26,abc,60.5,"8.3 [3.6, 15.1]",85.2,nan nan nan nan nan
+three_windows_6s,abc,H - D*,"21.8 [11.2, 31.7]",19.5,163,26,abc,19.1,"2.7 [-9.3, 13.4]",,
+three_windows_6s,abc,H - HGB-D,"15.1 [1.3, 24.2]",11.0,163,26,abc,13.5,"1.6 [-2.7, 8.1]",,
+three_windows_6s,abc,pre-FoG - detection target,"8.8 [0.8, 15.1]",8.6,163,26,abc,8.8,"0.1 [-7.1, 7.2]",,
+three_windows_6s,original five,D*,"42.3 [38.0, 46.2]",37.8,2506,119,tdcsfog daphnet multimodal defog fogstar,39.2,"3.2 [0.8, 5.8]",72.9,
+three_windows_6s,original five,HGB-D,"45.4 [41.1, 49.6]",42.3,2506,119,tdcsfog daphnet multimodal defog fogstar,39.8,"5.6 [2.9, 8.5]",75.3,
+three_windows_6s,original five,A,"52.6 [48.3, 57.0]",49.9,2506,119,tdcsfog daphnet multimodal defog fogstar,46.0,"6.6 [4.1, 9.2]",76.3,
+three_windows_6s,original five,H,"63.8 [59.4, 67.9]",63.3,2506,119,tdcsfog daphnet multimodal defog fogstar,52.3,"11.6 [8.8, 14.5]",83.0,
+three_windows_6s,original five,H - D*,"21.5 [17.2, 25.8]",25.5,2506,119,tdcsfog daphnet multimodal defog fogstar,13.1,"8.4 [5.9, 11.1]",,
+three_windows_6s,original five,H - HGB-D,"18.4 [14.2, 22.7]",21.0,2506,119,tdcsfog daphnet multimodal defog fogstar,12.4,"6.0 [3.6, 8.7]",,
+three_windows_6s,original five,pre-FoG - detection target,"14.3 [10.8, 18.3]",16.6,2506,119,tdcsfog daphnet multimodal defog fogstar,9.7,"4.7 [2.7, 6.8]",,
+three_windows_6s,two further,D*,"50.2 [37.6, 63.1]",44.7,361,33,stanford abc,45.8,"4.4 [0.3, 9.8]",73.5,
+three_windows_6s,two further,HGB-D,"56.1 [42.6, 66.9]",50.7,361,33,stanford abc,51.7,"4.4 [0.6, 8.8]",78.0,
+three_windows_6s,two further,A,"57.5 [47.2, 67.0]",50.4,361,33,stanford abc,51.8,"5.7 [0.3, 17.0]",81.6,
+three_windows_6s,two further,H,"71.8 [55.0, 81.2]",63.1,361,33,stanford abc,67.8,"4.0 [1.3, 8.2]",88.0,
+three_windows_6s,two further,H - D*,"21.6 [12.8, 40.4]",18.5,361,33,stanford abc,22.0,"-0.4 [-6.3, 5.4]",,
+three_windows_6s,two further,H - HGB-D,"15.7 [9.2, 21.6]",12.5,361,33,stanford abc,16.1,"-0.4 [-5.2, 3.8]",,
+three_windows_6s,two further,pre-FoG - detection target,"11.5 [5.7, 17.4]",9.1,361,33,stanford abc,11.1,"0.4 [-4.5, 7.4]",,
+three_windows_6s,seven,D*,"43.3 [39.7, 47.4]",39.3,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,40.0,"3.3 [1.2, 5.7]",73.0,
+three_windows_6s,seven,HGB-D,"46.8 [42.8, 50.8]",44.1,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,41.3,"5.5 [3.1, 7.9]",75.6,
+three_windows_6s,seven,A,"53.2 [49.4, 57.2]",50.0,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,46.8,"6.5 [4.2, 9.0]",76.9,
+three_windows_6s,seven,H,"64.8 [60.7, 69.1]",63.2,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,54.2,"10.6 [8.2, 13.2]",83.7,
+three_windows_6s,seven,H - D*,"21.5 [17.8, 25.6]",24.0,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,14.2,"7.3 [5.0, 9.8]",,
+three_windows_6s,seven,H - HGB-D,"18.1 [14.6, 21.8]",19.1,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,12.9,"5.2 [3.0, 7.5]",,
+three_windows_6s,seven,pre-FoG - detection target,"14.0 [10.8, 17.3]",14.9,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,9.8,"4.2 [2.3, 6.1]",,
+three_windows_6s,all with a valid reference,D*,"43.3 [39.7, 47.4]",39.3,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,40.0,"3.3 [1.2, 5.7]",73.0,
+three_windows_6s,all with a valid reference,HGB-D,"46.8 [42.8, 50.8]",44.1,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,41.3,"5.5 [3.1, 7.9]",75.6,
+three_windows_6s,all with a valid reference,A,"53.2 [49.4, 57.2]",50.0,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,46.8,"6.5 [4.2, 9.0]",76.9,
+three_windows_6s,all with a valid reference,H,"64.8 [60.7, 69.1]",63.2,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,54.2,"10.6 [8.2, 13.2]",83.7,
+three_windows_6s,all with a valid reference,H - D*,"21.5 [17.8, 25.6]",24.0,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,14.2,"7.3 [5.0, 9.8]",,
+three_windows_6s,all with a valid reference,H - HGB-D,"18.1 [14.6, 21.8]",19.1,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,12.9,"5.2 [3.0, 7.5]",,
+three_windows_6s,all with a valid reference,pre-FoG - detection target,"14.0 [10.8, 17.3]",14.9,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,9.8,"4.2 [2.3, 6.1]",,
+single_window_2s,tdcsfog,D*,"50.8 [42.8, 57.3]",54.5,942,41,tdcsfog,41.3,"9.5 [3.8, 14.6]",,nan nan nan nan nan
+single_window_2s,tdcsfog,HGB-D,"53.0 [46.4, 58.7]",54.7,942,41,tdcsfog,40.9,"12.0 [6.7, 17.1]",,nan nan nan nan nan
+single_window_2s,tdcsfog,A,"73.2 [68.4, 77.3]",73.4,942,41,tdcsfog,58.6,"14.6 [10.1, 19.4]",,nan nan nan nan nan
+single_window_2s,tdcsfog,H,"77.5 [71.6, 82.2]",78.3,942,41,tdcsfog,60.6,"17.0 [12.1, 21.9]",,nan nan nan nan nan
+single_window_2s,tdcsfog,H - D*,"26.7 [21.8, 31.7]",23.8,942,41,tdcsfog,19.3,"7.4 [3.1, 13.1]",,
+single_window_2s,tdcsfog,H - HGB-D,"24.6 [20.2, 28.4]",23.7,942,41,tdcsfog,19.6,"4.9 [1.4, 9.7]",,
+single_window_2s,tdcsfog,pre-FoG - detection target,"23.5 [19.5, 27.5]",21.3,942,41,tdcsfog,18.4,"5.0 [1.8, 9.8]",,
+single_window_2s,daphnet,D*,"57.6 [40.0, 76.4]",51.3,236,8,daphnet,30.4,"27.3 [18.3, 33.8]",,nan nan nan nan nan
+single_window_2s,daphnet,HGB-D,"60.0 [44.3, 81.1]",57.1,236,8,daphnet,31.1,"28.9 [16.1, 36.7]",,nan nan nan nan nan
+single_window_2s,daphnet,A,"54.0 [40.0, 71.2]",48.0,236,8,daphnet,30.7,"23.3 [12.7, 32.3]",,nan nan nan nan nan
+single_window_2s,daphnet,H,"68.1 [56.3, 85.4]",68.5,236,8,daphnet,33.1,"35.0 [24.2, 41.0]",,nan nan nan nan nan
+single_window_2s,daphnet,H - D*,"10.5 [1.8, 24.1]",17.2,236,8,daphnet,2.8,"7.7 [3.0, 16.5]",,
+single_window_2s,daphnet,H - HGB-D,"8.1 [1.6, 15.7]",11.4,236,8,daphnet,2.1,"6.1 [2.3, 11.4]",,
+single_window_2s,daphnet,pre-FoG - detection target,"2.2 [-1.6, 9.0]",4.1,236,8,daphnet,1.2,"1.0 [-0.6, 3.8]",,
+single_window_2s,multimodal,D*,"54.1 [39.1, 68.3]",49.9,303,11,multimodal,51.2,"2.8 [-1.5, 6.6]",,nan nan nan nan nan
+single_window_2s,multimodal,HGB-D,"57.4 [40.7, 72.8]",53.2,303,11,multimodal,45.2,"12.2 [6.9, 23.4]",,nan nan nan nan nan
+single_window_2s,multimodal,A,"71.8 [54.0, 85.2]",61.6,303,11,multimodal,68.7,"3.1 [-2.7, 8.9]",,nan nan nan nan nan
+single_window_2s,multimodal,H,"87.3 [72.2, 93.4]",81.9,303,11,multimodal,75.6,"11.6 [4.7, 22.2]",,nan nan nan nan nan
+single_window_2s,multimodal,H - D*,"33.2 [19.4, 46.8]",32.0,303,11,multimodal,24.4,"8.8 [1.4, 19.9]",,
+single_window_2s,multimodal,H - HGB-D,"29.8 [14.1, 45.6]",28.7,303,11,multimodal,30.4,"-0.6 [-14.2, 9.2]",,
+single_window_2s,multimodal,pre-FoG - detection target,"23.8 [12.2, 38.2]",20.2,303,11,multimodal,24.0,"-0.2 [-6.5, 6.6]",,
+single_window_2s,defog,D*,"48.5 [43.1, 54.1]",40.6,924,43,defog,44.7,"3.8 [0.6, 7.1]",,nan nan nan nan nan
+single_window_2s,defog,HGB-D,"50.6 [43.1, 58.3]",41.9,924,43,defog,45.8,"4.8 [1.5, 8.9]",,nan nan nan nan nan
+single_window_2s,defog,A,"51.0 [46.6, 54.8]",46.2,924,43,defog,47.3,"3.7 [1.5, 5.6]",,nan nan nan nan nan
+single_window_2s,defog,H,"59.5 [53.8, 65.2]",54.0,924,43,defog,54.2,"5.4 [2.8, 8.6]",,nan nan nan nan nan
+single_window_2s,defog,H - D*,"11.0 [5.9, 15.4]",13.4,924,43,defog,9.4,"1.5 [-1.6, 4.9]",,
+single_window_2s,defog,H - HGB-D,"9.0 [5.0, 12.7]",12.1,924,43,defog,8.4,"0.5 [-2.4, 3.3]",,
+single_window_2s,defog,pre-FoG - detection target,"5.7 [2.7, 8.7]",8.8,924,43,defog,5.5,"0.2 [-2.9, 2.6]",,
+single_window_2s,fogstar,D*,"23.2 [11.3, 41.4]",18.3,101,16,fogstar,24.4,"-1.3 [-8.4, 7.4]",,nan nan nan nan nan
+single_window_2s,fogstar,HGB-D,"48.5 [30.3, 64.2]",45.2,101,16,fogstar,44.8,"3.7 [-7.4, 14.3]",,nan nan nan nan nan
+single_window_2s,fogstar,A,"55.6 [41.8, 67.8]",57.9,101,16,fogstar,56.1,"-0.5 [-4.9, 4.4]",,nan nan nan nan nan
+single_window_2s,fogstar,H,"83.2 [65.9, 94.0]",83.5,101,16,fogstar,77.3,"5.9 [-2.0, 15.7]",,nan nan nan nan nan
+single_window_2s,fogstar,H - D*,"60.0 [44.2, 75.9]",65.2,101,16,fogstar,52.8,"7.2 [-5.4, 16.2]",,
+single_window_2s,fogstar,H - HGB-D,"34.7 [23.8, 45.9]",38.3,101,16,fogstar,32.5,"2.2 [-9.6, 14.2]",,
+single_window_2s,fogstar,pre-FoG - detection target,"33.6 [22.5, 44.8]",39.0,101,16,fogstar,32.1,"1.5 [-6.3, 10.1]",,
+single_window_2s,stanford,D*,"54.1 [39.8, 69.4]",61.9,198,7,stanford,56.2,"-2.1 [-9.0, 3.4]",,nan nan nan nan nan
+single_window_2s,stanford,HGB-D,"56.1 [32.0, 70.3]",55.4,198,7,stanford,60.5,"-4.5 [-8.6, -1.3]",,nan nan nan nan nan
+single_window_2s,stanford,A,"70.4 [56.9, 80.3]",70.6,198,7,stanford,69.5,"0.9 [-3.0, 5.6]",,nan nan nan nan nan
+single_window_2s,stanford,H,"78.3 [63.0, 88.9]",77.1,198,7,stanford,75.8,"2.5 [-3.7, 10.9]",,nan nan nan nan nan
+single_window_2s,stanford,H - D*,"24.1 [12.4, 43.2]",15.2,198,7,stanford,19.6,"4.6 [-3.4, 10.2]",,
+single_window_2s,stanford,H - HGB-D,"22.2 [15.7, 31.7]",21.7,198,7,stanford,15.2,"7.0 [0.3, 12.5]",,
+single_window_2s,stanford,pre-FoG - detection target,"19.2 [10.0, 26.2]",15.2,198,7,stanford,14.2,"5.0 [1.8, 7.5]",,
+single_window_2s,abc,D*,"52.3 [37.6, 62.4]",46.9,163,26,abc,45.6,"6.6 [-0.7, 16.2]",,nan nan nan nan nan
+single_window_2s,abc,HGB-D,"54.4 [42.2, 64.7]",47.5,163,26,abc,52.0,"2.4 [-4.2, 9.8]",,nan nan nan nan nan
+single_window_2s,abc,A,"57.3 [43.5, 67.7]",49.5,163,26,abc,50.7,"6.6 [-0.7, 13.1]",,nan nan nan nan nan
+single_window_2s,abc,H,"72.9 [60.7, 81.5]",67.5,163,26,abc,66.3,"6.6 [1.5, 12.8]",,nan nan nan nan nan
+single_window_2s,abc,H - D*,"20.6 [11.4, 33.5]",20.5,163,26,abc,20.6,"-0.0 [-8.1, 7.0]",,
+single_window_2s,abc,H - HGB-D,"18.5 [7.9, 28.5]",20.0,163,26,abc,14.3,"4.3 [-1.4, 10.6]",,
+single_window_2s,abc,pre-FoG - detection target,"11.8 [5.8, 19.1]",11.3,163,26,abc,9.7,"2.1 [-3.5, 7.3]",,
+single_window_2s,original five,D*,"49.9 [45.2, 54.1]",44.0,2506,119,tdcsfog daphnet multimodal defog fogstar,42.1,"7.8 [4.8, 11.2]",,
+single_window_2s,original five,HGB-D,"53.1 [48.4, 57.5]",48.8,2506,119,tdcsfog daphnet multimodal defog fogstar,42.5,"10.6 [7.5, 14.1]",,
+single_window_2s,original five,A,"62.3 [58.3, 66.3]",58.7,2506,119,tdcsfog daphnet multimodal defog fogstar,52.9,"9.4 [6.7, 12.8]",,
+single_window_2s,original five,H,"71.4 [67.2, 75.5]",69.9,2506,119,tdcsfog daphnet multimodal defog fogstar,58.1,"13.3 [10.1, 16.8]",,
+single_window_2s,original five,H - D*,"21.5 [17.2, 25.9]",25.9,2506,119,tdcsfog daphnet multimodal defog fogstar,16.1,"5.4 [3.1, 8.6]",,
+single_window_2s,original five,H - HGB-D,"18.3 [14.4, 22.3]",21.1,2506,119,tdcsfog daphnet multimodal defog fogstar,15.7,"2.6 [0.2, 5.2]",,
+single_window_2s,original five,pre-FoG - detection target,"15.4 [11.8, 19.3]",17.9,2506,119,tdcsfog daphnet multimodal defog fogstar,13.3,"2.1 [0.2, 4.5]",,
+single_window_2s,two further,D*,"53.3 [42.0, 62.5]",50.1,361,33,stanford abc,51.4,"1.8 [-3.3, 8.7]",,
+single_window_2s,two further,HGB-D,"55.3 [40.4, 64.5]",49.1,361,33,stanford abc,56.7,"-1.4 [-5.3, 3.7]",,
+single_window_2s,two further,A,"64.5 [54.4, 72.0]",54.0,361,33,stanford abc,61.0,"3.5 [-0.8, 7.8]",,
+single_window_2s,two further,H,"75.8 [65.6, 83.3]",69.5,361,33,stanford abc,71.5,"4.4 [-0.3, 9.5]",,
+single_window_2s,two further,H - D*,"22.5 [15.0, 36.9]",19.4,361,33,stanford abc,20.0,"2.5 [-3.5, 7.4]",,
+single_window_2s,two further,H - HGB-D,"20.6 [14.3, 27.5]",20.4,361,33,stanford abc,14.8,"5.8 [1.2, 10.5]",,
+single_window_2s,two further,pre-FoG - detection target,"15.9 [10.4, 21.5]",12.1,361,33,stanford abc,12.2,"3.7 [-0.2, 6.6]",,
+single_window_2s,seven,D*,"50.3 [46.5, 54.4]",45.3,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,43.2,"7.1 [4.4, 10.0]",,
+single_window_2s,seven,HGB-D,"53.4 [49.2, 57.6]",48.9,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,44.3,"9.1 [6.3, 12.3]",,
+single_window_2s,seven,A,"62.6 [59.0, 66.2]",57.7,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,53.9,"8.7 [6.2, 11.5]",,
+single_window_2s,seven,H,"72.0 [68.3, 75.7]",69.8,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,59.8,"12.2 [9.3, 15.3]",,
+single_window_2s,seven,H - D*,"21.6 [18.0, 25.8]",24.5,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,16.6,"5.1 [2.8, 7.6]",,
+single_window_2s,seven,H - HGB-D,"18.6 [15.2, 22.2]",20.9,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,15.6,"3.0 [0.7, 5.3]",,
+single_window_2s,seven,pre-FoG - detection target,"15.4 [12.4, 18.8]",16.6,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,13.1,"2.3 [0.5, 4.2]",,
+single_window_2s,all with a valid reference,D*,"50.3 [46.5, 54.4]",45.3,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,43.2,"7.1 [4.4, 10.0]",,
+single_window_2s,all with a valid reference,HGB-D,"53.4 [49.2, 57.6]",48.9,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,44.3,"9.1 [6.3, 12.3]",,
+single_window_2s,all with a valid reference,A,"62.6 [59.0, 66.2]",57.7,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,53.9,"8.7 [6.2, 11.5]",,
+single_window_2s,all with a valid reference,H,"72.0 [68.3, 75.7]",69.8,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,59.8,"12.2 [9.3, 15.3]",,
+single_window_2s,all with a valid reference,H - D*,"21.6 [18.0, 25.8]",24.5,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,16.6,"5.1 [2.8, 7.6]",,
+single_window_2s,all with a valid reference,H - HGB-D,"18.6 [15.2, 22.2]",20.9,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,15.6,"3.0 [0.7, 5.3]",,
+single_window_2s,all with a valid reference,pre-FoG - detection target,"15.4 [12.4, 18.8]",16.6,2867,152,tdcsfog daphnet multimodal defog fogstar stanford abc,13.1,"2.3 [0.5, 4.2]",,
