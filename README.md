@@ -15,7 +15,7 @@ The code and the result files use short names. The manuscript uses names that st
 
 `target` is the pre-FoG minus the detection target averaged over both learners, and `learner` is gradient boosting minus random forest averaged over both targets. `three_windows_6s` is the three-window rule, `single_window_2s` the single-window rule and `timely` a timely start of a merged delivery. Points are `own` (operating point of each controller), `eq` (equal realised cue-on time) and `0.05` to `0.40` (realised cue-on time).
 
-Version 1.0.5, archived at Zenodo, doi:10.5281/zenodo.25301688 (all versions).
+Version 1.0.6, archived at Zenodo, doi:10.5281/zenodo.25301688 (all versions).
 
 In the result files `chance`, `null`, `matched` and `expected by chance` name the same quantity: the credit obtained at matched control times without an episode. The manuscript divides it into general cueing and the situation.
 
@@ -302,6 +302,15 @@ python devcheck_v21parts10.py validate 40 5
 python devcheck_v21real.py split tdcsfog,daphnet,multimodal,defog,fogstar,stanford,abc 3
 python devcheck_v21real.py sensorfree tdcsfog,multimodal,defog,fogstar 4
 python devcheck_v21main.py split full gap sensorfree
+# controllers trained on all tdcsfog participants and applied to the home cohort without change (seed 42)
+python devcheck_v22transfer.py features
+python devcheck_v22transfer.py fit H          # also HGB-D, A and "D*"
+python devcheck_v22transfer.py cues 128       # and 100, the native rate of the home recordings
+python devcheck_v22eval.py
+python devcheck_v22equal.py
+# calipers of the matched reference: run for tdcsfog, daphnet, multimodal, defog and fogstar, then sum
+python devcheck_v22match.py run tdcsfog
+python devcheck_v22match.py sum
 python devcheck_v21share.py
 python devcheck_v21gapflip.py five
 python devcheck_v21gapflip.py three home further
@@ -343,6 +352,8 @@ Tables of earlier versions that held the home cohort with the event times of the
 | Table 3, unnecessary cues and FoG time | `ratios6.py`, `devcheck_v20main.py select` | `v20/equal_six_ratios.csv`, `v20/equal_threshold_selection.csv` |
 | Table 3, time with the cue on outside tolerance zones | `devcheck_v21time.py` | `v21/cue_time.csv`, `v21/cue_time_participants.csv` |
 | Results, transfer from the laboratory to the home; pair AUC within the same recording | `pair_transfer.py`, `pair_checks.py` | printed |
+| Results, complete controllers of tdcsfog applied to the home cohort without change | `devcheck_v22transfer.py`, `devcheck_v22eval.py`, `devcheck_v22equal.py` | `v22/frozen_transfer.csv`, `v22/frozen_equal_cueon.csv` |
+| Robustness, calipers of the matched reference and movement level before the onset | `devcheck_v22match.py` | `v22/calipers.csv`, `v22/equal_calipers.csv`, `v22/matching_steps.csv` |
 | Methods, pooled validation of the matched reference | `validation_pooled.py`, `validation_both_sets.py` | `newref/validation_pooled_new.csv`, `newref/validation_both_sets.csv` |
 | Results, gain of gradient boosting from the learner and from the feature set | `devcheck_g23.py`, `learner_or_features.py` | `g23/learner_or_features.csv` |
 | Limitations, smallest detectable difference with each weighting | `sample_size_equal_weight.py` | `v19/sample_size_equal_weight.csv` |
