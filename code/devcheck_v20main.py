@@ -17,8 +17,16 @@ def mixw(cl, w, v, p, u):
     return [sum(a * z(c, f"{n}|{v}|{p}|{u}") for n, a in w.items()) for c in cl]
 
 
+def eqboot(x, d, co, m, nb=None):          # equal weight per cohort: mean of the cohort ratios, participants resampled inside each cohort
+    k = d > 0; x, d, co = x[k], d[k], co[k]; n = len(d); u = np.unique(co); co = np.searchsorted(u, co); rng = np.random.default_rng(2026); ix = [np.flatnonzero(co == i) for i in range(len(u))]
+    B = [np.concatenate([rng.choice(j, len(j)) for j in ix]) for _ in range(nb or NB)]; f = lambda b: m * np.mean(np.bincount(co[b], x[b], len(u)) / np.maximum(np.bincount(co[b], d[b], len(u)), 1e-9)); r = bc.bca(f, B, n); return r[0], r[3], r[4]
+
+
 def boot(cl, w, v, p, col, den, m):
-    x = np.concatenate([q[:, col] for q in mixw(cl, w, v, p, "burden")]); d = np.concatenate([z(c, den) for c in cl]); k = d > 0; x, d = x[k], d[k]; n = len(d); rng = np.random.default_rng(2026); B = [rng.integers(0, n, n) for _ in range(NB)]; r = bc.bca(lambda b: m * x[b].sum() / max(d[b].sum(), 1e-9), B, n); return r[0], r[3], r[4]
+    x = np.concatenate([q[:, col] for q in mixw(cl, w, v, p, "burden")]); d = np.concatenate([z(c, den) for c in cl]); k = d > 0
+    if EQ:
+        return eqboot(x, d, np.repeat(np.arange(len(cl)), [len(z(c, den)) for c in cl]), m)
+    x, d = x[k], d[k]; n = len(d); rng = np.random.default_rng(2026); B = [rng.integers(0, n, n) for _ in range(NB)]; r = bc.bca(lambda b: m * x[b].sum() / max(d[b].sum(), 1e-9), B, n); return r[0], r[3], r[4]
 
 
 def rules(v, pts, name, sets):

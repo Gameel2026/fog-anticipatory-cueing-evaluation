@@ -26,11 +26,11 @@ def shifts():
     R = []
     for d in (-2, -1, 0, 1, 2):
         Z = {c: np.load(os.path.join(RF, f"{c}_shift{d}.npz")) for c in FIVE + TW}; Z = {c: {k: z[k] for k in z.files if "|" in k} for c, z in Z.items()}
-        for l in ("five", "three"):
+        for l in ("five", "three", "home"):
             add(R, f"onset {d / 2:+.1f} s", l, lambda c, s: sum(Z[c][f"{sd}|{s}"] for sd in S) / 5, f"shift{d}")
     Z = {c: np.load(os.path.join(RF, f"{c}_gap.npz")) for c in FIVE}; Z = {c: {k: z[k] for k in z.files if "|" in k} for c, z in Z.items()}
     for g in ("1 s", "3 s"):
-        for l in ("five", "three"):
+        for l in ("five", "three", "home"):
             add(R, f"merge gap {g}", l, lambda c, s: sum(Z[c][f"{sd}|{s}|{g}"] for sd in S) / 5)
     return R
 

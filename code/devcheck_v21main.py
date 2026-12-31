@@ -14,7 +14,7 @@ def z(c, k, pre=8):
 
 
 def divide(P, zs, gs):
-    o, m = P.totals(zs); g = P.B @ np.concatenate(gs); E = np.maximum(P.E, 1); n = np.where(np.abs(o) < 1e-9, np.nan, o); r = {"credited": 100 * o / E, "general": 100 * g / E, "situation": 100 * (m - g) / E, "approach": 100 * (o - m) / E, "matched": 100 * m / E, "general share": 100 * g / n, "situation share": 100 * (m - g) / n, "approach share": 100 * (o - m) / n, "matched share": 100 * m / n}; return {k: P.bca(v) for k, v in r.items()}
+    o, m = P.totals(zs); g = P.sum(gs); E = np.maximum(P.E, 1); n = np.where(np.abs(o) < 1e-9, np.nan, o); r = {"credited": 100 * o / E, "general": 100 * g / E, "situation": 100 * (m - g) / E, "approach": 100 * (o - m) / E, "matched": 100 * m / E, "general share": 100 * g / n, "situation share": 100 * (m - g) / n, "approach share": 100 * (o - m) / n, "matched share": 100 * m / n}; return {k: P.bca(v) for k, v in r.items()}
 
 
 def rows(sets, pts, pre=8, key="g", ctl=("H", "HGB-D", "A", "D*", "H - HGB-D"), rules=RU):
@@ -43,10 +43,10 @@ if "full" in M:
     R = rows(("five", "three"), ("own",), key="f"); R.to_csv(os.path.join(O1, "three_parts_full_zone.csv"), index=False); show(R, ["general share", "situation share", "approach share"])
 if "gap" in M:
     a = rows(("five", "three", "home", "two further"), PT, 20); a.to_csv(os.path.join(O1, "exclusion_10s.csv"), index=False); print({c: tuple(int(v) for v in z(c, "lost", 20)) for c in SETS["seven"]}); show(a[a["operating point"].isin(["own", "eq"])], ["credited", "matched", "approach", "matched share"]); show(a[a.controller.isin(["GB-preFoG", "GB-detect"]) & a["set"].isin(["five", "three"]) & ~a["operating point"].isin(["own", "eq"])], ["matched share"])
-if "sensorfree" in M:
+if "blind" in M:
     R = []; LAB = ("tdcsfog", "multimodal", "defog", "fogstar")
     for l, cl in (("four labelled", LAB), ("three laboratory", ("tdcsfog", "multimodal", "fogstar")), *[(c, (c,)) for c in LAB]):
-        P = pool(cl); X = {c: np.load(os.path.join(GP, f"{c}_sensorfree.npz")) for c in cl}
+        P = pool(cl); X = {c: np.load(os.path.join(GP, f"{c}_blind.npz")) for c in cl}
         for n in NM:
             for k in ("controller", "steady", "proportional"):
                 on = [X[c][f"{n}|{'steady' if k == 'controller' else k}|on"][0 if k == "controller" else 1] for c in cl]

@@ -1,6 +1,6 @@
 # Anticipatory cue controllers for freezing of gait: code and results
 
-This repository holds the analysis code and the result tables for the manuscript "Published scoring rules for freezing of gait prediction mostly reward cueing time and provoking situations rather than the approach of an episode: a multi-cohort study". It contains code (`code/`) and result files (`results/`) only. No participant data are included.
+This repository holds the analysis code and the result tables for the manuscript "Published scoring rules for freezing of gait prediction mostly reward cueing time and provoking situations rather than the approach of an episode: a multi-cohort study". It contains code (`code/`) and result files (`results/`) only. No recordings, window labels or episode times are included. The result files hold counts, rates, thresholds and model results; some are given per participant, under the codes of this analysis or of the public release.
 
 ## Controller names
 
@@ -15,11 +15,15 @@ The code and the result files use short names. The manuscript uses names that st
 
 `target` is the pre-FoG minus the detection target averaged over both learners, and `learner` is gradient boosting minus random forest averaged over both targets. `three_windows_6s` is the three-window rule, `single_window_2s` the single-window rule and `timely` a timely start of a merged delivery. Points are `own` (operating point of each controller), `eq` (equal realised cue-on time) and `0.05` to `0.40` (realised cue-on time).
 
-Version 1.0.4, archived at Zenodo, doi:10.5281/zenodo.25301688 (all versions).
+Version 1.0.5, archived at Zenodo, doi:10.5281/zenodo.25301688 (all versions).
 
 In the result files `chance`, `null`, `matched` and `expected by chance` name the same quantity: the credit obtained at matched control times without an episode. The manuscript divides it into general cueing and the situation.
 
-## Division of the credited share for other data
+## Weight of the cohorts
+
+The main pooled values give every cohort equal weight. They are written with `set WEIGHT=cohorts` before `devcheck_v19main.py`, `devcheck_v19rest.py`, `devcheck_v19where.py`, `devcheck_v19zone.py`, `devcheck_v20main.py`, `devcheck_v21main.py`, `devcheck_v21share.py`, `devcheck_v21time.py`, `ratios6.py` and `final_spec_score.py tables`, and the result files then start with `equal_`. With `set WEIGHT=episodes` the values follow the number of episodes and the files have no prefix.
+
+## Cue-credit decomposition for other data
 
 `code/chance_share.py` is a standalone script (NumPy, SciPy and pandas). It needs only FoG labels and cue decisions and divides the share of credited episodes into general cueing (credit at any moment of the same participant without FoG), the situation (further credit at matched control times) and the approach of the episode (credit above matched control times). It reads one row per 0.5 s window in time order with the columns `participant`, `segment`, `fog` (0 or 1) and one or more cue columns (0 or 1), and optionally `element` (protocol element) and `activity`:
 
@@ -97,11 +101,7 @@ python fogstar_convert.py
 python li_convert.py
 ```
 
-Stage 2, defog labels. The 46 defog recordings released without FoG type are relabelled inside `mx4_reeval.py` when the defog cohort is built: a row is FoG when it falls inside an event of `events.csv`. `devcheck_notype.py` checks the released files against `events.csv` and `tasks.csv`.
-
-```bat
-python devcheck_notype.py
-```
+Stage 2, event times of the defog recordings. The event list and the defog recordings of the contest page (https://kaggle.com/competitions/tlvmc-parkinsons-freezing-gait-prediction) are used; its event list differs from the list in the archived release of the signals. A user obtains these files there under the rules of the contest and places them in `<folder>\Competition Dataset` with `set FOG_KAGGLE=<folder>`. No event time, label or signal is part of this repository. `python build_home.py 42,1,2,3,4 5` builds the credited episodes, the matched moments and the counts of the home cohort for every check, after the fits of stages 3 to 5. `final_base_seed.py` and `seed_home.py` prepare the cues and the terms of each seed of this cohort.
 
 Stage 3, chance references and their validation. `recompute_merged.py` checks that the folder `reference_selection` (shipped in `results/`) is present.
 
@@ -247,7 +247,7 @@ python devcheck_learner_burden.py
 
 `devcheck_g23.py` fits the gradient boosting controllers on the 23 features of the random forest in each fold and checks that its operating-point search reproduces the saved H cues in every fold. `devcheck_frontier.py run` writes `results_devcheck/frontier/<cohort>_seed<seed>.npz` (about 25 MB, not included), from which the summary files are built.
 
-`devcheck_episodes.py` reads the coverage references in `reference_selection/<cohort>/refs_primary.json`, chosen in a first pass before the merged timely rule and the defog label rebuild. They set only the per-episode chance columns of its outputs (`null_det`, `null_tim`), not the FoG types used in Table 1.
+`devcheck_episodes.py` reads the coverage references in `reference_selection/<cohort>/refs_primary.json`, chosen in a first pass before the merged timely rule and the defog label rebuild. They set only the per-episode chance columns of its outputs (`null_det`, `null_tim`), not the FoG types used in Table 1. Its tables with one row per episode are written locally and are not part of this repository.
 
 Stage 7, main analysis of the manuscript. The credit without an episode is estimated here at matched control times with regression adjustment (`devcheck_newref.py`), one reference for all cohorts, rules and controllers; the surrogate references of stages 3 to 6 are kept for completeness and give no value of the manuscript. The stage starts with the two further cohorts and the additional feature and learner configurations.
 
@@ -329,26 +329,33 @@ python paper_figures.py
 
 ## Where each table and figure comes from
 
+Tables of earlier versions that held the home cohort with the event times of the archived release were removed. Where such a table is named below, the rows of the other cohorts were kept, and the home values are in the tables written by the present scripts (`equal_*.csv`, `anchor_defog.csv`, `defog__*.csv`, `results_mx4/defog/`, `results_mx5/defog/`).
+
 | Item | Script | Result file(s) in `results/results_devcheck/` |
 |---|---|---|
-| Table 1, cohorts | `devcheck_v19conv.py`, `devcheck_characteristics.py`, `devcheck_episodes.py` | `v19/cohort_description.csv`, `participant_characteristics_metadata.csv`, `episodes/` |
+| Table 1, cohorts | `devcheck_v19conv.py`, `devcheck_characteristics.py`, `devcheck_episodes.py` | `v19/cohort_description.csv`, `participant_characteristics_metadata.csv` |
 | Table 1, detection performance | `devcheck_anchor.py`, `devcheck_v19conv.py` | `controllers/conventional_anchor_seed42.csv`, `v19/conventional_two_further.csv` |
+| Tables 2 and 3, all rows, including those not printed in the article | | `full_tables/Table2_all_rows.csv`, `full_tables/Table3_all_rows.csv` |
 | Table 2, division of the credit | `devcheck_v21main.py split gap` | `v21/three_parts.csv`, `v21/exclusion_10s.csv` |
 | Table 2, cue without a sensor | `devcheck_v21real.py sensorfree`, `devcheck_v21main.py sensorfree` | `v21/sensor_free_cue.csv` |
 | Table 2 and Figure 2, published specification | `devcheck_pardoel*.py` | `pardoel/configurations.csv`, `pardoel/configurations_10s.csv` |
 | Table 3, timely starts above matched moments | `devcheck_v19main.py equal` | `v19/equal_cueon.csv`, `v19/holm.csv` |
-| Table 3, unnecessary cues and FoG time | `devcheck_newextra.py target` | `newref/tables/target_cost_all_sets.csv` |
+| Table 3, unnecessary cues and FoG time | `ratios6.py`, `devcheck_v20main.py select` | `v20/equal_six_ratios.csv`, `v20/equal_threshold_selection.csv` |
 | Table 3, time with the cue on outside tolerance zones | `devcheck_v21time.py` | `v21/cue_time.csv`, `v21/cue_time_participants.csv` |
+| Results, transfer from the laboratory to the home; pair AUC within the same recording | `pair_transfer.py`, `pair_checks.py` | printed |
+| Methods, pooled validation of the matched reference | `validation_pooled.py`, `validation_both_sets.py` | `newref/validation_pooled_new.csv`, `newref/validation_both_sets.csv` |
+| Results, gain of gradient boosting from the learner and from the feature set | `devcheck_g23.py`, `learner_or_features.py` | `g23/learner_or_features.csv` |
+| Limitations, smallest detectable difference with each weighting | `sample_size_equal_weight.py` | `v19/sample_size_equal_weight.csv` |
 | Table 3, screening and pair AUC | `devcheck_screen_all.py`, `devcheck_pairauc_all.py` | `replication/screen_uniform_<cohort>.csv`, `<cohort>__pair_auc_halves.csv` |
 | Table 3, checks and subgroups | `devcheck_v19rest.py`, `devcheck_v19main.py matching`, `devcheck_v21gapflip.py` | `v19/rest_*.csv`, `v19/matching_only.csv`, `v21/flip10_*.csv` |
 | Table 3, smoothing and threshold selection | `devcheck_v20main.py select` | `v20/threshold_selection.csv` |
 | Table 3, tolerance zone | `devcheck_v19zone.py` | `v19/zone_cost.csv` |
-| Table 3, learner | `devcheck_v20learner.py`, `devcheck_n10.py`, `devcheck_learner_burden.py`, `devcheck_g23.py` | `v20/learner_without_selection_cohorts.csv`, `controllers/n10_forced_smoothing_seed42.csv`, `controllers/learner_by_cueon_grid.csv`, `controllers/learner_feature_decomposition.csv` |
+| Table 3, learner | `devcheck_v20learner.py`, `devcheck_n10.py`, `devcheck_learner_burden.py`, `devcheck_g23.py` | `v20/learner_without_selection_cohorts.csv`, `controllers/n10_forced_smoothing_seed42.csv`, `controllers/learner_by_cueon_grid.csv`, `g23/learner_or_features.csv` |
 | Table 3, screening at smaller size; sample size | `devcheck_screen_size.py`, `devcheck_v19rest.py size` | `replication/screen_size_summary.csv`, `v19/rest_size.csv` |
 | Table 4 | values from Tables 2 and 3 | |
 | Figure 1 | `paper_figures.py` | schematic, no data |
 | Figure 2 | `paper_figures.py` | `v21/three_parts.csv`, `v21/sensor_free_cue.csv`, `v21/approach_share_by_measure.csv`, `v19/cascade.csv`, `pardoel/configurations.csv` |
-| Figure 3 | `paper_figures.py` | `v19/equal_cueon.csv`, `newref/tables/target_cost_all_sets.csv` |
+| Figure 3 | `paper_figures.py` | `v19/equal_cueon.csv`, `v20/equal_six_ratios.csv`, `v20/equal_threshold_selection.csv` |
 | Methods, validation of the matched reference and of the division | `devcheck_newref_val.py`, `devcheck_newref_sum.py`, `devcheck_v20val.py`, `devcheck_v21parts.py`, `devcheck_v21parts10.py`, `devcheck_pardoel_ref.py` | `newref/validation_B_confirm.csv`, `v20/validation_levels_summary.csv`, `v21/parts_validation*.csv`, `pardoel/validation_all.csv` |
 | Methods, Twente filter | `devcheck_twente_filter.py` | `twente_filter_extent.csv` |
 | Results, credit by origin; first decision of each delivery | `devcheck_v19where.py`, `devcheck_v19rest.py subsets` | `v19/published_where.csv`, `v19/first_trigger_only.csv` |
@@ -368,7 +375,7 @@ python paper_figures.py
 
 `results_devcheck/v21/cue_time_participants.csv` adds the windows with the cue on outside tolerance zones to the same rows. `results_devcheck/pardoel/participant_level.csv` gives the counts of every participant for the model built to the published specification.
 
-`results_devcheck/v20/participant_level.csv` gives, for every participant of the seven cohorts, every controller and every operating point, the episodes credited and expected by chance under both published rules and for timely starts, the unnecessary cues, the windows with the cue on and the recording time (means of five seeds). Pooled estimates of the manuscript are ratios of sums of these columns; intervals also repeat the regression of the reference (`devcheck_refit.py`). Counts per seed are in `results_mx3/`, `results_mx4/<cohort>/`, `results_mx5/<cohort>/` (`*per_patient*.csv`) and `results_devcheck/controllers/<cohort>/seed<seed>/terms_*.csv`.
+`results_devcheck/v20/participant_level.csv` gives, for every participant of the six cohorts other than defog, every controller and every operating point, the episodes credited and expected by chance under both published rules and for timely starts, the unnecessary cues, the windows with the cue on and the recording time (means of five seeds). Pooled estimates of the manuscript are ratios of sums of these columns; intervals also repeat the regression of the reference (`devcheck_refit.py`). Counts per seed are in `results_mx3/`, `results_mx4/<cohort>/`, `results_mx5/<cohort>/` (`*per_patient*.csv`) and `results_devcheck/controllers/<cohort>/seed<seed>/terms_*.csv`.
 
 ## Computers
 

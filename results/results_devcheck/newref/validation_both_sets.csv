@@ -1,0 +1,409 @@
+cohort,generator,rule,bias
+abc,ANT 10%,single_window_2s,0.17381241058232558
+abc,ANT 10%,three_windows_6s,-0.4343799581296678
+abc,ANT 10%,timely,-0.12958427536261935
+abc,ANT 20%,single_window_2s,-0.8787329343486036
+abc,ANT 20%,three_windows_6s,-0.24249855259978104
+abc,ANT 20%,timely,0.21074197428653357
+abc,DET fast none 10%,single_window_2s,-0.34380687626456935
+abc,DET fast none 10%,three_windows_6s,-0.323500617272479
+abc,DET fast none 10%,timely,-0.25710041269810163
+abc,DET fast none 30%,single_window_2s,0.4399326976050503
+abc,DET fast none 30%,three_windows_6s,0.17021749414841297
+abc,DET fast none 30%,timely,-0.33832953354624756
+abc,DET fast tail 10%,single_window_2s,-0.541815374351339
+abc,DET fast tail 10%,three_windows_6s,-0.9799508394480311
+abc,DET fast tail 10%,timely,-0.23732779984505126
+abc,DET fast tail 30%,single_window_2s,0.3677650743047899
+abc,DET fast tail 30%,three_windows_6s,-0.20604721039261947
+abc,DET fast tail 30%,timely,0.42086644768734227
+abc,DET participant,single_window_2s,0.7065246073180791
+abc,DET participant,three_windows_6s,0.2863575341755465
+abc,DET participant,timely,0.21046403817061954
+abc,DET segment,single_window_2s,2.5957174865095998
+abc,DET segment,three_windows_6s,1.7375222559913044
+abc,DET segment,timely,0.5196282150556749
+abc,DET slow none 10%,single_window_2s,-0.2711027215335984
+abc,DET slow none 10%,three_windows_6s,-0.3618143559472657
+abc,DET slow none 10%,timely,0.37892026457370087
+abc,DET slow none 30%,single_window_2s,0.34371520253082805
+abc,DET slow none 30%,three_windows_6s,0.30117162310157397
+abc,DET slow none 30%,timely,1.0674617471847314
+abc,DET slow tail 10%,single_window_2s,-2.5838179875036933
+abc,DET slow tail 10%,three_windows_6s,-1.757832092625987
+abc,DET slow tail 10%,timely,-0.1322504066502508
+abc,DET slow tail 30%,single_window_2s,-0.8079404800753506
+abc,DET slow tail 30%,three_windows_6s,-0.8028964567243059
+abc,DET slow tail 30%,timely,0.3902885126499729
+abc,DET task,single_window_2s,-0.23084182966270722
+abc,DET task,three_windows_6s,0.12201323495745396
+abc,DET task,timely,-0.4346154910480362
+abc,DET timing,single_window_2s,0.44088757015665114
+abc,DET timing,three_windows_6s,-0.43616799768264797
+abc,DET timing,timely,0.6744826334128223
+abc,G-TASK,single_window_2s,-0.3396336126782023
+abc,G-TASK,three_windows_6s,0.12595497727229873
+abc,G-TASK,timely,0.07700215620873987
+abc,G-TIME,single_window_2s,0.4774777536404359
+abc,G-TIME,three_windows_6s,-0.6917144489169156
+abc,G-TIME,timely,0.20179057967701433
+abc,G0,single_window_2s,-0.4265934707851318
+abc,G0,three_windows_6s,-0.35930106462228134
+abc,G0,timely,-0.1906582659426574
+daphnet,ANT 10%,single_window_2s,0.44190446418363216
+daphnet,ANT 10%,three_windows_6s,-0.1533505402820803
+daphnet,ANT 10%,timely,-0.266957094927769
+daphnet,ANT 20%,single_window_2s,-0.044032131994004214
+daphnet,ANT 20%,three_windows_6s,-0.02579368006516963
+daphnet,ANT 20%,timely,-0.37800178747955765
+daphnet,DET fast none 10%,single_window_2s,0.2993194788356524
+daphnet,DET fast none 10%,three_windows_6s,0.7092221576791229
+daphnet,DET fast none 10%,timely,-0.03547852309048396
+daphnet,DET fast none 30%,single_window_2s,-0.14640990153554517
+daphnet,DET fast none 30%,three_windows_6s,-0.13855054302541586
+daphnet,DET fast none 30%,timely,-0.15730994079161575
+daphnet,DET fast tail 10%,single_window_2s,0.6023808057907579
+daphnet,DET fast tail 10%,three_windows_6s,0.39882029153494386
+daphnet,DET fast tail 10%,timely,0.1802206720197021
+daphnet,DET fast tail 30%,single_window_2s,0.470682937972377
+daphnet,DET fast tail 30%,three_windows_6s,0.3382744675255941
+daphnet,DET fast tail 30%,timely,-0.16017675247727006
+daphnet,DET participant,single_window_2s,0.7180330627367991
+daphnet,DET participant,three_windows_6s,0.7059422940481838
+daphnet,DET participant,timely,0.05492579943478749
+daphnet,DET segment,single_window_2s,0.30343434781068773
+daphnet,DET segment,three_windows_6s,0.1286167610838983
+daphnet,DET segment,timely,-0.2500457456862464
+daphnet,DET slow none 10%,single_window_2s,0.06636700147120794
+daphnet,DET slow none 10%,three_windows_6s,0.09876722599722049
+daphnet,DET slow none 10%,timely,0.12503399192785078
+daphnet,DET slow none 30%,single_window_2s,-0.14244190747387936
+daphnet,DET slow none 30%,three_windows_6s,-0.007224116734546826
+daphnet,DET slow none 30%,timely,0.187303417351708
+daphnet,DET slow tail 10%,single_window_2s,-0.6913514215626602
+daphnet,DET slow tail 10%,three_windows_6s,0.0948940991512751
+daphnet,DET slow tail 10%,timely,-0.01147870525266738
+daphnet,DET slow tail 30%,single_window_2s,-0.6432764044874195
+daphnet,DET slow tail 30%,three_windows_6s,-0.04565812538538149
+daphnet,DET slow tail 30%,timely,-0.033067248900211246
+daphnet,DET task,single_window_2s,-0.05701297915861706
+daphnet,DET task,three_windows_6s,-0.19126916410299225
+daphnet,DET task,timely,0.11624805010147661
+daphnet,DET timing,single_window_2s,1.2975376857636272
+daphnet,DET timing,three_windows_6s,0.5702753317076698
+daphnet,DET timing,timely,0.042863838997888704
+daphnet,G-TASK,single_window_2s,-0.2772789681237745
+daphnet,G-TASK,three_windows_6s,-0.1760999447768509
+daphnet,G-TASK,timely,0.19721144471414445
+daphnet,G-TIME,single_window_2s,0.5998705706670154
+daphnet,G-TIME,three_windows_6s,0.5531123429104571
+daphnet,G-TIME,timely,-0.07722033234076345
+daphnet,G0,single_window_2s,0.28289389316542674
+daphnet,G0,three_windows_6s,0.514512508458996
+daphnet,G0,timely,0.029159952827930324
+defog,ANT 10%,single_window_2s,0.01652980916479858
+defog,ANT 10%,three_windows_6s,0.003850882472427645
+defog,ANT 10%,timely,0.09019275455504383
+defog,ANT 20%,single_window_2s,-0.07551859645283826
+defog,ANT 20%,three_windows_6s,0.2637802635543071
+defog,ANT 20%,timely,0.013673969147160426
+defog,DET fast none 10%,single_window_2s,-0.14850564165796162
+defog,DET fast none 10%,three_windows_6s,-0.10950421671665074
+defog,DET fast none 10%,timely,-0.0874711327239832
+defog,DET fast none 30%,single_window_2s,0.200262060471682
+defog,DET fast none 30%,three_windows_6s,0.2098987606068309
+defog,DET fast none 30%,timely,0.06060174749533361
+defog,DET fast tail 10%,single_window_2s,-0.14080539206692474
+defog,DET fast tail 10%,three_windows_6s,-0.14439786415062084
+defog,DET fast tail 10%,timely,-0.07510554930875987
+defog,DET fast tail 30%,single_window_2s,0.21252861745373874
+defog,DET fast tail 30%,three_windows_6s,0.5627807615791784
+defog,DET fast tail 30%,timely,-0.10668112022343484
+defog,DET participant,single_window_2s,0.5134116012080692
+defog,DET participant,three_windows_6s,0.8319298231056268
+defog,DET participant,timely,-0.054716859900183386
+defog,DET segment,single_window_2s,2.30740863397377
+defog,DET segment,three_windows_6s,2.407435468258339
+defog,DET segment,timely,0.5243036099484037
+defog,DET slow none 10%,single_window_2s,0.11911648488996956
+defog,DET slow none 10%,three_windows_6s,0.030791564000584897
+defog,DET slow none 10%,timely,-0.06292095956997042
+defog,DET slow none 30%,single_window_2s,0.024312135088321463
+defog,DET slow none 30%,three_windows_6s,0.12040796237984183
+defog,DET slow none 30%,timely,-0.11173003237221568
+defog,DET slow tail 10%,single_window_2s,0.5033285122198176
+defog,DET slow tail 10%,three_windows_6s,1.273068007989375
+defog,DET slow tail 10%,timely,-0.09168585237675125
+defog,DET slow tail 30%,single_window_2s,0.11742141405617759
+defog,DET slow tail 30%,three_windows_6s,0.6623459238177394
+defog,DET slow tail 30%,timely,-0.22172047003516493
+defog,DET task,single_window_2s,-0.043943348878205814
+defog,DET task,three_windows_6s,0.05464445734922131
+defog,DET task,timely,-0.10974585156631618
+defog,DET timing,single_window_2s,-0.18734559043815333
+defog,DET timing,three_windows_6s,0.13963197977024008
+defog,DET timing,timely,-0.002821090287649983
+defog,G-TASK,single_window_2s,-0.16245704103887293
+defog,G-TASK,three_windows_6s,-0.34405381460117807
+defog,G-TASK,timely,0.14168352469734374
+defog,G-TIME,single_window_2s,-0.3235546226412331
+defog,G-TIME,three_windows_6s,0.02071764886454086
+defog,G-TIME,timely,-0.24977907550383316
+defog,G0,single_window_2s,0.14409768198750245
+defog,G0,three_windows_6s,0.24116404409998868
+defog,G0,timely,0.18134662565126153
+fogstar,ANT 10%,single_window_2s,0.31519878300854226
+fogstar,ANT 10%,three_windows_6s,0.7194240416809532
+fogstar,ANT 10%,timely,-0.4473330759485322
+fogstar,ANT 20%,single_window_2s,-0.09223212854769396
+fogstar,ANT 20%,three_windows_6s,-0.3787275597127809
+fogstar,ANT 20%,timely,-0.11263847293991276
+fogstar,DET fast none 10%,single_window_2s,1.059013553413262
+fogstar,DET fast none 10%,three_windows_6s,0.9283669782686242
+fogstar,DET fast none 10%,timely,0.5384908118203752
+fogstar,DET fast none 30%,single_window_2s,0.2187901982272652
+fogstar,DET fast none 30%,three_windows_6s,0.5942487341680949
+fogstar,DET fast none 30%,timely,0.13881467999692004
+fogstar,DET fast tail 10%,single_window_2s,-0.34960017028379575
+fogstar,DET fast tail 10%,three_windows_6s,-0.4462442907919421
+fogstar,DET fast tail 10%,timely,0.4274455929735106
+fogstar,DET fast tail 30%,single_window_2s,-0.6270512969926663
+fogstar,DET fast tail 30%,three_windows_6s,-1.0085665470520488
+fogstar,DET fast tail 30%,timely,-0.2140525122274245
+fogstar,DET participant,single_window_2s,1.814216387427791
+fogstar,DET participant,three_windows_6s,2.307226186081898
+fogstar,DET participant,timely,-0.9322869351619486
+fogstar,DET segment,single_window_2s,3.606678239917334
+fogstar,DET segment,three_windows_6s,3.9772423790354248
+fogstar,DET segment,timely,1.1067921143776538
+fogstar,DET slow none 10%,single_window_2s,0.7964969554046752
+fogstar,DET slow none 10%,three_windows_6s,0.58982576611261
+fogstar,DET slow none 10%,timely,0.5403004986437503
+fogstar,DET slow none 30%,single_window_2s,0.7116177368330915
+fogstar,DET slow none 30%,three_windows_6s,0.0860896511018353
+fogstar,DET slow none 30%,timely,-0.01841649080382901
+fogstar,DET slow tail 10%,single_window_2s,-0.26482623270711536
+fogstar,DET slow tail 10%,three_windows_6s,-1.5413598838718796
+fogstar,DET slow tail 10%,timely,0.1738711278242278
+fogstar,DET slow tail 30%,single_window_2s,1.8983526774795056
+fogstar,DET slow tail 30%,three_windows_6s,1.0880492950325535
+fogstar,DET slow tail 30%,timely,0.3019886156556283
+fogstar,DET task,single_window_2s,-0.16988190665391287
+fogstar,DET task,three_windows_6s,-0.10829271418986294
+fogstar,DET task,timely,0.05070542978615764
+fogstar,DET timing,single_window_2s,-4.103795319532929
+fogstar,DET timing,three_windows_6s,-3.2949491728019122
+fogstar,DET timing,timely,0.25084307980368475
+fogstar,G-TASK,single_window_2s,-0.3351695909679979
+fogstar,G-TASK,three_windows_6s,0.2061841945401627
+fogstar,G-TASK,timely,-0.7202199353938857
+fogstar,G-TIME,single_window_2s,-1.945190364244768
+fogstar,G-TIME,three_windows_6s,-4.001452434117019
+fogstar,G-TIME,timely,0.1912761407787003
+fogstar,G0,single_window_2s,1.5942346116741735
+fogstar,G0,three_windows_6s,0.6094293874564379
+fogstar,G0,timely,0.31047795961045793
+multimodal,ANT 10%,single_window_2s,-0.005551241755636734
+multimodal,ANT 10%,three_windows_6s,0.09559521040535263
+multimodal,ANT 10%,timely,-0.1371577295543633
+multimodal,ANT 20%,single_window_2s,-0.0033766260343328636
+multimodal,ANT 20%,three_windows_6s,-0.18202069297329457
+multimodal,ANT 20%,timely,-0.16396031980548517
+multimodal,DET fast none 10%,single_window_2s,0.04659872319209602
+multimodal,DET fast none 10%,three_windows_6s,0.32294051218107883
+multimodal,DET fast none 10%,timely,0.049688714348519535
+multimodal,DET fast none 30%,single_window_2s,0.2492234475945843
+multimodal,DET fast none 30%,three_windows_6s,0.11745994635218879
+multimodal,DET fast none 30%,timely,0.17805426979624292
+multimodal,DET fast tail 10%,single_window_2s,0.20460595131868065
+multimodal,DET fast tail 10%,three_windows_6s,0.03456814342752923
+multimodal,DET fast tail 10%,timely,0.027370616975132243
+multimodal,DET fast tail 30%,single_window_2s,0.2786614591023524
+multimodal,DET fast tail 30%,three_windows_6s,-0.055857189097005065
+multimodal,DET fast tail 30%,timely,0.14929925035082817
+multimodal,DET participant,single_window_2s,-0.5002492844641249
+multimodal,DET participant,three_windows_6s,-0.10493735493577967
+multimodal,DET participant,timely,-0.18952412819810985
+multimodal,DET segment,single_window_2s,0.6967973839703763
+multimodal,DET segment,three_windows_6s,0.6998122382605217
+multimodal,DET segment,timely,0.46736249261995055
+multimodal,DET slow none 10%,single_window_2s,-0.14714482598059345
+multimodal,DET slow none 10%,three_windows_6s,-0.31749793499880263
+multimodal,DET slow none 10%,timely,-0.17051067016823399
+multimodal,DET slow none 30%,single_window_2s,-0.1316047206089238
+multimodal,DET slow none 30%,three_windows_6s,-0.2133662646930557
+multimodal,DET slow none 30%,timely,0.20888207929429606
+multimodal,DET slow tail 10%,single_window_2s,-0.05073382693656748
+multimodal,DET slow tail 10%,three_windows_6s,-0.43568765216473493
+multimodal,DET slow tail 10%,timely,0.06969175490051431
+multimodal,DET slow tail 30%,single_window_2s,0.21384210066016032
+multimodal,DET slow tail 30%,three_windows_6s,-0.35869790869687573
+multimodal,DET slow tail 30%,timely,0.19398824454993532
+multimodal,DET task,single_window_2s,0.2270024382521835
+multimodal,DET task,three_windows_6s,0.15286497719196426
+multimodal,DET task,timely,0.0991168759551869
+multimodal,DET timing,single_window_2s,-1.1432347104469402
+multimodal,DET timing,three_windows_6s,-1.1735248637146265
+multimodal,DET timing,timely,-0.028382069944147128
+multimodal,G-TASK,single_window_2s,-0.019661725220909716
+multimodal,G-TASK,three_windows_6s,0.03197858106403377
+multimodal,G-TASK,timely,0.20717863318572985
+multimodal,G-TIME,single_window_2s,-0.8037420043420298
+multimodal,G-TIME,three_windows_6s,-0.9334828566957338
+multimodal,G-TIME,timely,0.4222334871336443
+multimodal,G0,single_window_2s,0.10942558252394032
+multimodal,G0,three_windows_6s,-0.25391181415120795
+multimodal,G0,timely,-0.10941276690023552
+stanford,ANT 10%,single_window_2s,-0.5906770171602879
+stanford,ANT 10%,three_windows_6s,-1.3298842193778784
+stanford,ANT 10%,timely,-0.029723251353432085
+stanford,ANT 20%,single_window_2s,-0.4341543577478717
+stanford,ANT 20%,three_windows_6s,-0.557448228921327
+stanford,ANT 20%,timely,-0.014435801947398878
+stanford,DET fast none 10%,single_window_2s,0.0011306438902951724
+stanford,DET fast none 10%,three_windows_6s,-0.030797678164110016
+stanford,DET fast none 10%,timely,-0.06766040825592219
+stanford,DET fast none 30%,single_window_2s,-0.4763343549574531
+stanford,DET fast none 30%,three_windows_6s,0.02023065147791337
+stanford,DET fast none 30%,timely,-0.2345180036695963
+stanford,DET fast tail 10%,single_window_2s,-0.42836417900425955
+stanford,DET fast tail 10%,three_windows_6s,-0.4122606407848561
+stanford,DET fast tail 10%,timely,-0.11895782045111343
+stanford,DET fast tail 30%,single_window_2s,0.6105944241088725
+stanford,DET fast tail 30%,three_windows_6s,-0.16379110242449604
+stanford,DET fast tail 30%,timely,0.808264414610651
+stanford,DET participant,single_window_2s,0.4794652083249407
+stanford,DET participant,three_windows_6s,0.814015538412458
+stanford,DET participant,timely,0.381499622028474
+stanford,DET segment,single_window_2s,1.6274590830615958
+stanford,DET segment,three_windows_6s,1.6134456492702944
+stanford,DET segment,timely,0.7052337803414355
+stanford,DET slow none 10%,single_window_2s,0.2999732779539137
+stanford,DET slow none 10%,three_windows_6s,0.17117535329330597
+stanford,DET slow none 10%,timely,0.5550357956401194
+stanford,DET slow none 30%,single_window_2s,0.21443647265496055
+stanford,DET slow none 30%,three_windows_6s,-0.025121716700537148
+stanford,DET slow none 30%,timely,0.061017501479817014
+stanford,DET slow tail 10%,single_window_2s,-0.12315379231421258
+stanford,DET slow tail 10%,three_windows_6s,0.0837656291186212
+stanford,DET slow tail 10%,timely,-0.18659626924461106
+stanford,DET slow tail 30%,single_window_2s,-0.7504097515648301
+stanford,DET slow tail 30%,three_windows_6s,-0.6441022907557692
+stanford,DET slow tail 30%,timely,0.3412923126634841
+stanford,DET task,single_window_2s,-0.6339170721562287
+stanford,DET task,three_windows_6s,-1.3367022389256877
+stanford,DET task,timely,-0.26999117773615183
+stanford,DET timing,single_window_2s,-0.9296591478512118
+stanford,DET timing,three_windows_6s,-1.3209785270284438
+stanford,DET timing,timely,-0.07495850335555351
+stanford,G-TASK,single_window_2s,-0.28496480817783193
+stanford,G-TASK,three_windows_6s,-1.413532001042114
+stanford,G-TASK,timely,0.035896279084575704
+stanford,G-TIME,single_window_2s,-1.2390412816147143
+stanford,G-TIME,three_windows_6s,-0.8506659552714433
+stanford,G-TIME,timely,-0.42344547914330455
+stanford,G0,single_window_2s,0.5406607356609051
+stanford,G0,three_windows_6s,-0.09451054902936754
+stanford,G0,timely,0.251607456945057
+tdcsfog,ANT 10%,single_window_2s,-0.11152372434394833
+tdcsfog,ANT 10%,three_windows_6s,-0.07227482149646705
+tdcsfog,ANT 10%,timely,0.19433340277723846
+tdcsfog,ANT 20%,single_window_2s,-0.05866809158656325
+tdcsfog,ANT 20%,three_windows_6s,-0.0059531117673649455
+tdcsfog,ANT 20%,timely,0.10423956285987267
+tdcsfog,DET fast none 10%,single_window_2s,0.03676101675297819
+tdcsfog,DET fast none 10%,three_windows_6s,-0.04023814446701923
+tdcsfog,DET fast none 10%,timely,0.018377932864718716
+tdcsfog,DET fast none 30%,single_window_2s,-0.018616335831680913
+tdcsfog,DET fast none 30%,three_windows_6s,0.1947757989206417
+tdcsfog,DET fast none 30%,timely,0.017765171434485968
+tdcsfog,DET fast tail 10%,single_window_2s,-0.5684319394993831
+tdcsfog,DET fast tail 10%,three_windows_6s,-0.46318004190860934
+tdcsfog,DET fast tail 10%,timely,-0.14427161855468468
+tdcsfog,DET fast tail 30%,single_window_2s,-0.29413908032095976
+tdcsfog,DET fast tail 30%,three_windows_6s,-0.2551490742845604
+tdcsfog,DET fast tail 30%,timely,0.08966664556809735
+tdcsfog,DET participant,single_window_2s,0.03288383260318282
+tdcsfog,DET participant,three_windows_6s,0.2727154244253721
+tdcsfog,DET participant,timely,-0.040267055247875175
+tdcsfog,DET segment,single_window_2s,0.6650018368781189
+tdcsfog,DET segment,three_windows_6s,1.3007160391770598
+tdcsfog,DET segment,timely,-0.2465221600952346
+tdcsfog,DET slow none 10%,single_window_2s,0.26937107136322436
+tdcsfog,DET slow none 10%,three_windows_6s,0.21020928624359378
+tdcsfog,DET slow none 10%,timely,0.013164292789690807
+tdcsfog,DET slow none 30%,single_window_2s,-0.09847510764688693
+tdcsfog,DET slow none 30%,three_windows_6s,-0.11850356916387074
+tdcsfog,DET slow none 30%,timely,-0.025272256933167998
+tdcsfog,DET slow tail 10%,single_window_2s,-0.2526482554388999
+tdcsfog,DET slow tail 10%,three_windows_6s,-0.24730008134010723
+tdcsfog,DET slow tail 10%,timely,0.01687308844769447
+tdcsfog,DET slow tail 30%,single_window_2s,-0.03919177612809173
+tdcsfog,DET slow tail 30%,three_windows_6s,-0.27100521564433505
+tdcsfog,DET slow tail 30%,timely,0.12270923259808669
+tdcsfog,DET task,single_window_2s,-0.35046553658388385
+tdcsfog,DET task,three_windows_6s,-0.5130918553177045
+tdcsfog,DET task,timely,0.010974248794456036
+tdcsfog,DET timing,single_window_2s,-0.72597555234953
+tdcsfog,DET timing,three_windows_6s,-0.49818518649991395
+tdcsfog,DET timing,timely,-0.22039380193801936
+tdcsfog,G-TASK,single_window_2s,0.09920090845200392
+tdcsfog,G-TASK,three_windows_6s,0.022321650604182737
+tdcsfog,G-TASK,timely,0.095782498225937
+tdcsfog,G-TIME,single_window_2s,-0.4707945552390159
+tdcsfog,G-TIME,three_windows_6s,-0.30929781851511023
+tdcsfog,G-TIME,timely,-0.28621472684798993
+tdcsfog,G0,single_window_2s,0.13384942104387357
+tdcsfog,G0,three_windows_6s,0.4143720465268353
+tdcsfog,G0,timely,0.10728762634613694
+"five cohorts, equal weight",ANT 10%,single_window_2s,0.1313116180514776
+"five cohorts, equal weight",ANT 10%,three_windows_6s,0.11864895455603723
+"five cohorts, equal weight",ANT 10%,timely,-0.11338434861967643
+"five cohorts, equal weight",ANT 20%,single_window_2s,-0.05476551492308651
+"five cohorts, equal weight",ANT 20%,three_windows_6s,-0.06574295619286058
+"five cohorts, equal weight",ANT 20%,timely,-0.10733740964358449
+"five cohorts, equal weight",DET fast none 10%,single_window_2s,0.2586374261072054
+"five cohorts, equal weight",DET fast none 10%,three_windows_6s,0.3621574573890312
+"five cohorts, equal weight",DET fast none 10%,timely,0.09672156064382925
+"five cohorts, equal weight",DET fast none 30%,single_window_2s,0.10064989378526108
+"five cohorts, equal weight",DET fast none 30%,three_windows_6s,0.19556653940446808
+"five cohorts, equal weight",DET fast none 30%,timely,0.04758518558627336
+"five cohorts, equal weight",DET fast tail 10%,single_window_2s,-0.050370148948133006
+"five cohorts, equal weight",DET fast tail 10%,three_windows_6s,-0.12408675237773985
+"five cohorts, equal weight",DET fast tail 10%,timely,0.08313194282098008
+"five cohorts, equal weight",DET fast tail 30%,single_window_2s,0.008136527442968422
+"five cohorts, equal weight",DET fast tail 30%,three_windows_6s,-0.08370351626576836
+"five cohorts, equal weight",DET fast tail 30%,timely,-0.04838889780184078
+"five cohorts, equal weight",DET participant,single_window_2s,0.5156591199023435
+"five cohorts, equal weight",DET participant,three_windows_6s,0.8025752745450602
+"five cohorts, equal weight",DET participant,timely,-0.23237383581466592
+"five cohorts, equal weight",DET segment,single_window_2s,1.5158640885100574
+"five cohorts, equal weight",DET segment,three_windows_6s,1.7027645771630489
+"five cohorts, equal weight",DET segment,timely,0.32037806223290544
+"five cohorts, equal weight",DET slow none 10%,single_window_2s,0.22084133742969675
+"five cohorts, equal weight",DET slow none 10%,three_windows_6s,0.12241918147104129
+"five cohorts, equal weight",DET slow none 10%,timely,0.0890134307246175
+"five cohorts, equal weight",DET slow none 30%,single_window_2s,0.07268162723834456
+"five cohorts, equal weight",DET slow none 30%,three_windows_6s,-0.026519267421959238
+"five cohorts, equal weight",DET slow none 30%,timely,0.04815334330735828
+"five cohorts, equal weight",DET slow tail 10%,single_window_2s,-0.15124624488508506
+"five cohorts, equal weight",DET slow tail 10%,three_windows_6s,-0.1712771020472143
+"five cohorts, equal weight",DET slow tail 10%,timely,0.03145428270860359
+"five cohorts, equal weight",DET slow tail 30%,single_window_2s,0.3094296023160664
+"five cohorts, equal weight",DET slow tail 30%,three_windows_6s,0.21500679382474014
+"five cohorts, equal weight",DET slow tail 30%,timely,0.07277967477365482
+"five cohorts, equal weight",DET task,single_window_2s,-0.07886026660448722
+"five cohorts, equal weight",DET task,three_windows_6s,-0.12102885981387483
+"five cohorts, equal weight",DET task,timely,0.0334597506141922
+"five cohorts, equal weight",DET timing,single_window_2s,-0.972562697400785
+"five cohorts, equal weight",DET timing,three_windows_6s,-0.8513503823077085
+"five cohorts, equal weight",DET timing,timely,0.008421991326351397
+"five cohorts, equal weight",G-TASK,single_window_2s,-0.13907328337991023
+"five cohorts, equal weight",G-TASK,three_windows_6s,-0.05193386663392996
+"five cohorts, equal weight",G-TASK,timely,-0.015672766914146118
+"five cohorts, equal weight",G-TIME,single_window_2s,-0.5886821951600063
+"five cohorts, equal weight",G-TIME,three_windows_6s,-0.9340806235105731
+"five cohorts, equal weight",G-TIME,timely,5.909864395160502e-05
+"five cohorts, equal weight",G0,single_window_2s,0.4529002380789834
+"five cohorts, equal weight",G0,three_windows_6s,0.30511323447821
+"five cohorts, equal weight",G0,timely,0.10377187950711024

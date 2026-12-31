@@ -8,7 +8,7 @@ from matplotlib.patches import FancyBboxPatch, Rectangle
 ROOT = os.path.dirname(os.path.abspath(__file__))
 RC = os.path.join(ROOT, "results_devcheck", "controllers")
 RD = os.path.join(ROOT, "results_devcheck")
-OUT = os.path.join(ROOT, "paper_v2", "figures"); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(ROOT, "..", "ms", "figures"); os.makedirs(OUT, exist_ok=True)
 MM = 1 / 25.4
 COL = {"H": "#257de0", "D*": "#f47230", "HGB-D": "#00b894", "A": "#f2a600"}
 MK = {"H": "o", "D*": "s", "HGB-D": "^", "A": "D"}
@@ -45,7 +45,7 @@ def save(fig, name):
 
 R19 = os.path.join(RD, "v19"); R20 = os.path.join(RD, "v20")
 LB = {"H": "GB-preFoG", "HGB-D": "GB-detect", "A": "RF-preFoG", "D*": "RF-detect"}
-CIT = os.environ.get("CIT", "21,19").split(",")
+CIT = os.environ.get("CIT", "21,22").split(",")
 
 
 def fig1():
@@ -108,11 +108,11 @@ def ci(ax, x, y, lo, hi, c, mk, face=None, s=16, horizontal=True, **k):
 
 
 def fig2():
-    P = pd.read_csv(os.path.join(R19, "published_rules.csv")); C = pd.read_csv(os.path.join(R19, "cascade.csv")); B = pd.read_csv(os.path.join(R19, "published_where.csv"))
-    D = pd.read_csv(os.path.join(RD, "v21", "three_parts.csv")); D = D[D["operating point"].astype(str) == "own"]; F = pd.read_csv(os.path.join(RD, "v21", "sensor_free_cue.csv")); F = F[(F["set"] == "four labelled") & (F.controller == "GB-preFoG")]
-    P_ = pd.read_csv(os.path.join(RD, "pardoel", "configurations.csv")); PC = ("#1f4e79", "#7fb0dd", "#f47230"); PN = ("General cueing: credit at any moment", "Situation: added at comparable\nmoments without FoG", "Approach: added only\nbefore episodes")
+    C = pd.read_csv(os.path.join(R19, "equal_cascade.csv"))
+    D = pd.read_csv(os.path.join(RD, "v21", "equal_three_parts.csv")); D = D[D["operating point"].astype(str) == "own"]; F = pd.read_csv(os.path.join(RD, "v21", "equal_sensor_free_cue.csv")); F = F[(F["set"] == "four labelled") & (F.controller == "GB-preFoG")]
+    P_ = pd.read_csv(os.path.join(ROOT, "..", "spec_eq.csv")); PC = ("#1f4e79", "#7fb0dd", "#f47230"); PN = ("General cueing: credit at any moment", "Situation: added at comparable\nmoments without FoG", "Approach: added only\nbefore episodes")
     fig = plt.figure(figsize=(170 * MM, 146 * MM)); gs = fig.add_gridspec(2, 2, height_ratios=[1.35, 1], hspace=0.40, wspace=0.08, left=0.235, right=0.985, top=0.955, bottom=0.08)
-    rows = [("Five cohorts", "five", q) for q in ("GB-preFoG", "GB-detect", "RF-preFoG", "RF-detect")] + [(None, None, None)] + [(l, k, q) for l, k in (("Three laboratory", "three"), ("At home", "home"), ("Two further", "two further")) for q in ("GB-preFoG", "GB-detect")] + [(None, None, None), ("Published specification", "model", ""), ("Task only, no sensor *", "free", "")]
+    rows = [("Five cohorts", "five", q) for q in ("GB-preFoG", "GB-detect", "RF-preFoG", "RF-detect")] + [(None, None, None)] + [(l, k, q) for l, k in (("Qualifying lab.", "three"), ("At home", "home"), ("Two further", "two further")) for q in ("GB-preFoG", "GB-detect")] + [(None, None, None), ("Published specification", "model", ""), ("Task only, no sensor *", "free", "")]
     y = -np.arange(len(rows), dtype=float)
     for j, (r, t) in enumerate((("three_windows_6s", "Three-window rule"), ("single_window_2s", "Single-window rule"))):
         ax = fig.add_subplot(gs[0, j]); lb = []
@@ -130,9 +130,9 @@ def fig2():
             ax.plot([v["credited lo"], v["credited hi"]], [y[k] - 0.42] * 2, color=INK, lw=0.7, zorder=3); ax.text(max(v["credited hi"], x0) + 1.5, y[k], f"{v.credited:.0f}", va="center", fontsize=6.2, fontweight="bold", color=INK)
         ax.set_yticks([a for a, b in zip(y, lb) if b]); ax.set_yticklabels([b for b in lb if b] if j == 0 else [], fontsize=6.3); ax.set_xlim(0, 100); ax.set_ylim(y[-1] - 0.7, 0.7); ax.set_xlabel("Episodes (%)"); ax.set_title(t, fontsize=7.4, pad=4); clean(ax, "x"); ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0); tag(ax, "ab"[j], -0.60 if j == 0 else -0.03, 1.0)
     fig.legend([Rectangle((0, 0), 1, 1, fc=c) for c in PC], PN, frameon=False, ncol=3, loc="center", bbox_to_anchor=(0.6, 0.458), handlelength=1.0, handleheight=0.9, columnspacing=1.8)
-    A = pd.read_csv(os.path.join(RD, "v21", "approach_share_by_measure.csv")); A = A[A.exclusion == 4.0]; A["point"] = A.point.astype(float, errors="ignore"); lv = [0.05, 0.10, 0.20, 0.30, 0.40]
+    A = pd.read_csv(os.path.join(RD, "v21", "equal_approach_share_by_measure.csv")); A = A[A.exclusion == 4.0]; A["point"] = A.point.astype(float, errors="ignore"); lv = [0.05, 0.10, 0.20, 0.30, 0.40]
     g2 = fig.add_gridspec(1, 5, left=0.075, right=0.665, top=0.375, bottom=0.085, width_ratios=[1, 1, 0.16, 1, 1], wspace=0.10); g3 = fig.add_gridspec(1, 1, left=0.745, right=0.985, top=0.375, bottom=0.085); X = np.arange(5)
-    for j, (c0, t, T) in enumerate(((0, "three", "Three laboratory cohorts"), (3, "five", "Five cohorts"))):
+    for j, (c0, t, T) in enumerate(((0, "three", "Qualifying laboratory cohorts"), (3, "five", "Five cohorts"))):
         for i, q in enumerate(("GB-preFoG", "GB-detect")):
             ax = fig.add_subplot(g2[0, c0 + i]); Q = A[(A["set"] == t) & (A.controller == q)]; Q = Q[pd.to_numeric(Q.point, errors="coerce").isin(lv)].copy(); Q["p"] = pd.to_numeric(Q.point); Q = Q.sort_values("p"); u = Q[Q["rule"] == "3W"]; w = Q[Q["rule"] == "1W"]
             for o, y0, k, col, mk, ls, lw, lab in ((-0.17, u, "rule share", "#3b5f8a", "o", "-", 1.0, "Three-window rule"), (0.0, w, "rule share", "#7fb0dd", "s", "-", 1.0, "Single-window rule"), (0.17, u, "timely share", "#6a4ce2", "^", "-", 1.5, "Timely starts")):
@@ -148,14 +148,14 @@ def fig2():
     for q, dx in (("H", -0.05), ("HGB-D", 0.05)):
         v = g.loc[q].loc[st]; x = np.arange(4) + dx; ax.plot(x, v.est, color=COL[q], lw=1.3, marker=MK[q], ms=4.4, mec="white", mew=0.5, zorder=3, label=LB[q]); ax.vlines(x, v.lo, v.hi, color=COL[q], lw=0.8, zorder=2)
         for i, e in enumerate(v.est):
-            ax.annotate(f"{e:.1f}", (x[i], e), xytext=(6, 5) if q == "H" else (-5, -10), textcoords="offset points", ha="left" if q == "H" else "right", fontsize=5.8, color=INK)
+            ax.annotate(f"{e:.1f}", (x[i], e), xytext=((6, 5) if q == "H" else (-5, -10)) if i < 3 else ((-5, -9) if q == "H" else (6, 5)), textcoords="offset points", ha=("left" if q == "H" else "right") if i < 3 else ("right" if q == "H" else "left"), fontsize=5.8, color=INK)
     ax.set_xticks(range(4)); ax.set_xticklabels(["Single\ncue runs", "Merged\ndeliveries", "Matched\nrate", "Reference\nsubtracted"], fontsize=5.9); ax.set_xlim(-0.75, 3.5); ax.set_ylim(0, 27); ax.set_ylabel("Timely starts (% of episodes)", labelpad=1); clean(ax); tag(ax, "e", -0.20, 1.0); ax.legend(frameon=False, loc="upper right")
     save(fig, "Figure2")
 
 
 def fig3():
     import re
-    E = pd.read_csv(os.path.join(R19, "equal_cueon.csv")); E = E[E.point == "eq"].set_index(["set", "quantity"]); K = pd.read_csv(os.path.join(RD, "newref", "tables", "target_cost_all_sets.csv")).set_index(["set", "contrast"]); num = lambda s: [float(v) for v in re.findall(r"-?\d+\.?\d*", s)]
+    E = pd.read_csv(os.path.join(R19, "equal_equal_cueon.csv")); E = E[E.point == "eq"].set_index(["set", "quantity"]); K = pd.read_csv(os.path.join(R20, "equal_six_ratios.csv")).set_index(["set", "contrast"])
     kn = {"five": "original five", "six": "original six", "three": "three laboratory"}; ln = {"five": "Five cohorts", "six": "Six cohorts", "two further": "Two further", "home": "defog (home)"}
     fig = plt.figure(figsize=(170 * MM, 134 * MM)); gs = fig.add_gridspec(2, 3, hspace=0.5, wspace=0.13, left=0.125, right=0.985, top=0.955, bottom=0.085)
     rows = ["tdcsfog", "daphnet", "multimodal", "fogstar", "home", "five", "stanford", "abc", "two further"]; y = np.array([9.4, 8.4, 7.4, 6.4, 5.4, 4.3, 2.8, 1.8, 0.7]); big = ("five", "six", "two further")
@@ -171,20 +171,20 @@ def fig3():
             if j == 0:
                 r = E.loc[(s, "H - HGB-D")]; e, lo, hi = r.est, r.lo, r.hi
             else:
-                e, lo, hi = num(K.loc[(kn.get(s, s), "H - HGB-D")].iloc[j - 1])
+                e, lo, hi = K.loc[(s, "H / HGB-D"), [["cues/h diff", "d lo", "d hi"], ["fog pp", "fog lo", "fog hi"]][j - 1]]
             ci(ax, e, y[k], lo, hi, INK if s in big else COL["H"], "D" if s in big else "o", s=24 if s in big else 15)
         ax.axhline(3.55, color=GRID, lw=0.7); finish(ax, y, rows, xl, j == 0, 0, "abc"[j], -0.42 if j == 0 else -0.05)
-    ax = fig.add_subplot(gs[1, 0]); sets = [("three", "Three lab."), ("five", "Five"), ("home", "Home"), ("two further", "Two further")]
+    ax = fig.add_subplot(gs[1, 0]); sets = [("three", "Qualifying\nlab."), ("five", "Five"), ("home", "Home"), ("two further", "Two further")]
     for k, (s, _) in enumerate(sets):
         for q, off in zip(("H", "HGB-D", "A", "D*"), (0.27, 0.09, -0.09, -0.27)):
             r = E.loc[(s, q)]; ci(ax, r.est, 3 - k + off, r.lo, r.hi, COL[q], MK[q], s=15, label=LB[q] if k == 0 else None)
     ax.axvline(0, color=INK2, lw=0.6); ax.set_yticks([3, 2, 1, 0]); ax.set_yticklabels([n for _, n in sets]); clean(ax, "x"); ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0); ax.set_ylim(-0.5, 3.9); ax.set_xlabel("Timely starts above matched moments (pp)"); tag(ax, "d", -0.42, 1.0); ax.legend(frameon=False, ncol=4, loc="upper center", fontsize=5.8, handletextpad=0.0, columnspacing=0.5, borderaxespad=0.0)
     r2 = ["twente", "tdcsfog", "daphnet", "multimodal", "fogstar", "home", "six", "stanford", "abc", "two further"]; y2 = np.array([10.4, 9.4, 8.4, 7.4, 6.4, 5.4, 4.3, 2.8, 1.8, 0.7])
-    for j, (a, b, c, xl, ref) in enumerate((("ratio of false deliveries H/A", "ratio of false deliveries HGB-D/D*", 0, "Ratio of unnecessary cues,\nboosting / random forest", 1), ("H - A", "HGB-D - D*", 1, "FoG time under the cue,\nboosting − random forest (pp)", 0))):
+    for j, (a, b, c, xl, ref) in enumerate((("H / A", "HGB-D / D*", ["ratio", "lo", "hi"], "Ratio of unnecessary cues,\nboosting / random forest", 1), ("H / A", "HGB-D / D*", ["fog pp", "fog lo", "fog hi"], "FoG time under the cue,\nboosting − random forest (pp)", 0))):
         ax = fig.add_subplot(gs[1, 1 + j])
         for k, s in enumerate(r2):
             for q, off, col, mk, l in ((a, 0.18, COL["H"], "o", "Pre-FoG target"), (b, -0.18, COL["HGB-D"], "^", "Detection target")):
-                e, lo, hi = num(K.loc[(kn.get(s, s), q)].iloc[c]); ci(ax, e, y2[k] + off, lo, hi, col, mk, s=22 if s in big else 13, label=l if k == 0 else None)
+                e, lo, hi = K.loc[(s, q), c]; ci(ax, e, y2[k] + off, lo, hi, col, mk, s=22 if s in big else 13, label=l if k == 0 else None)
         ax.axhline(3.55, color=GRID, lw=0.7); finish(ax, y2, r2, xl, False, ref, "ef"[j], -0.05)
         if j == 0:
             ax.set_yticks(y2); ax.set_yticklabels([ln.get(s, NAME.get(s, s)) for s in r2], fontsize=6.2); hh, ll = ax.get_legend_handles_labels()

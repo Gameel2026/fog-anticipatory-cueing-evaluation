@@ -10,6 +10,13 @@ THREE = ("tdcsfog", "daphnet", "multimodal"); FIVE = THREE + ("defog", "fogstar"
 SETS = {"five": FIVE, "three": THREE, "home": ("defog",), "two further": TWO, "seven": FIVE + TWO, "five and Twente": TW + FIVE, "three and Twente": TW + THREE, "eight": ALL, "five without FoG-STAR": FIVE[:4], "three without FoG-STAR": THREE, **{c: (c,) for c in ALL if c != "defog"}}
 W = {**{k: {k: 1} for k in ("H", "D*", "HGB-D", "A")}, "H - D*": {"H": 1, "D*": -1}, "HGB-D - D*": {"HGB-D": 1, "D*": -1}, "H - A": {"H": 1, "A": -1}, "H - HGB-D": {"H": 1, "HGB-D": -1}, "A - D*": {"A": 1, "D*": -1}, "target": {"A": .5, "H": .5, "D*": -.5, "HGB-D": -.5}, "learner": {"H": .5, "HGB-D": .5, "A": -.5, "D*": -.5}}
 NB = 2000
+EQ = os.environ.get("WEIGHT") == "cohorts"      # equal weight per cohort: every cohort total is divided by its episodes (or hours), then averaged
+if EQ:                                          # tables of the two weightings are kept apart
+    _csv = pd.DataFrame.to_csv
+    def _to(self, path=None, *a, **k):
+        if isinstance(path, str): path = os.path.join(os.path.dirname(path), "equal_" + os.path.basename(path))
+        return _csv(self, path, *a, **k)
+    pd.DataFrame.to_csv = _to
 f1 = lambda r: f"{r[0]:.1f} [{r[1]:.1f}, {r[2]:.1f}]"
 _c, _p, _w = {}, {}, {}
 
@@ -69,23 +76,29 @@ def part(c, s, point, rule, seeds=S):
 class Pool:
     def __init__(self, cl, tag="const", nb=NB, seed=2026):
         self.cl = cl; self.K = [const(c, tag) for c in cl]; self.ep = np.concatenate([k["ep"] for k in self.K]); n = len(self.ep); self.n = n; g = np.r_[0, np.cumsum([len(k["ep"]) for k in self.K])]; self.g = g
-        rng = np.random.default_rng(seed); B = np.stack([np.bincount(rng.integers(0, n, n), minlength=n) for _ in range(nb)]).astype(float); self.B = np.vstack([np.ones(n), B, 1 - np.eye(n)]); self.nb = nb; self.Z = []
+        rng = np.random.default_rng(seed); B = (np.concatenate([np.stack([np.bincount(rng.integers(0, m, m), minlength=m) for _ in range(nb)]) for m in np.diff(g)], axis=1) if EQ else np.stack([np.bincount(rng.integers(0, n, n), minlength=n) for _ in range(nb)])).astype(float); self.B = np.vstack([np.ones(n), B, 1 - np.eye(n)]); self.nb = nb; self.Z = []
         for k, a, b in zip(self.K, g[:-1], g[1:]):
             w = self.B[:, a:b]; m = len(k["pc"]); M = np.tensordot(w, k["A"], 1) + np.diag(k["pc"]); self.Z.append(np.linalg.solve(M, (w @ k["H"])[:, :, None])[:, :, 0])
-        self.E = self.B @ self.ep
+        self.E = np.full(len(self.B), float(len(cl))) if EQ else self.B @ self.ep; self.den = [np.maximum(self.B[:, a:b] @ k["ep"], 1) if EQ else np.ones(len(self.B)) for k, a, b in zip(self.K, g[:-1], g[1:])]; self.cw = np.concatenate([np.full(len(k["ep"]), 1 / max(k["ep"].sum(), 1) if EQ else 1.0) for k in self.K])
+
+    def sum(self, gs):
+        return sum((self.B[:, a:b] @ np.asarray(x)) / d for x, d, a, b in zip(gs, self.den, self.g[:-1], self.g[1:]))
 
     def totals(self, P):
-        o = np.concatenate([p[:, 0] for p in P]); z = 0
+        o = self.sum([p[:, 0] for p in P]); z = 0
         for p, Z, a, b in zip(P, self.Z, self.g[:-1], self.g[1:]):
-            w = self.B[:, a:b]; z = z + w @ p[:, 1] + (Z * (w @ p[:, 2:])).sum(1)
-        return self.B @ o, z
+            w = self.B[:, a:b]; z = z + (w @ p[:, 1] + (Z * (w @ p[:, 2:])).sum(1)) / self.den[self.cl_index(a)]
+        return o, z
+
+    def cl_index(self, a):
+        return int(np.flatnonzero(self.g[:-1] == a)[0])
 
     def bca(self, v):
         nb = self.nb; est, tb, jk = v[0], v[1:nb + 1], v[nb + 1:]; z0 = norm.ppf(np.clip((tb < est).mean() + 0.5 * (tb == est).mean(), 1e-6, 1 - 1e-6)); dm = jk.mean() - jk; s2 = (dm ** 2).sum(); a = (dm ** 3).sum() / (6 * s2 ** 1.5) if s2 > 0 else 0.0
         q = [norm.cdf(z0 + (z0 + z) / (1 - a * (z0 + z))) for z in norm.ppf([0.025, 0.975])]; return float(est), float(np.quantile(tb, q[0])), float(np.quantile(tb, q[1]))
 
     def rates(self, P, what=("obs", "null", "diff", "share")):
-        o, z = self.totals(P); E = np.maximum(self.E, 1); r = {"obs": 100 * o / E, "null": 100 * z / E, "diff": 100 * (o - z) / E, "share": 100 * z / np.where(np.abs(o) < 1e-9, np.nan, o)}; return {k: self.bca(r[k]) for k in what}
+        o, z = self.totals(P); E = np.maximum(self.E, 1e-9); r = {"obs": 100 * o / E, "null": 100 * z / E, "diff": 100 * (o - z) / E, "share": 100 * z / np.where(np.abs(o) < 1e-9, np.nan, o)}; return {k: self.bca(r[k]) for k in what}
 
     def infl(self, P, fixed=False):
         out = []
@@ -97,7 +110,7 @@ class Pool:
         return np.concatenate(out)
 
     def flip(self, P, mc=None, fixed=False):
-        d = self.infl(P, fixed); r = mb.invert(d, self.ep / 100, mc=mc or mx5.N_INV); return float(r[0]), float(r[3]), float(r[4]), float(r[2])
+        d = self.infl(P, fixed) * self.cw; r = mb.invert(d, self.ep * self.cw / 100, mc=mc or mx5.N_INV); return float(r[0]), float(r[3]), float(r[4]), float(r[2])
 
 
 _pool = {}

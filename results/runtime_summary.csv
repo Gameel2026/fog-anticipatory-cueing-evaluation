@@ -9,11 +9,6 @@ results_mx4,results_mx4/daphnet/runtime_seed2.json,daphnet,2,0.01664625406265258
 results_mx4,results_mx4/daphnet/runtime_seed3.json,daphnet,3,0.016243072350819905,248.47902154922485,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
 results_mx4,results_mx4/daphnet/runtime_seed4.json,daphnet,4,0.017247811953226725,245.43247747421265,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
 results_mx4,results_mx4/daphnet/runtime_seed42.json,daphnet,42,0.026161221663157146,287.6921555995941,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
-results_mx4,results_mx4/defog/runtime_seed1.json,defog,1,0.05526862541834513,17529.05299091339,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
-results_mx4,results_mx4/defog/runtime_seed2.json,defog,2,0.05491760571797689,16354.66518163681,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
-results_mx4,results_mx4/defog/runtime_seed3.json,defog,3,0.05725192626317342,16894.688114881516,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
-results_mx4,results_mx4/defog/runtime_seed4.json,defog,4,0.057718292872111006,16873.996928691864,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
-results_mx4,results_mx4/defog/runtime_seed42.json,defog,42,0.06443963050842286,8990.239356517792,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
 results_mx4,results_mx4/fogstar/runtime_seed1.json,fogstar,1,0.01866023540496826,296.09590005874634,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
 results_mx4,results_mx4/fogstar/runtime_seed2.json,fogstar,2,0.01678835153579712,291.5777518749237,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
 results_mx4,results_mx4/fogstar/runtime_seed3.json,fogstar,3,0.01700448989868164,292.20432472229004,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",12,3.8.5
@@ -34,11 +29,6 @@ results_mx5,results_mx5/daphnet/runtime_seed2.json,daphnet,2,0.02033085425694783
 results_mx5,results_mx5/daphnet/runtime_seed3.json,daphnet,3,0.01951897939046224,,,12,3.8.5
 results_mx5,results_mx5/daphnet/runtime_seed4.json,daphnet,4,0.019771528244018555,,,12,3.8.5
 results_mx5,results_mx5/daphnet/runtime_seed42.json,daphnet,42,0.02341779073079427,,,12,3.8.5
-results_mx5,results_mx5/defog/runtime_seed1.json,defog,1,0.07504989703496297,,,12,3.8.5
-results_mx5,results_mx5/defog/runtime_seed2.json,defog,2,0.07619803349177043,,,12,3.8.5
-results_mx5,results_mx5/defog/runtime_seed3.json,defog,3,0.0764493981997172,,,12,3.8.5
-results_mx5,results_mx5/defog/runtime_seed4.json,defog,4,0.07610633770624796,,,12,3.8.5
-results_mx5,results_mx5/defog/runtime_seed42.json,defog,42,0.08695629040400187,,,12,3.8.5
 results_mx5,results_mx5/fogstar/runtime_seed1.json,fogstar,1,0.04246099392573039,,,12,3.8.5
 results_mx5,results_mx5/fogstar/runtime_seed2.json,fogstar,2,0.03225219249725342,,,12,3.8.5
 results_mx5,results_mx5/fogstar/runtime_seed3.json,fogstar,3,0.03106687863667806,,,12,3.8.5

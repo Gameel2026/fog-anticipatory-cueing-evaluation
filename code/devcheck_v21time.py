@@ -5,7 +5,7 @@ import devcheck_refit as rf
 import mx_burden as mb
 from devcheck_ctl import cohort_meta, full_ev, Parallel, delayed
 from devcheck_v20score import CUES, CTL, points
-from devcheck_v19lib import SETS, W, S
+from devcheck_v19lib import SETS, W, S, EQ
 from scipy.stats import norm
 OUT = os.path.join("results_devcheck", "v21"); PTS = ("eq", "own", "target10", "0.05", "0.10", "0.20", "0.30", "0.40"); COH = ("tdcsfog", "daphnet", "multimodal", "defog", "fogstar", "stanford", "abc")
 COL = ("fd", "len", "lenon", "out", "outfog", "fogon", "on", "merged")
@@ -41,19 +41,21 @@ def ci(f, B, n):
 def summary(D, sets):
     R = []
     for l in sets:
-        cl = [c for c in SETS[l]]; g = lambda i: np.concatenate([D[c][i] for c in cl]); w, fo = g("w"), g("fog"); n = len(w); rng = np.random.default_rng(2026); B = [rng.integers(0, n, n) for _ in range(2000)]
+        cl = [c for c in SETS[l]]; g = lambda i: np.concatenate([D[c][i] for c in cl]); w, fo = g("w"), g("fog"); n = len(w); rng = np.random.default_rng(2026); co = np.repeat(np.arange(len(cl)), [len(D[c]["w"]) for c in cl]); ix = [np.flatnonzero(co == i) for i in range(len(cl))]; B = [np.concatenate([rng.choice(j, len(j)) for j in ix]) for _ in range(2000)] if EQ else [rng.integers(0, n, n) for _ in range(2000)]
         for p in PTS:
             for q in list(CTL) + ["H - HGB-D", "target", "learner"]:
                 T = {s: np.concatenate([D[c][s, p] for c in cl]) for s in W[q]}; A = sum(v * T[s] for s, v in W[q].items()); h = lambda i: w[i].sum() / 7200
                 F = {"unnecessary cues per hour": lambda i: A[i, 0].sum() / h(i), "minutes per hour outside zones": lambda i: A[i, 3].sum() / 120 / h(i), "minutes per hour in unnecessary cues": lambda i: A[i, 1].sum() / 120 / h(i), "minutes per hour outside FoG": lambda i: A[i, 4].sum() / 120 / h(i), "FoG time under cue": lambda i: 100 * A[i, 5].sum() / max(fo[i].sum(), 1), "cue-on time": lambda i: 100 * A[i, 6].sum() / w[i].sum(), "mean duration (s)": lambda i: sum(v * .5 * T[s][i, 1].sum() / max(T[s][i, 0].sum(), 1e-9) for s, v in W[q].items()), "mean duration, cue on (s)": lambda i: sum(v * .5 * T[s][i, 2].sum() / max(T[s][i, 0].sum(), 1e-9) for s, v in W[q].items())}
                 for m, f in F.items():
+                    if EQ:
+                        f = (lambda f0: lambda i: np.mean([f0(i[co[i] == c]) for c in range(len(cl))]))(f)
                     e, a, b = ci(f, B, n); R.append({"set": l, "operating point": p, "quantity": q, "measure": m, "estimate": e, "lo": a, "hi": b})
     return R
 
 
 if __name__ == "__main__":
-    X = Parallel(n_jobs=5)(delayed(one)(c, sd) for c in ("defog", "tdcsfog", "daphnet", "multimodal", "fogstar", "stanford", "abc") for sd in S); print("largest difference from the saved participant counts", max(x[-1] for x in X)); D = {}
+    X = Parallel(n_jobs=3)(delayed(one)(c, sd) for c in ("defog", "tdcsfog", "daphnet", "multimodal", "fogstar", "stanford", "abc") for sd in S); print("largest difference from the saved participant counts", max(x[-1] for x in X)); D = {}
     for c in COH:
         g = [x for x in X if x[0] == c]; D[c] = {k: np.mean([x[2][k] for x in g], axis=0) for k in g[0][2]}; D[c].update({"w": g[0][3], "fog": g[0][4], "outside": g[0][5]})
-    pickle.dump(D, open(os.path.join(OUT, "cue_time_units.pkl"), "wb")); L = ("five", "three", "home", "two further"); R = pd.DataFrame(sum(Parallel(n_jobs=4)(delayed(summary)(D, [l]) for l in L), [])); R.to_csv(os.path.join(OUT, "cue_time.csv"), index=False)
+    pickle.dump(D, open(os.path.join(OUT, "cue_time_units_%s.pkl" % ("eq" if EQ else "ep")), "wb")); L = ("five", "three", "home", "two further"); R = pd.DataFrame(sum(Parallel(n_jobs=4)(delayed(summary)(D, [l]) for l in L), [])); R.to_csv(os.path.join(OUT, "cue_time.csv"), index=False)
     R["v"] = [f"{a:.2f} [{b:.2f}, {c:.2f}]" for a, b, c in zip(R.estimate, R.lo, R.hi)]; pd.set_option("display.width", 250); q = R[R.quantity.isin(["H", "HGB-D", "H - HGB-D", "target"]) & R["operating point"].isin(["eq", "target10", "0.10", "0.20"])]; print(q.pivot_table(index=["operating point", "measure", "quantity"], columns="set", values="v", aggfunc="first").to_string())

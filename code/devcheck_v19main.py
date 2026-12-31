@@ -61,6 +61,7 @@ def cascade():
     H = pd.DataFrame(H); H.to_csv(os.path.join(OUT, "shapley.csv"), index=False); print(H.round(1).to_string(index=False))
 
 
+from devcheck_v19lib import EQ
 def matching_only():
     import devcheck_refit as rf
     from devcheck_newref import Pseudo, credit, element, activity
@@ -75,10 +76,10 @@ def matching_only():
                     x = np.asarray(q[k], bool); a = credit(ev, p.at, x, "timely").astype(float); b = np.where(p.ok, p.chance(credit(ev, p.ctrl, x, "timely").astype(float)), a); D += w * np.bincount(e, weights=a - b, minlength=ns) / 5
             o[s] = D
         return c, o, np.bincount(e, minlength=ns).astype(float)
-    Z = {c: (o, ep) for c, o, ep in Parallel(n_jobs=5)(delayed(one)(c) for c in ALL)}; R = []
-    for l in ("three", "five", "home", "two further", "three and Twente"):
+    Z = {c: (o, ep) for c, o, ep in Parallel(n_jobs=3)(delayed(one)(c) for c in ALL if c != "twente")}; R = []
+    for l in ("three", "five", "home", "two further"):
         for k in ("H", "D*", "HGB-D", "A", "H - D*", "H - HGB-D", "target", "learner"):
-            d = np.concatenate([sum(v * Z[c][0][s] for s, v in W[k].items()) for c in SETS[l]]); e = np.concatenate([Z[c][1] for c in SETS[l]]); r = mb.invert(d, e / 100, mc=mx5.N_INV); R.append({"set": l, "quantity": k, "est": r[0], "lo": r[3], "hi": r[4], "p": r[2]})
+            d = np.concatenate([sum(v * Z[c][0][s] for s, v in W[k].items()) for c in SETS[l]]); e = np.concatenate([Z[c][1] for c in SETS[l]]); cw = np.concatenate([np.full(len(Z[c][1]), 1 / Z[c][1].sum()) for c in SETS[l]]) if EQ else 1.0; r = mb.invert(d * cw, e * cw / 100, mc=mx5.N_INV); R.append({"set": l, "quantity": k, "est": r[0], "lo": r[3], "hi": r[4], "p": r[2]})
     R = pd.DataFrame(R); R.to_csv(os.path.join(OUT, "matching_only.csv"), index=False); print(R.round(3).to_string(index=False))
 
 
